@@ -34,9 +34,11 @@ jobs:
           git init -q
           export GIT_CONFIG_COUNT=1
           export GIT_CONFIG_KEY_0=http.extraheader
-          export GIT_CONFIG_VALUE_0="Authorization: Bearer $CHECKOUT_TOKEN"
+          auth="$(printf 'x-access-token:%s' "$CHECKOUT_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_VALUE_0="Authorization: Basic $auth"
           git fetch --quiet --no-tags "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
-          unset GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0 CHECKOUT_TOKEN
+          unset GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0 CHECKOUT_TOKEN auth
           git checkout --quiet --detach FETCH_HEAD
           options=()
           if [ "$NATIVE" = true ]; then
