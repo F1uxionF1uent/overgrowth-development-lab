@@ -1,0 +1,299 @@
+# واژه‌نامه
+
+- **aabb** — جعبهٔ محدودکنندهٔ هم‌محور
+- **abi** — قرارداد نحوهٔ ارسال داده هنگام فراخوانی
+- **accessibility-matrix** — فهرست راه‌های ادراک و کنترل با آزمون
+- **accumulator** — باقی‌ماندهٔ زمان واقعی برای tickهای بعدی
+- **active-window** — بازه‌ای که تماس اثر gameplay دارد
+- **adapter** — تبدیل contract داخلی به API میزبان
+- **affordance** — نشانهٔ توانایی انجام یک عمل
+- **agency** — توان تأثیر قابل فهم روی اتفاق
+- **armature** — زنجیرهٔ استخوان‌های کنترل شکل
+- **arrive** — کاهش سرعت نزدیک مقصد
+- **asset-budget** — کران polygon، texture و زمان draw
+- **asset-closure** — مجموعهٔ تمام وابستگی‌های قابل‌رسیدن
+- **asset-dependency** — نیاز یک منبع به فایل یا شناسهٔ دیگر
+- **asset-ref** — دستهٔ تایپ‌دار نگهدارندهٔ عمر منبع
+- **assignment** — نگاشت واحد به slot
+- **assignment-bid** — امتیاز رقابت برای نقش
+- **astar** — جست‌وجوی مسیر با هزینهٔ گذشته و تخمین باقی‌مانده
+- **attenuation** — کاهش شدت با فاصله
+- **awareness** — انباشت شواهد حسی
+- **axis-conversion** — نگاشت جهت‌های up/forward میان ابزارها
+- **backlog** — فهرست اولویت‌دار کار و نتیجهٔ قابل مشاهده
+- **ballistic** — مسیر با شتاب ثابت در مدل ساده
+- **basis** — بردارهای پایه برای بیان یک مختصات
+- **beat** — تغییر کوچک هدف یا ارزش صحنه
+- **behaviour-tree** — ترکیب سلسله‌مراتبی شرط و اکشن
+- **bezier** — منحنی کنترل‌شده با چند نقطه
+- **bind-pose** — ژست مرجع پیوند مدل با rig
+- **binding** — نگاشت امضای AngelScript به پیاده‌سازی host
+- **blackboard** — ذخیرهٔ state و شواهد تصمیم
+- **bottleneck** — بخش تعیین‌کنندهٔ زمان frame
+- **bounding-sphere** — کره‌ای که mesh را تقریب بیرونی می‌کند
+- **branch-coverage** — پیمایش مسیرهای معتبر و خطا
+- **bundle** — آرشیو Git قابل clone offline
+- **call-site** — محل استفاده از API یا تابع
+- **callback** — تابع کاربر با امضای مورد انتظار host
+- **camera-basis** — محورهای جهت‌دهی حرکت از مبنای دید
+- **camera-boom** — segment میان نقطهٔ دنبال‌شدن و محل دوربین
+- **camera-discontinuity** — گسست position یا orientation بین دو frame
+- **camera-profile** — تنظیمات هدف، projection، محدودیت حرکتی و smoothing
+- **camera-shake** — افست نمایشی روی camera فعلی
+- **cancel-window** — بازه‌ای که transition پیش از پایان recovery مجاز است
+- **capability-matrix** — جدول امکان، منبع و آزمون هر extension
+- **caption** — توضیح نوشتاری رویداد صوتی
+- **checkpoint** — وضعیت معتبر برای ازسرگیری
+- **checksum** — اثر انگشت بایت فایل برای سنجش برابری
+- **choice-consequence** — تغییر وضعیت یا تجربه در پاسخ به انتخاب
+- **chokepoint** — نقطهٔ باریک با ظرفیت عبور محدود
+- **ci** — اجرای تکرارپذیر چک روی commit
+- **clearance** — فاصلهٔ رزرو قبل از مانع
+- **collision-mesh** — هندسهٔ مستقلی برای آزمون تماس
+- **combat-contract** — رابط داده، وضعیت و event در بازی
+- **combo** — دنبالهٔ حرکت‌ها تحت قوانین انتقال
+- **command** — قصد کاربر مستقل از نوع device
+- **command-preview** — نمایش موقت اثر فرمان پیش از ثبت
+- **command-revision** — نسل صف برای تشخیص پیام دیررس
+- **confirmation-boundary** — لحظه‌ای که پیش‌نمایش به فرمان واقعی تبدیل می‌شود
+- **constraint** — شرط روی state و رابطهٔ اجسام
+- **constraint-drift** — لغزش از رابطهٔ هدف بعد از گام‌های شبیه‌سازی
+- **constraint-limit** — مرز زاویه یا جابجایی مجاز joint
+- **contact-set** — هویت‌هایی که در window مجاز تماس گرفته‌اند
+- **context** — مجموعهٔ رجیسترها و وضعیت اجرای script
+- **continuous-collision** — بررسی مسیر بین دو state متوالی
+- **contrast** — نسبت luminance دو زمینه
+- **cooldown** — مدت تا دسترسی دوباره
+- **coordination-slot** — مجوز محدود مشارکت گروهی
+- **critical-path** — زنجیرهٔ وابستگی با بیشترین زمان تکمیل
+- **cross-product** — بردار عمود با جهت وابسته به ترتیب و قرارداد دست
+- **cue-contract** — جهت و مدت و زمان یک نشانه
+- **culling** — حذف کامل شیء خارج دید
+- **curve-continuity** — هم‌راستایی یا برابری مشتق در نقطهٔ اتصال
+- **data-driven-move** — حرکت ساخته‌شده با دادهٔ تعریف‌شده و رفتار مشترک
+- **deadzone** — بازه‌ای که drift دستگاه در آن بی‌اثر است
+- **decay** — افت شواهد بدون دادهٔ تازه
+- **decision-margin** — کمترین اختلاف لازم برای تعویض انتخاب
+- **definition-of-done** — مجموعهٔ شرایط برای بسته شدن کار
+- **derivative** — نرخ تغییر لحظه‌ای کمیت
+- **dialogue-node** — متن یا عمل واحد با ورودی و خروجی
+- **diegetic-cue** — نشانهٔ درون جهان با کارکرد روایی
+- **discretization-error** — اختلاف ناشی از گام محدود
+- **distribution-scope** — محدودهٔ مخاطب و کانال تحویل
+- **dodge-window** — بازهٔ گذر از hit طبق قانون طراحی
+- **dot-product** — ضرب داخلی که تطابق دو جهت را اندازه می‌گیرد
+- **double-cover** — دو quaternion علامت‌معکوس برای rotation یکسان
+- **draw-call** — فرمان CPU برای یک عملیات رسم
+- **ducking** — کم کردن گروه صوتی در حضور cue مهم
+- **edge-loop** — حلقه‌ای برای توزیع تغییر شکل
+- **editor-camera** — camera object مخصوص ویرایش و مشاهده
+- **effect-budget** — حد زمان/تعداد عناصر VFX
+- **encounter** — موقعیت تصمیم و فشار زمان‌مند
+- **end-effector** — انتهای زنجیرهٔ حرکت
+- **engagement-slot** — مجوز محدود برای فشار مستقیم NPC
+- **engine-boundary** — نقطهٔ تماس میان دو زیرسیستم
+- **engine-pin** — commit ثابت مرجع source
+- **env-object** — شیء محیطی با descriptor مدل
+- **environment-slice** — یک سطح کامل جهت تجربه و آزمون
+- **environmental-story** — اطلاعات داستانی از شکل و کارکرد محیط
+- **expected-value** — میانگین ارزش پیامدهای وزن‌دار
+- **experience-layer** — مصرف مشترک event توسط HUD، صوت و VFX
+- **expiry** — آخرین زمان معتبر ورودی buffered
+- **exponential-damping** — کاهش نمایی فاصله تا مقصد
+- **faction** — گروه دارای منافع و قاعدهٔ عمل
+- **fairness** — فرصت قابل خواندن برای تصمیم
+- **fallback-path** — عمل جایگزین در نبود مسیر معتبر
+- **feedback-cue** — علامت دیداری، متنی یا صوتی نتیجه
+- **feedback-loop** — اثر نتیجهٔ تصمیم روی ظرفیت آینده
+- **fixed-tick** — گام هم‌اندازهٔ simulation
+- **fixture** — دادهٔ ثابت با انتظار صریح
+- **focus** — عنصر مالک navigation یا عمل سطح
+- **focus-trap** — ماندن ورودی در یک حوزهٔ UI در طول تعامل
+- **fog-density** — نرخ جذب/پراکنش مدل در طول مسیر
+- **formation** — چیدمان نسبی چند واحد
+- **fov** — گسترهٔ زاویه‌ای دید
+- **frame-budget** — حد زمانی یک render frame
+- **frame-time** — مدت هر frame به میلی‌ثانیه
+- **frustum** — حجم بین صفحه‌های دید
+- **fsm** — حالت گسسته به همراه گذارهای محدود
+- **generation** — نسلِ slot برای تشخیص handle قدیمی
+- **gesture** — ریتم و جهت نیرو در pose
+- **greybox** — آزمایش فضا با هندسهٔ ساده و ابعاد قابل تغییر
+- **half-life** — مدتی که خطا نصف می‌شود
+- **handle** — ارجاع script به یک شیء native
+- **handover** — مجموعهٔ artifact، نسخه و دستور بازسازی
+- **heuristic** — حد پایین مناسب برای برآورد هزینه
+- **hit-confirm** — شرط ورود به شاخه پس از رویداد hit
+- **hit-ledger** — مجموعهٔ targetهای مصرف‌شده برای attack instance
+- **hitbox** — حجم تولیدکنندهٔ تماس در بازی
+- **hitstop** — مکث محسوس محدود پس از تماس
+- **homogeneous** — نمایش ۴بعدی برای جابجایی و projection
+- **hotspot** — ناحیه یا شیء محرک رویداد
+- **hud** — نمای لحظه‌ای state بازیکن و جهان
+- **hurtbox** — حجم دریافت‌کنندهٔ تماس
+- **hysteresis** — مرز متفاوت برای ورود و خروج
+- **idempotency** — اثر تکرار یک رویداد همان نتیجهٔ اجرای یک‌بار
+- **import-gate** — معیار تأیید پذیرش دارایی واردشده
+- **impulse** — تغییر تکانه در اثر تماس یا نیرو
+- **influence-map** — نقشهٔ هزینه یا فرصت
+- **input-buffer** — نگه‌داری edge برای فرصت بعدی
+- **input-edge** — گذار از آزاد به فشرده یا برعکس
+- **input-routing** — ارسال رویداد به مالک mode یا controller
+- **input-to-photon** — تأخیر از ورودی تا نور صفحه
+- **instancing** — ترسیم چند نمونه از mesh با دادهٔ per-instance
+- **integration** — انباشت نرخ برای برآورد state آینده
+- **inverse-bind** — نگاشت نقطه از bind space به فضای bone
+- **inverse-kinematics** — حل وضعیت jointها برای انتهای هدف
+- **isometric** — نمای orthographic با یکسانی کاهش مقیاس سه محور
+- **knockback** — تغییر حرکت نمایشی پس از hit بازی
+- **lambert** — مدل diffuse وابسته به dot نرمال و نور
+- **landmark** — عنصر هدایتگر مکان و هدف
+- **last-known-position** — موقعیت آخرین مشاهدهٔ معتبر
+- **lerp** — ترکیب وزنی affine بین دو نقطه
+- **level-metrics** — اندازهٔ مسیر و شیء برای رفتار هدف
+- **license-provenance** — سند صاحب و مجوز هر دارایی
+- **line-of-sight** — مسیر آزاد مشاهده میان دو نقطه
+- **lock-on** — نگه داشتن یک هدف فعال تا گسست معتبر
+- **lod** — نمایش جایگزین با جزئیات متفاوت
+- **log-evidence** — شاهد زمان‌دار و نسخه‌دار از رخداد
+- **logical-action** — عملی که mapping device آن را تولید می‌کند
+- **manifest** — متادیتای mod.xml که loader می‌خواند
+- **marker** — زمان مشخص event در clip
+- **max-acceleration** — کران نرخ تغییر سرعت
+- **merge-node** — نقطهٔ اتصال دو شاخه با شرط‌های معتبر
+- **milestone** — نقطهٔ تحویل دارای نتیجهٔ داوری‌پذیر
+- **mipmap** — سطح کاهش‌یافتهٔ یک texture
+- **mission-contract** — رابط مقصد، state، پیام و نتیجه
+- **mod-conflict** — برخورد نام یا asset میان مدهای فعال
+- **mod-package** — پوشه‌ای که موتور به طور مستقل کشف می‌کند
+- **mode-integrity** — حفظ مالکیت ورودی و state هنگام جابه‌جایی
+- **mode-switch** — انتقال اتمی مالک input بین حالت‌ها
+- **momentum** — جرم ضرب در سرعت
+- **move-graph** — گراف حرکت‌ها و شروط گذار
+- **native-conversion** — تبدیل یک فایل هنری به فرمتی که engine می‌خواند
+- **native-smoke** — بررسی کوچک در binary واقعی
+- **navmesh** — نمایش سطح قابل حرکت برای مسیر یابی
+- **normal-map** — بافت جهت‌های سطح
+- **normalization** — حفظ جهت با تبدیل طول به یک
+- **npc-policy** — قاعدهٔ انتخاب عمل agent بازی
+- **object-id** — شناسهٔ منطقی entity در scene
+- **occluder** — هندسهٔ مسدودکنندهٔ مشاهده
+- **occlusion** — مسدود شدن دید از سوی هندسه
+- **order** — فرمان نسخه‌دار به یک actor
+- **order-queue** — ترتیب اجرای دستورها
+- **orthogonal-residual** — بخش باقی‌ماندهٔ عمود بر محور
+- **orthographic** — projection با مقیاس ثابت نسبت به عمق
+- **p95** — آستانهٔ رتبه‌ای ۹۵ درصد یک مجموعه
+- **padding** — فاصلهٔ حفاظت بین جزیره‌های UV
+- **parry** — پاسخ دقیق زمانی با پنجرهٔ محدود
+- **particle-lifetime** — مدت حضور هر ذره
+- **percentile** — مقداری در موقعیت تعریف‌شدهٔ یک توزیع
+- **perspective** — projection با کاهش اندازه با عمق
+- **phys-step** — به‌روزرسانی محدود state فیزیک در tick
+- **pinching** — فشردگی نامطلوب شکل کنار joint
+- **planar-motion** — حرکت روی صفحهٔ افقی
+- **playtest** — آزمون یک مسئله با مشاهدهٔ بازیکن
+- **pole-target** — جهت ترجیحی خم
+- **pose** — وضعیت استخوان‌ها در یک لحظه
+- **pose-mask** — ضریب اثر لایه برای هر joint
+- **posture** — ظرفیت تحمل فشار و هزینهٔ دفاع
+- **present-time** — زمان ارائهٔ فریم به نمایشگر
+- **procedural-art** — دارایی تولیدشده با الگوریتم اصیل
+- **profile** — مشاهدهٔ زمان‌بندی CPU و GPU همراه با زمینه
+- **profile-invariant** — رفتار ثابتی که تمام profileها باید حفظ کنند
+- **progression** — تغییر قابلیت یا محتوای قابل‌دسترسی در زمان
+- **projection** — بخش موازی بردار در امتداد محور
+- **quaternion** — نمایش چهار مؤلفه‌ای rotation واحد
+- **quest-flag** — ماندگاری یک واقعیت gameplay
+- **ragdoll** — بازنمایی فیزیکی حرکت بدن با اجسام و قیود
+- **raycast** — پرسش تقاطع پرتو با جهان
+- **reaction-event** — رخداد واحد مبنا برای صدا، pose و camera
+- **recovery** — فاصله تا بازگشت کنترل
+- **reduced-motion** — حالت کاهش حرکت و تکان برای راحتی
+- **redundant-cue** — نشانهٔ دوم مستقل برای نتیجه
+- **registration** — خطی که تابع را به محیط script عرضه می‌کند
+- **regression** — شکست رفتاری که قبلاً قبول شده بود
+- **regression-triage** — نسبت دادن شکست به ورودی/مرحلهٔ مشخص
+- **relative-luminance** — روشنایی خطی نرمال‌شده
+- **relative-path** — مسیر منطقی داخل بسته
+- **release-blocker** — شرطی که تنها پس از رفع آن انتشار مجاز می‌شود
+- **release-candidate** — بستهٔ قابل بررسی پیش از اعلام انتشار
+- **remapping** — انتخاب binding دیگر برای action
+- **render-pass** — گذر رندر با ورودی و هدف مشخص
+- **repeatable-save** — دادهٔ ذخیرهٔ قابل بازپخش
+- **replay** — دنبالهٔ ورودی پایدار و گزارش خروجی
+- **reproducible-build** — بازسازی نتیجه از ورودی نسخه‌دار
+- **research-bias** — اثر سؤال یا نمونه بر اندازه‌گیری
+- **reset-contract** — توافق صریح دربارهٔ stateهای پاک‌شده و باقی‌مانده
+- **resolution** — انتخاب فایل فیزیکی از یک مسیر منطقی
+- **resource-stock** — موجودی انباشتهٔ منبع
+- **response-latency** — مدت بین edge ورودی و نخستین پاسخ درک‌شده
+- **rest-offset** — اختلاف حالت مرجع بین source و target
+- **rest-transform** — تبدیل هندسی در pose پایه
+- **restitution** — نسبت سرعت جدایی به سرعت نزدیک‌شدن در راستای normal
+- **retargeting** — نگاشت motion بین دو اسکلت
+- **rig-contract** — نام‌ها، جهت bone و روابط parent
+- **risk-register** — فهرست شرط، اثر و اقدام هر ریسک
+- **risk-reward** — موازنهٔ ارزش پیامد و امکان خطا
+- **root-motion** — جابجایی شخصیت از خود clip
+- **sampling-interval** — فاصلهٔ زمانی میان دو measurement
+- **save-schema** — قرارداد نسخه‌دار دادهٔ ذخیره
+- **scene-graph** — ساختار مدیریت اشیا و وضعیت صحنه
+- **schema** — قرارداد ساختار داده
+- **scope** — کران تعهدات یک تحویل
+- **screen-error** — اندازهٔ خطای قابل دید در تصویر
+- **selection-rectangle** — محدودهٔ دو بعدی انتخاب
+- **selector-node** — اولین شاخهٔ غیر failure را انتخاب می‌کند
+- **semi-implicit-euler** — ابتدا سرعت سپس مکان را به‌روزرسانی می‌کند
+- **separation** — نیروی محلی فاصله‌گذاری agentها
+- **sequence-node** — فرزندان را تا اولین non-success بررسی می‌کند
+- **shader-stage** — مرحلهٔ پردازش vertex یا fragment
+- **shadowing** — گزینش فایل mod برای نامی که core هم دارد
+- **silhouette** — خط بیرونی که از فاصله هویت را نشان می‌دهد
+- **skin-weight** — تأثیر bone بر هر vertex
+- **sky-dome** — پوشش دید دوردست یا بافت جهت‌دار
+- **slerp** — درون‌یابی روی کرهٔ واحد با سرعت زاویه‌ای ثابت
+- **slot-offset** — بردار نسبی موقعیت به مرکز
+- **soft-lock** — حالت زنده بدون مسیر معتبر پیشرفت
+- **source-anchor** — پیوند immutable از نماد یا literal به path و خط
+- **spacing** — گام جابجایی بین frameهای پیاپی
+- **spline** — چند قطعهٔ منحنی متصل
+- **staging** — چیدمان عناصر برای فهم کنش
+- **stakes** — چیزی که به دلیل تصمیم تغییر ارزش می‌دهد
+- **stamina** — منبع محدود اکشن در بازی
+- **startup** — فاصلهٔ ورود تا نخستین فریم فعال
+- **steering** — تغییر سرعت یا جهت برای دنبال کردن حرکت
+- **strafe** — حرکت جانبی مستقل از جهت نگاه
+- **subsystem** — گروه قرارداد و دادهٔ هم‌مسئولیت
+- **tactical-mode** — حالت انتخاب و فرمان با camera profile
+- **target-score** — تابع رتبه‌بندی فاصله و زاویه
+- **task-success** — اتمام یک هدف تعریف‌شده
+- **team-filter** — قاعدهٔ مالکیت واحد قابل کنترل
+- **telegraph** — نشانه‌ای پیش از زمان resolve
+- **terminal-node** — نقطهٔ معتبر پایان گراف روایت
+- **terminal-state** — حالت پایان که با ورودی عادی تغییر نمی‌کند
+- **terrain** — سطح بزرگ طبیعی یا heightfield
+- **texel** — عنصر نمونه‌برداری texture
+- **texture-footprint** — حجم تقریبی دادهٔ texture
+- **threat-rank** — اولویت قابل ثبت برای کسب slot
+- **time-of-impact** — نخستین زمان تماس در یک بازه
+- **topology** — نحوهٔ اتصال رأس و یال به سطح
+- **total-conversion** — جایگزینی منسجم قواعد و هویت پروژه روی موتور موجود
+- **transform** — نگاشت نقطه یا جهت میان فضاها
+- **transmittance** — سهم نور باقی‌مانده در مسیر
+- **trigonometry** — رابطهٔ زاویه و طول مؤلفه‌ها
+- **ui-clock** — ساعت جداگانه برای دیده‌شدن شرایط رابط
+- **ui-focus** — اولویت رویداد برای شیء یا رابط فعال
+- **upkeep** — هزینهٔ دوره‌ای پایدار
+- **utility-score** — امتیاز تخمینی برای مقایسهٔ اعمال
+- **uv-island** — ریزناحیهٔ مستقل در UV
+- **validation-matrix** — دلایل آزمون برای هر قابلیت
+- **validation-scope** — دامنهٔ تست و مرز نتیجه
+- **value-grouping** — یکپارچه کردن روشنایی برای نظم دید
+- **velocity** — مشتق موقعیت نسبت به زمان
+- **vertical-slice** — قطعهٔ باریکی که مسیر کاربر را سرتاسر نشان می‌دهد
+- **visual-read** — قابلیت تشخیص کنش از شکل
+- **weight-normalization** — تبدیل مجموع وزن به یک
+- **workbench** — سطح ابزار و fixture تشخیصی
+- **world-rule** — قانون ثابت جهان برای آزمون روایت
+- **write-root** — ریشهٔ داده‌ای که موتور در اجرای محلی می‌نویسد

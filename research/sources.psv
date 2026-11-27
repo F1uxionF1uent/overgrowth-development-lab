@@ -21,7 +21,7 @@ MDA|MDA: A Formal Approach to Game Design and Game Research|Robin Hunicke; Marc 
 SCHELL|The Art of Game Design: A Book of Lenses|Jesse Schell|2019|book|https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059|purchase|Experience, iteration, mechanics and playtesting|C01 C05 C09 C11 C12|isbn=9781138632059;edition=3
 SALEN|Rules of Play: Game Design Fundamentals|Katie Salen; Eric Zimmerman|2003|book|https://mitpress.mit.edu/9780262240451/rules-of-play/|purchase|Meaningful Play and Games as Systems|C01 C08 C11|isbn=9780262240451
 DORMANS|Game Mechanics: Advanced Game Design|Ernest Adams; Joris Dormans|2012|book|https://www.informit.com/store/game-mechanics-advanced-game-design-9780321820273|purchase|Resources, feedback and emergence|C05 C08|isbn=9780321820273
-KOSTER|A Theory of Fun for Game Design|Raph Koster|2013|book|https://www.oreilly.com/library/view/a-theory-of/9781449363178/|purchase|Learning patterns and game feedback|C01 C05 C11|isbn=9781449363178;edition=2
+KOSTER|A Theory of Fun for Game Design|Raph Koster|2013|book|https://theoryoffun.com/|purchase|Learning patterns and game feedback|C01 C05 C11|edition=2
 TYNAN|Designing Games: A Guide to Engineering Experiences|Tynan Sylvester|2013|book|https://www.oreilly.com/library/view/designing-games/9781449338015/|purchase|Designing decisions and feedback|C05 C07 C08 C11|isbn=9781449338015
 MIT-LAB|MIT Game Lab|Massachusetts Institute of Technology||website|https://gamelab.mit.edu/|free|Research and games for comparing mechanics|C01 C08 C12
 CALARTS|Experimental Animation|California Institute of the Arts||website|https://calarts.edu/academics/programs-and-degrees/bfa-experimental-animation|institution|Animation education and portfolio comparison|C06 C09
@@ -83,7 +83,7 @@ BLEND-OBJ|Wavefront OBJ: Blender 4.3|Blender Foundation||documentation|https://d
 BLEND-STUDIO|Blender Studio training|Blender Studio||directory|https://studio.blender.org/training/|mixed|Rigging and modeling workflows|C06 C09
 GRANT|Grant Abbitt Blender tutorials|Grant Abbitt||channel|https://www.youtube.com/@grabbitt|free|Original character blockout and topology practice|C06
 DIKKO|Dikko Blender tutorials|Richard Shilling||channel|https://www.youtube.com/@Dikko|free|Topology, rigging and character workflow|C06
-PICAUT|Pierrick Picaut Blender animation tutorials|Pierrick Picaut||channel|https://www.youtube.com/@PierrickPicaut|free|Rigging and acting exercises|C06
+PICAUT|Pierrick Picaut Blender animation tutorials|Pierrick Picaut||channel|https://www.youtube.com/channel/UCXxtsisIDLiiL6YZFrORkUg|free|Rigging and acting exercises|C06
 ANIM-MENTOR|Animation Mentor blog|Animation Mentor||website|https://www.animationmentor.com/blog/|free|Animation principles and critique|C06
 MIXAMO|Mixamo|Adobe||service|https://www.mixamo.com/|account|Auto-rig comparison, review rights and dependencies first|C06
 WILLIAMS|The Animator’s Survival Kit|Richard Williams||book|https://www.faber.co.uk/product/9780571238347-the-animators-survival-kit/|purchase|Timing, spacing and walks|C06|isbn=9780571238347
@@ -108,8 +108,8 @@ FZD|FZD School of Design|Feng Zhu||website|https://fzdschool.com/|mixed|Composit
 BUCCI|Marco Bucci painting tutorials|Marco Bucci||channel|https://www.youtube.com/@marcobucci|free|Value grouping, color and atmosphere|C09
 POLYCOUNT|Polycount Wiki|Polycount contributors||website|https://wiki.polycount.com/wiki/Polycount|free|Game-art topology and texture vocabulary|C06 C09
 ARTTRICKS|Game Art Tricks|Simon Trümpler||website|https://simonschreibt.de/game-art-tricks/|free|Environment shader, art and visibility breakdowns|C09
-GURNEY|Color and Light|James Gurney|2010|book|https://jamesgurney.com/products/color-and-light-a-guide-for-the-realist-painter|purchase|Atmospheric perspective, color and value structure|C09|isbn=9780740797712
-FRAMEINK|Framed Ink|Marcos Mateu-Mestre|2010|book|https://designstudiopress.com/products/framed-ink-drawing-and-composition-for-visual-storytellers|purchase|Composition and staging|C09 C10|isbn=9781933492957
+GURNEY|Color and Light|James Gurney|2010|book|https://publishing.andrewsmcmeel.com/book/color-and-light/|purchase|Atmospheric perspective, color and value structure|C09|isbn=9780740797712
+FRAMEINK|Framed Ink|Marcos Mateu-Mestre|2010|book|https://ingramacademic.com/products/framed-ink-9781933492957|purchase|Composition and staging|C09 C10|isbn=9781933492957
 TOTTEN|An Architectural Approach to Level Design|Christopher W. Totten||book|https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138082712|purchase|Space, affordances and narrative movement|C09 C10|isbn=9781138082712
 SHADERS|The Book of Shaders|Patricio Gonzalez Vivo; Jen Lowe||book|https://thebookofshaders.com/|free|Uniforms, shaping functions, patterns and noise|C09
 SCRATCHAPIXEL|Scratchapixel|Scratchapixel contributors||course|https://www.scratchapixel.com/|free|Projection, shading, optics and rays|C03 C04 C09

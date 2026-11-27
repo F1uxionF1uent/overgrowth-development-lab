@@ -1,0 +1,7 @@
+{
+ "principle": ["hysteresis","idempotency","fairness","license-provenance","conservative-culling","mode-integrity"],
+ "mathematical_object": ["quaternion","basis","dot-product","cross-product","bezier","spline","aabb","relative-luminance","momentum"],
+ "algorithm": ["astar","semi-implicit-euler","slerp","continuous-collision","linear-blend-skinning","projection","inverse-kinematics"],
+ "data_structure": ["scene-graph","order-queue","blackboard","hit-ledger","move-graph","fsm","asset-closure"],
+ "mechanic": ["lock-on","hitstop","posture","stamina","parry","formation","progression","dodge-window","encounter"]
+}

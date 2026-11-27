@@ -143,7 +143,7 @@ def main(check):
     map_lessons(records)
     save_jsonl(HERE / "source-catalog.jsonl", records)
     with (HERE / "source-catalog.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(records[0]))
+        writer = csv.DictWriter(handle, fieldnames=list(records[0]), lineterminator="\n")
         writer.writeheader()
         for item in records:
             writer.writerow({key: json.dumps(value, ensure_ascii=False) if isinstance(value, list) else value
@@ -157,6 +157,27 @@ def main(check):
         out.append(f"| {item['id']} | [{item['title']}]({url}) | {item['access_status']}{alt} | "
                    f"{', '.join(item['module_ids'])} | {item['relevant_sections'][0]} | {item['verification_status']} |")
     (HERE / "source-catalog.md").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
+    shelves = {
+        "books":{"book","book_series"}, "courses":{"course"}, "videos":{"video","channel"},
+        "papers":{"paper"}, "documentation":{"documentation","standard","chapter"},
+        "repositories":{"repository","source_file"},
+    }
+    for folder,kinds in shelves.items():
+        path = HERE / folder / "README.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        entries = [f"# {folder.title()}", "", "[Full catalog](../source-catalog.md)", ""]
+        for reference in records:
+            if reference["resource_type"] not in kinds:
+                continue
+            label = reference["title"]
+            url = reference["access_url"].replace(" ","%20")
+            notes = [reference["relevant_sections"][0]]
+            if reference["library_url"]:
+                notes.append(f"[Library search]({reference['library_url']})")
+            if reference["free_alternative_id"]:
+                notes.append("Free option " + reference["free_alternative_id"])
+            entries.append(f"- **{reference['id']}** · {label}. {' · '.join(notes)}. [Source]({url})")
+        path.write_text("\n".join(entries)+"\n", encoding="utf-8", newline="\n")
     print({v: sum(r["verification_status"] == v for r in records) for v in sorted({r["verification_status"] for r in records})})
 
 if __name__ == "__main__":

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "node_types": [
+    "concept","principle","mathematical_object","algorithm","data_structure","mechanic","engine_system",
+    "source_file","symbol","api","asset","resource","book","chapter","video","lecture","lesson","exercise",
+    "experiment","requirement","decision","test","capstone","mastery","task","module"
+  ],
+  "relations": [
+    "PREREQUISITE_OF","PART_OF","IMPLEMENTS","USES","EXPOSES","CALLS","DEPENDS_ON","TEACHES","EXPLAINS",
+    "DEMONSTRATES","REFERENCES","DEFINED_IN","VERIFIED_BY","VALIDATES","SUPPORTED_BY","CONTRADICTS","EXTENDS","ASSESSES"
+  ],
+  "verification_labels": ["authored","static","fixture","reachable","unconfirmed","pending","required_approval","historical"]
+}

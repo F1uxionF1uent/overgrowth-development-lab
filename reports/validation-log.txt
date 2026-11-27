@@ -1,0 +1,19 @@
+PASS source exports (13655, 1395, 63)
+PASS curriculum (101, 12)
+PASS catalog (229, Counter({'title_matched': 146, 'reachable': 52, 'restricted': 24, 'http_error': 6, 'not_found': 1}))
+PASS graph (1005, 3298, 16)
+20 original arena files match
+4 original PCM cues verified
+PASS mod and archive (26, 2, Counter({'.png': 8, '.xml': 8, '.obj': 5, '.wav': 4, '.as': 1}))
+PASS Manim source 32
+PASS repository paths and syntax (397, 688)
+test_authored_fixture_expectations (test_lab.CurriculumTests.test_authored_fixture_expectations) ... ok
+test_two_exclusive_mission_endings (test_lab.CurriculumTests.test_two_exclusive_mission_endings) ... ok
+test_never_target_commercial_install (test_lab.DeploymentTests.test_never_target_commercial_install) ... ok
+test_preview_copy_backup_and_preserve_modified_existing_file (test_lab.DeploymentTests.test_preview_copy_backup_and_preserve_modified_existing_file) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.036s
+
+OK
+PASS: pinned TinyXML loader and actual AngelScript package, two manifests, gate order, victory, defeat, resets, pause and workbench probes (fixture host)

@@ -25,6 +25,7 @@ static FixtureCharacter subject{1};
 static std::map<int, FixtureObject> objects;
 static std::map<string, string> hud;
 static std::vector<string> logs;
+static std::vector<string> sounds;
 static string pressed;
 static bool menu_paused = false;
 static bool character_loaded = false;
@@ -69,6 +70,7 @@ static void RecordDebug(string key, string message, float lifetime) {
     hud[key] = message;
 }
 static void RecordLog(int, const string& event) { logs.push_back(event); }
+static int PlaySound(string path) { sounds.push_back(path); return 0; }
 static string GetVersion() { return "standalone-fixture"; }
 static asQWORD Counter() { return ++ticks; }
 static asQWORD Frequency() { return 1000000; }
@@ -126,6 +128,7 @@ static void RegisterFixture() {
                                                asFUNCTION(RecordLog), asCALL_CDECL), "Log");
     Registered(engine->RegisterGlobalFunction("void DebugText(string key, string display_text, float lifetime)",
                                                asFUNCTION(RecordDebug), asCALL_CDECL), "DebugText");
+    Registered(engine->RegisterGlobalFunction("int PlaySound(string path)", asFUNCTION(PlaySound), asCALL_CDECL), "PlaySound");
     Registered(engine->RegisterGlobalFunction("string GetBuildVersionShort()", asFUNCTION(GetVersion), asCALL_CDECL), "build version");
     Registered(engine->RegisterGlobalFunction("uint64 GetPerformanceCounter()", asFUNCTION(Counter), asCALL_CDECL), "performance counter");
     Registered(engine->RegisterGlobalFunction("uint64 GetPerformanceFrequency()", asFUNCTION(Frequency), asCALL_CDECL), "frequency");
@@ -221,10 +224,18 @@ static void Verify(const string& root) {
     Require(hud.at("white-rim.drill").find("ready") != string::npos, "message reset");
     hud.clear();
     Step(mod, "f10");
-    Require(hud.empty(), "probe toggle off");
+    Require(hud.count("white-rim.drill") && !hud.count("white-rim.camera"), "probe toggle off, drill caption retained");
     Step(mod, "f10");
     Require(hud.count("white-rim.camera") && hud.count("white-rim.object") &&
             hud.count("white-rim.performance"), "camera/object/counter probes");
+
+    Require(sounds.size() == 5, "one sound per state transition");
+    for (const auto& cue : sounds) Require(bool(std::ifstream(root + "/" + cue)), "packaged sound: " + cue);
+    Step(mod, "f9");
+    camera.pos = {0, 2, 0};
+    Step(mod, "f7");
+    Require(sounds.size() == 5 && hud.at("white-rim.drill").find("off") != string::npos,
+            "mute suppresses audio while retaining captions");
 
     hud.clear();
     const auto* second = first->NextSiblingElement("Level");

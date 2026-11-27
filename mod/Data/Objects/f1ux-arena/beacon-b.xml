@@ -3,6 +3,6 @@
     <Model>Data/Models/f1ux-arena/beacon-b.obj</Model>
     <ColorMap>Data/Textures/f1ux-arena/beacon-b.png</ColorMap>
     <NormalMap>Data/Textures/f1ux-arena/normal.png</NormalMap>
-    <ShaderName>envobject</ShaderName>
+    <ShaderName>envobject #TANGENT</ShaderName>
     <label>Beacon B</label>
 </Object>

@@ -1,0 +1,22 @@
+from|to|relation|note
+OG-BOOT|OG-INIT|CALLS|GameMain engine->Initialize
+OG-BOOT|OG-DISPOSE|CALLS|GameMain engine->Dispose after outer loop
+OG-LOOP|OG-DRAW|CALLS|Gated Engine draw in outer loop
+OG-INIT|OG-MOD-DISCOVER|DEPENDS_ON|Engine Initialize calls Initialize and InitMods then DetectMods
+OG-MOD-DISCOVER|OG-MOD|DEPENDS_ON|DetectMods verifies mod.xml then SetMods handles candidates
+OG-MOD|OG-MOD-LEVEL|CALLS|Manifest loader invokes ParseLevel
+OG-LOAD|OG-LOAD-DATA|CALLS|Load orchestration invokes loader including threaded path
+OG-LOAD-DATA|OG-LEVEL-DATA|CALLS|LoadLevelData invokes LevelLoader
+OG-LEVEL-DATA|OG-LEVEL-XML|CALLS|LoadLevel invokes ParseLevelXML
+OG-LEVEL-DATA|OG-EDITOR-CAMERA|CALLS|Adds editor camera when active camera object is null
+OG-LEVEL-DATA|OG-NAV|CALLS|LoadLevel can fall back to CreateNavMesh
+OG-HOOK|OG-SCRIPT-PATH|CALLS|Level Initialize resolves level-specific script
+OG-HOOK|OG-MOD-ACTIVE|CALLS|Initialize checks active registered level hooks
+OG-HOOK|OG-AS-CAMERA|CALLS|AttachActiveCamera in level context
+OG-HOOK|OG-AS-LEVEL-DOC|EXPOSES|Exports declarations to core game's write root
+OG-HOOK|OG-IMUI|CALLS|Level context attaches IMUI
+OG-PLAY-TICK|OG-SCENE-TICK|CALLS|Unpaused branch updates the scene
+OG-SCENE-TICK|OG-PHYSICS|CALLS|SceneGraph Update advances Bullet world
+OG-PLAY-TICK|OG-LEVEL-UPDATE|DEPENDS_ON|Same unpaused tick invokes level later
+OG-PAUSED-TICK|OG-LEVEL-UPDATE|DEPENDS_ON|Paused loop invokes level callback after UI/input
+OG-ENV|OG-OBJECT|DEPENDS_ON|ObjectFile contains texture, mesh and collision configuration

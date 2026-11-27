@@ -1,0 +1,7 @@
+{
+  "tick_hz": 60,
+  "moves": [
+    {"id":"reed-tap","label":"Reed Tap","startup":4,"active":2,"recovery":8,"cost":2,"posture":4,"cancel_start":8,"cancel_end":10},
+    {"id":"wind-pulse","label":"Wind Pulse","startup":10,"active":3,"recovery":15,"cost":5,"posture":9,"cancel_start":18,"cancel_end":23}
+  ]
+}

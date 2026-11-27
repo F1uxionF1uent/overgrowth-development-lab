@@ -3,6 +3,6 @@
     <Model>Data/Models/f1ux-arena/stone.obj</Model>
     <ColorMap>Data/Textures/f1ux-arena/stone.png</ColorMap>
     <NormalMap>Data/Textures/f1ux-arena/normal.png</NormalMap>
-    <ShaderName>envobject</ShaderName>
+    <ShaderName>envobject #TANGENT</ShaderName>
     <label>Stone</label>
 </Object>

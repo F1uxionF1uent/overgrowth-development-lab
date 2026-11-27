@@ -3,6 +3,7 @@ enum DrillState { Ready, GateOne, GateTwo, Won, Lost }
 DrillState drill = Ready;
 bool sandbox = false;
 bool show_probe = true;
+bool sound_enabled = true;
 float next_sample = 0.0f;
 int transitions = 0;
 
@@ -41,6 +42,14 @@ bool Pressed(const string &in label) {
     return GetInputPressedFiltered(0, label, KIMF_PLAYING | KIMF_LEVEL_EDITOR_GENERAL);
 }
 
+void Signal(DrillState state) {
+    if (!sound_enabled) return;
+    if (state == GateOne) PlaySound("Data/Sounds/f1ux-arena/start.wav");
+    if (state == GateTwo) PlaySound("Data/Sounds/f1ux-arena/gate.wav");
+    if (state == Won) PlaySound("Data/Sounds/f1ux-arena/win.wav");
+    if (state == Lost) PlaySound("Data/Sounds/f1ux-arena/lost.wav");
+}
+
 void ResetDrill() {
     drill = Ready;
     transitions = 0;
@@ -62,6 +71,10 @@ void Update(int is_paused) {
     if (GetMenuPaused()) return;
     if (Pressed("f10")) show_probe = !show_probe;
     if (Pressed("f8")) ResetDrill();
+    if (Pressed("f9")) {
+        sound_enabled = !sound_enabled;
+        next_sample = 0.0f;
+    }
     vec3 probe = camera.GetPos();
     float elapsed = ui_time;
     if (!sandbox) {
@@ -71,6 +84,7 @@ void Update(int is_paused) {
         if (next != drill) {
             drill = next;
             transitions += 1;
+            Signal(drill);
             Log(info, "[WhiteRim] " + StateName(drill));
             next_sample = 0.0f;
         }
@@ -78,6 +92,13 @@ void Update(int is_paused) {
 
     if (elapsed < next_sample) return;
     next_sample = elapsed + 0.25f;
+
+
+    if (!sandbox) {
+        DebugText("white-rim.drill", "White Rim | " + StateName(drill) +
+                  " | F7 interact | F8 reset | F9 cue " + (sound_enabled ? "on" : "off") +
+                  " | transitions " + transitions, 0.75f);
+    }
     if (!show_probe) return;
 
     uint64 frequency = GetPerformanceFrequency();
@@ -85,10 +106,6 @@ void Update(int is_paused) {
     array<int>@ ids = GetObjectIDs();
     int count = ids is null ? 0 : int(ids.length());
     int characters = GetNumCharacters();
-    if (!sandbox) {
-        DebugText("white-rim.drill", "White Rim | " + StateName(drill) +
-                  " | F7 interact | F8 reset | transitions " + transitions, 0.75f);
-    }
     vec3 facing = camera.GetFacing();
     DebugText("white-rim.scene", "Objects " + count + " | Characters " + characters +
               " | paused " + is_paused + " | dt " + FloatString(time_step * 1000.0f, 2) + " ms", 0.75f);

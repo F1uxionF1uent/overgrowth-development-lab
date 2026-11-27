@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "actions": ["Move","Interact","Cancel","ChangeMode","Confirm","Target"],
+  "profiles": [
+    {"id":"workbench","view":"native-editor-fly","mode":"development","authority":"editor-camera","evidence":"native_hook_fixture"},
+    {"id":"arena","view":"native-editor-fly","mode":"training","authority":"editor-camera","evidence":"native_hook_fixture"},
+    {"id":"third","view":"perspective","mode":"action or stealth","authority":"player-controller","evidence":"offline"},
+    {"id":"side","view":"side-perspective","mode":"beat em up or hack and slash","authority":"lane-controller","evidence":"offline"},
+    {"id":"top","view":"orthographic candidate","mode":"isometric tactical","authority":"unit-selection","evidence":"offline"},
+    {"id":"command","view":"top-down candidate","mode":"strategic","authority":"resource and task commands","evidence":"offline"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://github.com/F1uxionF1uent/overgrowth-development-lab/knowledge/schemas/graph.schema.json",
+ "$defs":{
+  "key":{"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_.:/-]*$"},
+  "provenance":{
+   "type":"object","required":["path","origin"],"properties":{"path":{"type":"string","minLength":1},"origin":{"type":"string","minLength":1}},
+   "additionalProperties":true
+  },
+  "node":{
+   "type":"object","required":["id","type","label","provenance","confidence","verification"],
+   "properties":{"id":{"$ref":"#/$defs/key"},"type":{"type":"string","minLength":1},"label":{"type":"string","minLength":1},
+    "provenance":{"$ref":"#/$defs/provenance"},"confidence":{"type":"number","minimum":0,"maximum":1},"verification":{"type":"string","minLength":1}},
+   "additionalProperties":false
+  },
+  "edge":{
+   "type":"object","required":["id","source","target","relation","provenance","confidence","verification"],
+   "properties":{"id":{"$ref":"#/$defs/key"},"source":{"$ref":"#/$defs/key"},"target":{"$ref":"#/$defs/key"},
+    "relation":{"type":"string","pattern":"^[A-Z_]+$"},"provenance":{"$ref":"#/$defs/provenance"},
+    "confidence":{"type":"number","minimum":0,"maximum":1},"verification":{"type":"string","minLength":1}},
+   "additionalProperties":false
+  }
+ },
+ "oneOf":[{"$ref":"#/$defs/node"},{"$ref":"#/$defs/edge"}]
+}

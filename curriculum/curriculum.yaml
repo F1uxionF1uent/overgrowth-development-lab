@@ -857,6 +857,7 @@
         "C03.03"
       ],
       "sources": [
+        "FREYA-5",
         "FREYA-6",
         "DUNN-ROT",
         "FREYA-QUAT"

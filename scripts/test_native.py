@@ -1,5 +1,6 @@
 """Compile the pinned AngelScript and TinyXML harness with an existing g++/clang++."""
 import argparse
+import json
 import os
 from pathlib import Path
 import shutil
@@ -18,6 +19,10 @@ def run(compiler):
     xml = source_root / "Libraries/tinyxml"
     if not (core / "include/angelscript.h").is_file() or not (xml / "tinyxml.h").is_file():
         raise SystemExit("Initialize the pinned reference with scripts/bootstrap_upstream.py --apply")
+    pin = json.loads((ROOT/"upstream/pin.json").read_text(encoding="utf-8"))["commit"]
+    head = subprocess.check_output(["git","-C",str(source_root),"rev-parse","HEAD"],text=True).strip()
+    if head != pin:
+        raise SystemExit(f"Harness expects pinned engine {pin}, found {head}")
     output = ROOT / "build" / ("arena-harness.exe" if os.name == "nt" else "arena-harness")
     output.parent.mkdir(exist_ok=True)
     cpp = sorted((core / "source").glob("*.cpp"))

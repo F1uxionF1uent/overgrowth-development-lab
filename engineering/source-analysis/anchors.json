@@ -680,5 +680,16 @@
     "mode": "static",
     "occurrences": 1,
     "url": "https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Projects/CMakeLists.txt#L58"
+  },
+  {
+    "id": "OG-AS-SOUND",
+    "source_file": "Source/Scripting/angelscript/asfuncs.cpp",
+    "line": 2070,
+    "symbol_or_literal": "int PlaySound(string path)",
+    "summary": "Relative path sound request exposed to script contexts",
+    "sha": "245fe4828631c84c0023d29d1525f5716ccb6106",
+    "mode": "static",
+    "occurrences": 1,
+    "url": "https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L2070"
   }
 ]

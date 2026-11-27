@@ -1,0 +1,29 @@
+{
+  "tests": {
+    "T-REPO": ["Git filesystem, paths and refs","tools/validate.py","static"],
+    "T-INDEX": ["Engine index and SHA anchors","tools/index_engine.py","static"],
+    "T-CATALOG": ["Catalog field integrity and HTTP evidence","tools/research_catalog.py","static"],
+    "T-LESSONS": ["All authored lab fixtures","tests/test_lab.py","fixture"],
+    "T-GRAPH": ["Graph JSONL, CSV and GraphML integrity","tools/validate.py","static"],
+    "T-MANIM": ["Manim syntax and coverage","tools/validate.py","static"],
+    "T-MANIM-RENDER": ["Manim media renders","visualizations/README.md","required_approval"],
+    "T-ASSETS": ["Local mod paths and hashes","tools/validate.py","static"],
+    "T-HARNESS": ["Pinned AngelScript and TinyXML fixture","tests/native/arena_harness.cpp","fixture"],
+    "T-DEPLOY": ["Temp install preview and no overwrite","tests/test_lab.py","fixture"],
+    "T-WINDOWS": ["Installed Windows runtime smoke","reports/NATIVE-SMOKE.md","pending"],
+    "T-RIG": ["Original Nila rig and animation actions","assets/characters/Nila-provenance.json","fixture"],
+    "T-SLICE": ["Offline integration replay","experiments/vertical_slice.py","fixture"]
+  },
+  "experiments": {
+    "engine-index": ["Pinned source and symbol extraction","engineering/source-analysis/coverage.json","T-INDEX"],
+    "source-ledger": ["HTTP access evidence and source match","research/access-evidence.jsonl","T-CATALOG"],
+    "knowledge-export": ["Typed graph export","tools/build_graph.py","T-GRAPH"],
+    "lesson-fixtures": ["Executable course examples","labs/run.py","T-LESSONS"],
+    "slice": ["Cross-module replay","experiments/vertical_slice.py","T-SLICE"],
+    "manim": ["Manim source scenes","visualizations/manim/scenes.py","T-MANIM"],
+    "arena-host": ["Native AngelScript on fixture bindings","tests/native/arena_harness.cpp","T-HARNESS"],
+    "runtime": ["Licensed engine integration","reports/NATIVE-SMOKE.md","T-WINDOWS"],
+    "deployment": ["Isolated package deployment","scripts/deploy_mod.py","T-DEPLOY"],
+    "blender": ["Nila rig bake and preview","labs/animation/build_nila.py","T-RIG"]
+  }
+}

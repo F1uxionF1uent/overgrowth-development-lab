@@ -1,0 +1,23 @@
+{
+  "asset": "Nila",
+  "authorship": "original project asset",
+  "blender": "4.3.2",
+  "format": "Blender editable source",
+  "up": "Z",
+  "forward": "-Y",
+  "bones": 16,
+  "meshes": 21,
+  "weighted_vertices": 882,
+  "max_weight_error": 0.0,
+  "clips": {
+    "Nila_Guard": [
+      1,
+      26
+    ],
+    "Nila_Step": [
+      1,
+      20
+    ]
+  },
+  "native_import": "pending"
+}

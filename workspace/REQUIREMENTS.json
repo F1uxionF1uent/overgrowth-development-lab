@@ -1,0 +1,18 @@
+[
+ {"id":"R01","title":"Private Git, main, feature refs and immutable engine pin","lessons":["C01.02","C12.03"],"tasks":["A1","C1"],"experiments":["engine-index"],"tests":["T-REPO","T-INDEX"]},
+ {"id":"R02","title":"Source intelligence and native extension evidence","lessons":["C02.02","C02.05"],"tasks":["C1","G4"],"experiments":["engine-index","runtime"],"tests":["T-INDEX","T-WINDOWS"]},
+ {"id":"R03","title":"12 modules, authored lessons and 300-hour schedule","lessons":["C01.01","C12.07"],"tasks":["D1"],"experiments":["lesson-fixtures"],"tests":["T-LESSONS"]},
+ {"id":"R04","title":"Curated, deduplicated, accessible research corpus","lessons":["C02.02","C03.05"],"tasks":["B1","B2"],"experiments":["source-ledger"],"tests":["T-CATALOG"]},
+ {"id":"R05","title":"Persistent source-to-skill knowledge and evidence graph","lessons":["C01.03","C12.04"],"tasks":["E1"],"experiments":["knowledge-export"],"tests":["T-GRAPH"]},
+ {"id":"R06","title":"Executable math, AI, animation, graphics and engineering labs","lessons":["C03.10","C07.08"],"tasks":["F1"],"experiments":["lesson-fixtures","slice"],"tests":["T-LESSONS","T-SLICE"]},
+ {"id":"R07","title":"Manim visual sources and representative validation","lessons":["C03.01","C03.07"],"tasks":["F2","F3"],"experiments":["manim"],"tests":["T-MANIM","T-MANIM-RENDER"]},
+ {"id":"R08","title":"White Rim original native mod and floating training arena","lessons":["C01.08","C09.10"],"tasks":["G1","G4"],"experiments":["arena-host","runtime"],"tests":["T-ASSETS","T-HARNESS","T-WINDOWS"]},
+ {"id":"R09","title":"Phoenix Workbench, binding probes, lifecycle and diagnostics","lessons":["C02.10"],"tasks":["G2","G4"],"experiments":["arena-host","runtime"],"tests":["T-HARNESS","T-WINDOWS"]},
+ {"id":"R10","title":"Windows setup detection, dry runs, hashes and safe backups","lessons":["C01.02","C12.03"],"tasks":["G3"],"experiments":["deployment"],"tests":["T-DEPLOY"]},
+ {"id":"R11","title":"Private packaging and free continuous validation","lessons":["C12.04","C12.07"],"tasks":["H1"],"experiments":["deployment","knowledge-export"],"tests":["T-REPO","T-GRAPH","T-ASSETS"]},
+ {"id":"R12","title":"Assessment, mastery, spaced practice and remediation","lessons":["C01.07","C12.02"],"tasks":["D1"],"experiments":["lesson-fixtures"],"tests":["T-LESSONS"]},
+ {"id":"R13","title":"Original humanoid, animation and native data pipeline","lessons":["C06.09"],"tasks":["G5","G6"],"experiments":["blender","runtime"],"tests":["T-RIG","T-WINDOWS"]},
+ {"id":"R14","title":"Camera profiles, control ownership, modes and combat","lessons":["C04.08","C05.10","C07.08","C08.07"],"tasks":["G7","G8"],"experiments":["slice","runtime"],"tests":["T-SLICE","T-WINDOWS"]},
+ {"id":"R15","title":"Original factions, campaign, accessibility and feedback","lessons":["C10.07","C11.07"],"tasks":["G1","G7","G8"],"experiments":["slice","arena-host"],"tests":["T-SLICE","T-HARNESS"]},
+ {"id":"R16","title":"Target laptop smoke and first benchmark","lessons":["C02.09","C12.05"],"tasks":["G4"],"experiments":["runtime"],"tests":["T-WINDOWS"]}
+]

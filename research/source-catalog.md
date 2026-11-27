@@ -26,7 +26,7 @@ Read the module’s free route first. Access results and content claims have sep
 | SCHELL | [The Art of Game Design: A Book of Lenses](https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059) | purchase · free: OG-REPO | C01, C05, C09, C11, C12 | Experience, iteration, mechanics and playtesting | restricted |
 | SALEN | [Rules of Play: Game Design Fundamentals](https://mitpress.mit.edu/9780262240451/rules-of-play/) | purchase · free: OG-REPO | C01, C08, C11 | Meaningful Play and Games as Systems | title_matched |
 | DORMANS | [Game Mechanics: Advanced Game Design](https://www.informit.com/store/game-mechanics-advanced-game-design-9780321820273) | purchase · free: FGC | C05, C08 | Resources, feedback and emergence | title_matched |
-| KOSTER | [A Theory of Fun for Game Design](https://www.oreilly.com/library/view/a-theory-of/9781449363178/) | purchase · free: OG-REPO | C01, C05, C11 | Learning patterns and game feedback | not_found |
+| KOSTER | [A Theory of Fun for Game Design](https://theoryoffun.com/) | purchase · free: OG-REPO | C01, C05, C11 | Learning patterns and game feedback | title_matched |
 | TYNAN | [Designing Games: A Guide to Engineering Experiences](https://www.oreilly.com/library/view/designing-games/9781449338015/) | purchase · free: FGC | C05, C07, C08, C11 | Designing decisions and feedback | title_matched |
 | MIT-LAB | [MIT Game Lab](https://gamelab.mit.edu/) | free | C01, C08, C12 | Research and games for comparing mechanics | http_error |
 | CALARTS | [Experimental Animation](https://calarts.edu/academics/programs-and-degrees/bfa-experimental-animation) | institution · free: BLEND-ANIM | C06, C09 | Animation education and portfolio comparison | title_matched |
@@ -88,7 +88,7 @@ Read the module’s free route first. Access results and content claims have sep
 | BLEND-STUDIO | [Blender Studio training](https://studio.blender.org/training/) | mixed · free: BLEND-ANIM | C06, C09 | Rigging and modeling workflows | restricted |
 | GRANT | [Grant Abbitt Blender tutorials](https://www.youtube.com/@grabbitt) | free | C06 | Original character blockout and topology practice | reachable |
 | DIKKO | [Dikko Blender tutorials](https://www.youtube.com/@Dikko) | free | C06 | Topology, rigging and character workflow | reachable |
-| PICAUT | [Pierrick Picaut Blender animation tutorials](https://www.youtube.com/@PierrickPicaut) | free | C06 | Rigging and acting exercises | not_found |
+| PICAUT | [Pierrick Picaut Blender animation tutorials](https://www.youtube.com/channel/UCXxtsisIDLiiL6YZFrORkUg) | free | C06 | Rigging and acting exercises | reachable |
 | ANIM-MENTOR | [Animation Mentor blog](https://www.animationmentor.com/blog/) | free | C06 | Animation principles and critique | title_matched |
 | MIXAMO | [Mixamo](https://www.mixamo.com/) | account · free: BLEND-ANIM | C06 | Auto-rig comparison, review rights and dependencies first | title_matched |
 | WILLIAMS | [The Animator’s Survival Kit](https://www.faber.co.uk/product/9780571238347-the-animators-survival-kit/) | purchase · free: BLEND-ANIM | C06 | Timing, spacing and walks | title_matched |
@@ -108,13 +108,13 @@ Read the module’s free route first. Access results and content claims have sep
 | LEVELBOOK | [The Level Design Book](https://book.leveldesignbook.com/) | free | C01, C09, C10, C12 | Process, blockout, lighting and playtesting | reachable |
 | LEVEL-BLOCK | [The Level Design Book: Blockout](https://book.leveldesignbook.com/process/blockout) | free | C01, C09 | Metric and iterative geometry blockout | reachable |
 | WOLD | [World of Level Design](https://www.worldofleveldesign.com/) | mixed · free: LEVELBOOK | C09 | Level blockout and environment art workflows | title_matched |
-| 80LEVEL | [80 Level](https://80.lv/) | mixed · free: BLEND-ANIM | C06, C09 | Environment art production breakdowns | unconfirmed |
+| 80LEVEL | [80 Level](https://80.lv/) | mixed · free: BLEND-ANIM | C06, C09 | Environment art production breakdowns | title_matched |
 | FZD | [FZD School of Design](https://fzdschool.com/) | mixed · free: BLEND-ANIM | C06, C09 | Composition, concept iteration and drawing | title_matched |
 | BUCCI | [Marco Bucci painting tutorials](https://www.youtube.com/@marcobucci) | free | C09 | Value grouping, color and atmosphere | reachable |
 | POLYCOUNT | [Polycount Wiki](https://wiki.polycount.com/wiki/Polycount) | free | C06, C09 | Game-art topology and texture vocabulary | http_error |
 | ARTTRICKS | [Game Art Tricks](https://simonschreibt.de/game-art-tricks/) | free | C09 | Environment shader, art and visibility breakdowns | title_matched |
-| GURNEY | [Color and Light](https://jamesgurney.com/products/color-and-light-a-guide-for-the-realist-painter) | purchase · free: LEVELBOOK | C09 | Atmospheric perspective, color and value structure | not_found |
-| FRAMEINK | [Framed Ink](https://designstudiopress.com/products/framed-ink-drawing-and-composition-for-visual-storytellers) | purchase · free: LEVELBOOK | C09, C10 | Composition and staging | not_found |
+| GURNEY | [Color and Light](https://publishing.andrewsmcmeel.com/book/color-and-light/) | purchase · free: LEVELBOOK | C09 | Atmospheric perspective, color and value structure | not_found |
+| FRAMEINK | [Framed Ink](https://ingramacademic.com/products/framed-ink-9781933492957) | purchase · free: LEVELBOOK | C09, C10 | Composition and staging | title_matched |
 | TOTTEN | [An Architectural Approach to Level Design](https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138082712) | purchase · free: LEVELBOOK | C09, C10 | Space, affordances and narrative movement | restricted |
 | SHADERS | [The Book of Shaders](https://thebookofshaders.com/) | free | C09 | Uniforms, shaping functions, patterns and noise | title_matched |
 | SCRATCHAPIXEL | [Scratchapixel](https://www.scratchapixel.com/) | free | C03, C04, C09 | Projection, shading, optics and rays | title_matched |
@@ -149,10 +149,10 @@ Read the module’s free route first. Access results and content claims have sep
 | MANIM | [Manim Community Documentation](https://docs.manim.community/en/stable/) | free | C03, C09, C12 | Scene, coordinates, renderer and CLI guides | title_matched |
 | JSONSCHEMA | [JSON Schema specification](https://json-schema.org/specification) | free | C02, C10, C12 | Draft 2020-12 validation, ID and reference semantics | title_matched |
 | GRAPHML | [GraphML Primer](http://graphml.graphdrawing.org/primer/graphml-primer.html) | free | C02, C08, C12 | Nodes, directed edges, key/data attributes | reachable |
-| FREYA-2 | [Math for Game Devs 2022 Part 2: Spaces & Matrix Transformations](https://www.youtube.com/watch?v=0bUJyuwXV0Y) | free | C03, C04 | Spaces and matrix transformations | reachable |
-| FREYA-4 | [Math for Game Devs 2022 Part 4: Triangles and Trigonometry](https://www.youtube.com/watch?v=KGgkycDmv4I) | free | C03, C09 | Barycentric and mathematical exercises, confirm exact chapter | reachable |
+| FREYA-2 | [Math for Game Devs 2022 Part 2: Solutions for Assignments 1–3](https://www.youtube.com/watch?v=0bUJyuwXV0Y) | free | C03, C04 | Worked assignment solutions 1–3 | reachable |
+| FREYA-4 | [Math for Game Devs 2022 Part 4: Solutions for Assignments 4–6](https://www.youtube.com/watch?v=KGgkycDmv4I) | free | C03, C09 | Worked assignment solutions 4–6 | reachable |
 | FREYA-5 | [Math for Game Devs 2022 Part 5: Trigonometry & Rotations](https://www.youtube.com/watch?v=86MsWRvPjMw) | free | C03, C04 | Trigonometry and rotations | reachable |
-| FREYA-6 | [Math for Game Devs 2022 Part 6: Quaternion Rotations](https://www.youtube.com/watch?v=o6HBZ5XkVg4) | free | C03, C06 | Quaternion rotation practice | reachable |
+| FREYA-6 | [Math for Game Devs 2022 Part 6: Solutions for Assignments 7–11](https://www.youtube.com/watch?v=o6HBZ5XkVg4) | free | C03, C06 | Worked assignment solutions 7–11 | reachable |
 | FREYA-7 | [Math for Game Devs 2022 Part 7: Interpolation & Point Physics](https://www.youtube.com/watch?v=tjTRXzwdU6A) | free | C03, C04, C06 | Interpolation and point physics | reachable |
 | FREYA-8 | [Math for Game Devs 2022 Part 8: Trajectories & Derivatives](https://www.youtube.com/watch?v=XkAuksIABHI) | free | C03, C06 | Trajectories and derivatives | reachable |
 | FREYA-9 | [Math for Game Devs 2022 Part 9: Solutions to the final assignments](https://www.youtube.com/watch?v=sZKfaio97bc) | free | C03 | View after attempting the assignments | reachable |
@@ -161,8 +161,8 @@ Read the module’s free route first. Access results and content claims have sep
 | OG-EDIT-WIKI | [Overgrowth Map Editing](https://wiki.wolfire.com/Overgrowth_Map_Editing) | free | C01, C09 | Legacy map editor workflow | title_matched |
 | OG-TOOL-LIST | [Overgrowth tutorials](https://www.moddb.com/games/overgrowth/tutorials) | mixed · free: OG-REPO | C01, C06 | Historical community workflows | title_matched |
 | OG-MEM | [Overgrowth New Asset Management System](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/New%20Asset%20Management%20System.md) | free | C02, C12 | Asset lifetime and acquisition design history | title_matched |
-| OG-CI | [Overgrowth build workflow snapshot](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.github/workflows/build.yml) | free | C02, C12 | Build jobs and OS matrix at the pin | title_matched |
-| OG-AUX | [Overgrowth submodule Gitlinks declaration](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.gitmodules) | free | C02, C12 | Auxiliary and Proprietary declarations | title_matched |
+| OG-CI | [Overgrowth build workflow snapshot](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.github/workflows/build.yml) | free | C02, C12 | Build jobs and OS matrix at the pin | http_error |
+| OG-AUX | [Overgrowth submodule Gitlinks declaration](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.gitmodules) | free | C02, C12 | Auxiliary and Proprietary declarations | http_error |
 | OG-PROF | [Overgrowth View OpenGL query data script](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Tools/view_gl_query_perf_data.py) | free | C02, C12 | Upstream frame investigation utility | title_matched |
 | OG-THOUGHTS | [Thoughts on How The AI Moves Around](https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Thoughts%20on%20How%20The%20AI%20Moves%20Around.md) | free | C07 | AI movement design record | title_matched |
 | OG-BLENDER | [Overgrowth BlenderScript directory](https://github.com/WolfireGames/overgrowth/tree/245fe4828631c84c0023d29d1525f5716ccb6106/Data/BlenderScript) | free | C06 | Source of legacy import and export scripts | title_matched |

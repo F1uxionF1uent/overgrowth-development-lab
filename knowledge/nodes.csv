@@ -1,0 +1,1006 @@
+id,type,label,provenance,confidence,verification
+system:Main,engine_system,Main,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/main.cpp#L113"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 113}",1.0,static
+source:Source/Main/main.cpp,source_file,Source/Main/main.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/main.cpp#L113"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 113}",1.0,static
+OG-BOOT,symbol,GameMain enters setup and owns process lifetime,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/main.cpp#L113"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 113}",1.0,static
+OG-LOOP,symbol,Outer loop calls Update and gated Draw,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/main.cpp#L214"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 214}",1.0,static
+OG-DISPOSE,symbol,Engine disposal when outer loop ends,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/main.cpp#L281"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 281}",1.0,static
+source:Source/Main/engine.cpp,source_file,Source/Main/engine.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L5884"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 5884}",1.0,static
+OG-INIT,symbol,Native subsystem initialization,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L5884"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 5884}",1.0,static
+OG-POLL,symbol,SDL input and engine mode flags,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L659"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 659}",1.0,static
+OG-PLAY-TICK,symbol,Unpaused fixed simulation tick precedes level script update,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L2181"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2181}",1.0,static
+OG-PAUSED-TICK,symbol,Paused branch drives UI clock and editor camera,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L1728"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1728}",1.0,static
+OG-LOAD,symbol,Load orchestration and transition,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L5597"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 5597}",1.0,static
+OG-LOAD-DATA,symbol,Level data load and scene lifecycle,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L5505"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 5505}",1.0,static
+OG-DRAW,symbol,Frame rendering entry,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L4350"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 4350}",1.0,static
+source:Source/Main/scenegraph.cpp,source_file,Source/Main/scenegraph.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/scenegraph.cpp#L586"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 586}",1.0,static
+OG-SCENE-DRAW,symbol,Scene drawing per draw type,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/scenegraph.cpp#L586"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 586}",1.0,static
+OG-SCENE-TICK,symbol,Scene update implementation,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/scenegraph.cpp#L904"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 904}",1.0,static
+OG-NAV,symbol,Navmesh collection and generation,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/scenegraph.cpp#L1175"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1175}",1.0,static
+system:Internal,engine_system,Internal,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L714"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 714}",1.0,static
+source:Source/Internal/modloading.cpp,source_file,Source/Internal/modloading.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L714"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 714}",1.0,static
+OG-MOD,symbol,Manifest metadata loader,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L714"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 714}",1.0,static
+OG-MOD-ID,symbol,Lowercase alphanumeric plus hyphen mod identifier,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L77"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 77}",1.0,static
+OG-MOD-DISCOVER,symbol,Candidate folders and mod.xml probe,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L2491"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2491}",1.0,static
+OG-MOD-LEVEL,symbol,"Registered level attributes, relative to Data/Levels","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L519"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 519}",1.0,static
+OG-MOD-HOOK,symbol,Supported pinned per-mod level-context field,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L892"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 892}",1.0,static
+OG-MOD-ACTIVE,symbol,Enumerates level hook files of active mods,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L2684"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2684}",1.0,static
+OG-MOD-CONFIG,symbol,Persists active-mod configuration,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/modloading.cpp#L2680"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2680}",1.0,static
+source:Source/Internal/filesystem.cpp,source_file,Source/Internal/filesystem.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/filesystem.cpp#L274"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 274}",1.0,static
+OG-RESOLVE,symbol,Search priority and path flags,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/filesystem.cpp#L274"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 274}",1.0,static
+system:Compat,engine_system,Compat,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Compat/Win/win_compat.cpp#L128"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 128}",1.0,static
+source:Source/Compat/Win/win_compat.cpp,source_file,Source/Compat/Win/win_compat.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Compat/Win/win_compat.cpp#L128"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 128}",1.0,static
+OG-WRITE,symbol,Windows Documents known-folder write root,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Compat/Win/win_compat.cpp#L128"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 128}",1.0,static
+OG-LOG-PATH,symbol,Native log file in write root,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/filesystem.cpp#L621"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 621}",1.0,static
+source:Source/Internal/levelxml.cpp,source_file,Source/Internal/levelxml.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/levelxml.cpp#L237"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 237}",1.0,static
+OG-LEVEL-XML,symbol,Reads legacy root and wrapped Level children,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Internal/levelxml.cpp#L237"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 237}",1.0,static
+system:XML,engine_system,XML,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/XML/level_loader.cpp#L362"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 362}",1.0,static
+source:Source/XML/level_loader.cpp,source_file,Source/XML/level_loader.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/XML/level_loader.cpp#L362"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 362}",1.0,static
+OG-LEVEL-DATA,symbol,"Parses, creates objects, sky, camera and navmesh","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/XML/level_loader.cpp#L362"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 362}",1.0,static
+OG-EDITOR-CAMERA,symbol,Fallback EditorCameraObject,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/XML/level_loader.cpp#L98"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 98}",1.0,static
+system:Objects,engine_system,Objects,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/cameraobject.cpp#L73"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 73}",1.0,static
+source:Source/Objects/cameraobject.cpp,source_file,Source/Objects/cameraobject.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/cameraobject.cpp#L73"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 73}",1.0,static
+OG-CAM-OBJ,symbol,Editor camera script has its own context,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/cameraobject.cpp#L73"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 73}",1.0,static
+system:Game,engine_system,Game,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L112"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 112}",1.0,static
+source:Source/Game/level.cpp,source_file,Source/Game/level.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L112"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 112}",1.0,static
+OG-HOOK,symbol,"Core, level-specific and mod hook contexts","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L112"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 112}",1.0,static
+OG-SCRIPT-PATH,symbol,Resolve level control script location,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L85"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 85}",1.0,static
+OG-LEVEL-UPDATE,symbol,"Update(int), then legacy fallback when running","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L266"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 266}",1.0,static
+OG-MESSAGE,symbol,Dispatch textual messages to all contexts,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L515"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 515}",1.0,static
+OG-LEVEL-DRAW,symbol,Calls DrawGUI passes,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L800"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 800}",1.0,static
+OG-AS-LEVEL-DOC,symbol,Native level binding dump emitted in write root,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L261"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 261}",1.0,static
+source:Source/Objects/movementobject.cpp,source_file,Source/Objects/movementobject.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/movementobject.cpp#L4134"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 4134}",1.0,static
+OG-AS-CHAR-DOC,symbol,Native character binding dump emitted in write root,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/movementobject.cpp#L4134"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 4134}",1.0,static
+system:Scripting,engine_system,Scripting,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/ascontext.cpp#L96"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 96}",1.0,static
+source:Source/Scripting/angelscript/ascontext.cpp,source_file,Source/Scripting/angelscript/ascontext.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/ascontext.cpp#L96"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 96}",1.0,static
+OG-AS-CTX,symbol,"Shared context bindings include timers, logging and debug draw","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/ascontext.cpp#L96"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 96}",1.0,static
+source:Source/Scripting/angelscript/asfuncs.cpp,source_file,Source/Scripting/angelscript/asfuncs.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L496"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 496}",1.0,static
+OG-AS-INPUT,api,Per-context filtered input native binding,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L496"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 496}",1.0,static
+OG-AS-CAMERA,api,Level camera uses active camera,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L1742"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1742}",1.0,static
+OG-AS-DEBUG,api,Keyed diagnostic display,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L2338"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2338}",1.0,static
+OG-AS-CLOCK,api,Wall-clock profiling counter,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L1772"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1772}",1.0,static
+OG-AS-OBJECTS,api,Snapshot of scene object identities,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L2915"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2915}",1.0,static
+OG-AS-CHARACTERS,api,Index-based character handle,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L3291"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 3291}",1.0,static
+OG-AS-CHAR-ID,api,Read by object ID,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L3292"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 3292}",1.0,static
+system:Asset,engine_system,Asset,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/objectfile.cpp#L47"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 47}",1.0,static
+source:Source/Asset/Asset/objectfile.cpp,source_file,Source/Asset/Asset/objectfile.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/objectfile.cpp#L47"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 47}",1.0,static
+OG-OBJECT,symbol,"Object Model, ColorMap, NormalMap, ShaderName and material","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/objectfile.cpp#L47"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 47}",1.0,static
+source:Source/Objects/envobject.cpp,source_file,Source/Objects/envobject.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/envobject.cpp#L1268"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1268}",1.0,static
+OG-ENV,symbol,Environment static collision setup,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/envobject.cpp#L1268"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1268}",1.0,static
+OG-ENV-LOAD,symbol,"Loads ObjectFile, model, textures, material","{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Objects/envobject.cpp#L1434"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1434}",1.0,static
+source:Source/Asset/assetmanager.cpp,source_file,Source/Asset/assetmanager.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/assetmanager.cpp#L425"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 425}",1.0,static
+OG-ASSET,symbol,Per-context asset-loading diagnostics,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/assetmanager.cpp#L425"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 425}",1.0,static
+source:Source/Asset/assetmanager.h,source_file,Source/Asset/assetmanager.h,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/assetmanager.h#L272"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 272}",1.0,static
+OG-ASSET-SYNC,symbol,Synchronous typed asset reference API,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/assetmanager.h#L272"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 272}",1.0,static
+source:Source/Asset/Asset/actorfile.cpp,source_file,Source/Asset/Asset/actorfile.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/actorfile.cpp#L51"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 51}",1.0,static
+OG-ACTOR,symbol,Actor descriptor loader,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/actorfile.cpp#L51"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 51}",1.0,static
+source:Source/Asset/Asset/character.cpp,source_file,Source/Asset/Asset/character.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/character.cpp#L63"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 63}",1.0,static
+OG-CHAR,symbol,Character descriptor loader,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/character.cpp#L63"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 63}",1.0,static
+source:Source/Asset/Asset/attacks.cpp,source_file,Source/Asset/Asset/attacks.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/attacks.cpp#L71"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 71}",1.0,static
+OG-ATTACK-XML,symbol,Attack descriptor parser,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/attacks.cpp#L71"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 71}",1.0,static
+source:Source/Asset/Asset/animation.cpp,source_file,Source/Asset/Asset/animation.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/animation.cpp#L1240"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1240}",1.0,static
+OG-ANIM,symbol,Animation cache and source formats,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/animation.cpp#L1240"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1240}",1.0,static
+OG-ANIM-LOAD,symbol,Native animation load,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Asset/Asset/animation.cpp#L1460"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 1460}",1.0,static
+system:Scripts,engine_system,Scripts,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/aschar.as#L2457"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2457}",1.0,static
+source:Data/Scripts/aschar.as,source_file,Data/Scripts/aschar.as,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/aschar.as#L2457"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2457}",1.0,static
+OG-AS-CHAR,symbol,Character script tick with explicit frame count,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/aschar.as#L2457"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2457}",1.0,static
+OG-COMBAT,symbol,Attack targeting and grounded action gate,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/aschar.as#L7668"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 7668}",1.0,static
+source:Data/Scripts/playercontrol.as,source_file,Data/Scripts/playercontrol.as,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/playercontrol.as#L431"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 431}",1.0,static
+OG-CTRL,symbol,Player action binding consumed by character script,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/playercontrol.as#L431"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 431}",1.0,static
+source:Data/Scripts/enemycontrol.as,source_file,Data/Scripts/enemycontrol.as,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/enemycontrol.as#L3164"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 3164}",1.0,static
+OG-AI,symbol,Enemy movement selection,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/enemycontrol.as#L3164"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 3164}",1.0,static
+system:Graphics,engine_system,Graphics,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Graphics/camera.cpp#L157"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 157}",1.0,static
+source:Source/Graphics/camera.cpp,source_file,Source/Graphics/camera.cpp,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Graphics/camera.cpp#L157"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 157}",1.0,static
+OG-CAM-MATH,symbol,Mouse ray projection support,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Graphics/camera.cpp#L157"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 157}",1.0,static
+OG-IMUI,symbol,IMUI is attached to level contexts,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L207"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 207}",1.0,static
+OG-CAMPAIGN,symbol,Campaign script initialized by native engine,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L6341"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 6341}",1.0,static
+OG-AUDIO,symbol,Audio initialized by engine,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L6018"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 6018}",1.0,static
+OG-PHYSICS,symbol,SceneGraph advances physics world,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/scenegraph.cpp#L917"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 917}",1.0,static
+system:Projects,engine_system,Projects,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Projects/CMakeLists.txt#L58"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 58}",1.0,static
+source:Projects/CMakeLists.txt,source_file,Projects/CMakeLists.txt,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Projects/CMakeLists.txt#L58"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 58}",1.0,static
+OG-BUILD,symbol,Separate installed data reference,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Projects/CMakeLists.txt#L58"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 58}",1.0,static
+OG-AS-SOUND,api,Relative path sound request exposed to script contexts,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Scripting/angelscript/asfuncs.cpp#L2070"", ""origin"": ""pinned upstream"", ""sha"": ""245fe4828631c84c0023d29d1525f5716ccb6106"", ""line"": 2070}",1.0,static
+assumption:generic-hook,concept,Historical generic Hook draft,"{""path"": ""research/sources.psv"", ""origin"": ""historical draft""}",0.7,historical
+C01,module,Modding Foundations,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C01,capstone,Floating Arena v0.1,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C02,module,Phoenix Engine Architecture,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C02,capstone,Phoenix Workbench,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C03,module,Applied Mathematics & Physics,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C03,capstone,Math and Physics Laboratory,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C04,module,Camera & Controllers,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C04,capstone,Multi-Profile Framework,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C05,module,Combat Engineering,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C05,capstone,Extensible Combat Framework,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C06,module,Character & Animation,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C06,capstone,Original Playable Character,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C07,module,AI & Stealth,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C07,capstone,NPC Framework,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C08,module,Tactical & Strategy,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C08,capstone,Tactical Command Mode,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C09,module,World & Technical Art,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C09,capstone,Floating Island Environment,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C10,module,Narrative & Campaign,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C10,capstone,First Story Mission,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C11,module,"Game Feel, UX, UI & Audio","{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C11,capstone,Integrated Experience Layer,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+C12,module,Production & Optimization,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+capstone:C12,capstone,Tested Packaged Vertical Slice,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",1.0,authored
+concept:mod-package,concept,mod-package,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""پوشه‌ای که موتور به طور مستقل کشف می‌کند""}",1.0,authored
+concept:resolution,concept,resolution,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""انتخاب فایل فیزیکی از یک مسیر منطقی""}",1.0,authored
+concept:total-conversion,concept,total-conversion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جایگزینی منسجم قواعد و هویت پروژه روی موتور موجود""}",1.0,authored
+concept:write-root,concept,write-root,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ریشهٔ داده‌ای که موتور در اجرای محلی می‌نویسد""}",1.0,authored
+concept:engine-pin,concept,engine-pin,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""commit ثابت مرجع source""}",1.0,authored
+concept:relative-path,concept,relative-path,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مسیر منطقی داخل بسته""}",1.0,authored
+concept:asset-dependency,concept,asset-dependency,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نیاز یک منبع به فایل یا شناسهٔ دیگر""}",1.0,authored
+concept:asset-closure,data_structure,asset-closure,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجموعهٔ تمام وابستگی‌های قابل‌رسیدن""}",1.0,authored
+concept:ragdoll,concept,ragdoll,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بازنمایی فیزیکی حرکت بدن با اجسام و قیود""}",1.0,authored
+concept:bind-pose,concept,bind-pose,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ژست مرجع پیوند مدل با rig""}",1.0,authored
+concept:manifest,concept,manifest,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""متادیتای mod.xml که loader می‌خواند""}",1.0,authored
+concept:shadowing,concept,shadowing,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گزینش فایل mod برای نامی که core هم دارد""}",1.0,authored
+concept:mod-conflict,concept,mod-conflict,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""برخورد نام یا asset میان مدهای فعال""}",1.0,authored
+concept:greybox,concept,greybox,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""آزمایش فضا با هندسهٔ ساده و ابعاد قابل تغییر""}",1.0,authored
+concept:navmesh,concept,navmesh,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمایش سطح قابل حرکت برای مسیر یابی""}",1.0,authored
+concept:hotspot,concept,hotspot,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ناحیه یا شیء محرک رویداد""}",1.0,authored
+concept:line-of-sight,concept,line-of-sight,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مسیر آزاد مشاهده میان دو نقطه""}",1.0,authored
+concept:callback,concept,callback,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تابع کاربر با امضای مورد انتظار host""}",1.0,authored
+concept:fsm,data_structure,fsm,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حالت گسسته به همراه گذارهای محدود""}",1.0,authored
+concept:terminal-state,concept,terminal-state,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حالت پایان که با ورودی عادی تغییر نمی‌کند""}",1.0,authored
+concept:regression,concept,regression,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شکست رفتاری که قبلاً قبول شده بود""}",1.0,authored
+concept:fixture,concept,fixture,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دادهٔ ثابت با انتظار صریح""}",1.0,authored
+concept:log-evidence,concept,log-evidence,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شاهد زمان‌دار و نسخه‌دار از رخداد""}",1.0,authored
+concept:vertical-slice,concept,vertical-slice,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قطعهٔ باریکی که مسیر کاربر را سرتاسر نشان می‌دهد""}",1.0,authored
+concept:reset-contract,concept,reset-contract,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""توافق صریح دربارهٔ stateهای پاک‌شده و باقی‌مانده""}",1.0,authored
+concept:native-smoke,concept,native-smoke,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بررسی کوچک در binary واقعی""}",1.0,authored
+concept:engine-boundary,concept,engine-boundary,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نقطهٔ تماس میان دو زیرسیستم""}",1.0,authored
+concept:scene-graph,data_structure,scene-graph,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ساختار مدیریت اشیا و وضعیت صحنه""}",1.0,authored
+concept:subsystem,concept,subsystem,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گروه قرارداد و دادهٔ هم‌مسئولیت""}",1.0,authored
+concept:source-anchor,concept,source-anchor,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""پیوند immutable از نماد یا literal به path و خط""}",1.0,authored
+concept:call-site,concept,call-site,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""محل استفاده از API یا تابع""}",1.0,authored
+concept:registration,concept,registration,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""خطی که تابع را به محیط script عرضه می‌کند""}",1.0,authored
+concept:fixed-tick,concept,fixed-tick,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گام هم‌اندازهٔ simulation""}",1.0,authored
+concept:accumulator,concept,accumulator,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""باقی‌ماندهٔ زمان واقعی برای tickهای بعدی""}",1.0,authored
+concept:ui-clock,concept,ui-clock,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ساعت جداگانه برای دیده‌شدن شرایط رابط""}",1.0,authored
+concept:object-id,concept,object-id,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شناسهٔ منطقی entity در scene""}",1.0,authored
+concept:handle,concept,handle,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ارجاع script به یک شیء native""}",1.0,authored
+concept:generation,concept,generation,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نسلِ slot برای تشخیص handle قدیمی""}",1.0,authored
+concept:binding,concept,binding,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگاشت امضای AngelScript به پیاده‌سازی host""}",1.0,authored
+concept:abi,concept,abi,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قرارداد نحوهٔ ارسال داده هنگام فراخوانی""}",1.0,authored
+concept:context,concept,context,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجموعهٔ رجیسترها و وضعیت اجرای script""}",1.0,authored
+concept:input-routing,concept,input-routing,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ارسال رویداد به مالک mode یا controller""}",1.0,authored
+concept:camera-basis,concept,camera-basis,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""محورهای جهت‌دهی حرکت از مبنای دید""}",1.0,authored
+concept:editor-camera,concept,editor-camera,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""camera object مخصوص ویرایش و مشاهده""}",1.0,authored
+concept:phys-step,concept,phys-step,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""به‌روزرسانی محدود state فیزیک در tick""}",1.0,authored
+concept:pose,concept,pose,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""وضعیت استخوان‌ها در یک لحظه""}",1.0,authored
+concept:contact-set,concept,contact-set,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""هویت‌هایی که در window مجاز تماس گرفته‌اند""}",1.0,authored
+concept:asset-ref,concept,asset-ref,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دستهٔ تایپ‌دار نگهدارندهٔ عمر منبع""}",1.0,authored
+concept:render-pass,concept,render-pass,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گذر رندر با ورودی و هدف مشخص""}",1.0,authored
+concept:mipmap,concept,mipmap,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""سطح کاهش‌یافتهٔ یک texture""}",1.0,authored
+concept:frame-time,concept,frame-time,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مدت هر frame به میلی‌ثانیه""}",1.0,authored
+concept:percentile,concept,percentile,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مقداری در موقعیت تعریف‌شدهٔ یک توزیع""}",1.0,authored
+concept:profile,concept,profile,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مشاهدهٔ زمان‌بندی CPU و GPU همراه با زمینه""}",1.0,authored
+concept:workbench,concept,workbench,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""سطح ابزار و fixture تشخیصی""}",1.0,authored
+concept:sampling-interval,concept,sampling-interval,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فاصلهٔ زمانی میان دو measurement""}",1.0,authored
+concept:capability-matrix,concept,capability-matrix,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جدول امکان، منبع و آزمون هر extension""}",1.0,authored
+concept:dot-product,mathematical_object,dot-product,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ضرب داخلی که تطابق دو جهت را اندازه می‌گیرد""}",1.0,authored
+concept:cross-product,mathematical_object,cross-product,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بردار عمود با جهت وابسته به ترتیب و قرارداد دست""}",1.0,authored
+concept:normalization,concept,normalization,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حفظ جهت با تبدیل طول به یک""}",1.0,authored
+concept:basis,mathematical_object,basis,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بردارهای پایه برای بیان یک مختصات""}",1.0,authored
+concept:homogeneous,concept,homogeneous,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمایش ۴بعدی برای جابجایی و projection""}",1.0,authored
+concept:transform,concept,transform,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگاشت نقطه یا جهت میان فضاها""}",1.0,authored
+concept:projection,algorithm,projection,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بخش موازی بردار در امتداد محور""}",1.0,authored
+concept:orthogonal-residual,concept,orthogonal-residual,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بخش باقی‌ماندهٔ عمود بر محور""}",1.0,authored
+concept:trigonometry,concept,trigonometry,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""رابطهٔ زاویه و طول مؤلفه‌ها""}",1.0,authored
+concept:quaternion,mathematical_object,quaternion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمایش چهار مؤلفه‌ای rotation واحد""}",1.0,authored
+concept:double-cover,concept,double-cover,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دو quaternion علامت‌معکوس برای rotation یکسان""}",1.0,authored
+concept:slerp,algorithm,slerp,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""درون‌یابی روی کرهٔ واحد با سرعت زاویه‌ای ثابت""}",1.0,authored
+concept:lerp,concept,lerp,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ترکیب وزنی affine بین دو نقطه""}",1.0,authored
+concept:bezier,mathematical_object,bezier,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""منحنی کنترل‌شده با چند نقطه""}",1.0,authored
+concept:spline,mathematical_object,spline,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""چند قطعهٔ منحنی متصل""}",1.0,authored
+concept:curve-continuity,concept,curve-continuity,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""هم‌راستایی یا برابری مشتق در نقطهٔ اتصال""}",1.0,authored
+concept:derivative,concept,derivative,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نرخ تغییر لحظه‌ای کمیت""}",1.0,authored
+concept:velocity,concept,velocity,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مشتق موقعیت نسبت به زمان""}",1.0,authored
+concept:ballistic,concept,ballistic,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مسیر با شتاب ثابت در مدل ساده""}",1.0,authored
+concept:integration,concept,integration,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""انباشت نرخ برای برآورد state آینده""}",1.0,authored
+concept:semi-implicit-euler,algorithm,semi-implicit-euler,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ابتدا سرعت سپس مکان را به‌روزرسانی می‌کند""}",1.0,authored
+concept:discretization-error,concept,discretization-error,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اختلاف ناشی از گام محدود""}",1.0,authored
+concept:aabb,mathematical_object,aabb,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جعبهٔ محدودکنندهٔ هم‌محور""}",1.0,authored
+concept:time-of-impact,concept,time-of-impact,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نخستین زمان تماس در یک بازه""}",1.0,authored
+concept:continuous-collision,algorithm,continuous-collision,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بررسی مسیر بین دو state متوالی""}",1.0,authored
+concept:momentum,mathematical_object,momentum,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جرم ضرب در سرعت""}",1.0,authored
+concept:impulse,concept,impulse,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تغییر تکانه در اثر تماس یا نیرو""}",1.0,authored
+concept:restitution,concept,restitution,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نسبت سرعت جدایی به سرعت نزدیک‌شدن در راستای normal""}",1.0,authored
+concept:constraint,concept,constraint,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شرط روی state و رابطهٔ اجسام""}",1.0,authored
+concept:inverse-kinematics,algorithm,inverse-kinematics,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حل وضعیت jointها برای انتهای هدف""}",1.0,authored
+concept:constraint-drift,concept,constraint-drift,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""لغزش از رابطهٔ هدف بعد از گام‌های شبیه‌سازی""}",1.0,authored
+concept:command,concept,command,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قصد کاربر مستقل از نوع device""}",1.0,authored
+concept:input-edge,concept,input-edge,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گذار از آزاد به فشرده یا برعکس""}",1.0,authored
+concept:deadzone,concept,deadzone,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بازه‌ای که drift دستگاه در آن بی‌اثر است""}",1.0,authored
+concept:planar-motion,concept,planar-motion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حرکت روی صفحهٔ افقی""}",1.0,authored
+concept:strafe,concept,strafe,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حرکت جانبی مستقل از جهت نگاه""}",1.0,authored
+concept:orthographic,concept,orthographic,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""projection با مقیاس ثابت نسبت به عمق""}",1.0,authored
+concept:perspective,concept,perspective,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""projection با کاهش اندازه با عمق""}",1.0,authored
+concept:isometric,concept,isometric,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمای orthographic با یکسانی کاهش مقیاس سه محور""}",1.0,authored
+concept:camera-boom,concept,camera-boom,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""segment میان نقطهٔ دنبال‌شدن و محل دوربین""}",1.0,authored
+concept:clearance,concept,clearance,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فاصلهٔ رزرو قبل از مانع""}",1.0,authored
+concept:occlusion,concept,occlusion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مسدود شدن دید از سوی هندسه""}",1.0,authored
+concept:lock-on,mechanic,lock-on,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگه داشتن یک هدف فعال تا گسست معتبر""}",1.0,authored
+concept:target-score,concept,target-score,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تابع رتبه‌بندی فاصله و زاویه""}",1.0,authored
+concept:hysteresis,principle,hysteresis,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مرز متفاوت برای ورود و خروج""}",1.0,authored
+concept:exponential-damping,concept,exponential-damping,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کاهش نمایی فاصله تا مقصد""}",1.0,authored
+concept:half-life,concept,half-life,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مدتی که خطا نصف می‌شود""}",1.0,authored
+concept:camera-discontinuity,concept,camera-discontinuity,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گسست position یا orientation بین دو frame""}",1.0,authored
+concept:mode-switch,concept,mode-switch,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""انتقال اتمی مالک input بین حالت‌ها""}",1.0,authored
+concept:ui-focus,concept,ui-focus,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اولویت رویداد برای شیء یا رابط فعال""}",1.0,authored
+concept:logical-action,concept,logical-action,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""عملی که mapping device آن را تولید می‌کند""}",1.0,authored
+concept:camera-profile,concept,camera-profile,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تنظیمات هدف، projection، محدودیت حرکتی و smoothing""}",1.0,authored
+concept:profile-invariant,concept,profile-invariant,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""رفتار ثابتی که تمام profileها باید حفظ کنند""}",1.0,authored
+concept:adapter,concept,adapter,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تبدیل contract داخلی به API میزبان""}",1.0,authored
+concept:risk-reward,concept,risk-reward,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""موازنهٔ ارزش پیامد و امکان خطا""}",1.0,authored
+concept:telegraph,concept,telegraph,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نشانه‌ای پیش از زمان resolve""}",1.0,authored
+concept:expected-value,concept,expected-value,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""میانگین ارزش پیامدهای وزن‌دار""}",1.0,authored
+concept:startup,concept,startup,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فاصلهٔ ورود تا نخستین فریم فعال""}",1.0,authored
+concept:active-window,concept,active-window,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بازه‌ای که تماس اثر gameplay دارد""}",1.0,authored
+concept:recovery,concept,recovery,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فاصله تا بازگشت کنترل""}",1.0,authored
+concept:hitbox,concept,hitbox,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حجم تولیدکنندهٔ تماس در بازی""}",1.0,authored
+concept:hurtbox,concept,hurtbox,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حجم دریافت‌کنندهٔ تماس""}",1.0,authored
+concept:hit-ledger,data_structure,hit-ledger,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجموعهٔ targetهای مصرف‌شده برای attack instance""}",1.0,authored
+concept:input-buffer,concept,input-buffer,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگه‌داری edge برای فرصت بعدی""}",1.0,authored
+concept:cancel-window,concept,cancel-window,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بازه‌ای که transition پیش از پایان recovery مجاز است""}",1.0,authored
+concept:expiry,concept,expiry,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""آخرین زمان معتبر ورودی buffered""}",1.0,authored
+concept:parry,mechanic,parry,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""پاسخ دقیق زمانی با پنجرهٔ محدود""}",1.0,authored
+concept:dodge-window,mechanic,dodge-window,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بازهٔ گذر از hit طبق قانون طراحی""}",1.0,authored
+concept:posture,mechanic,posture,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ظرفیت تحمل فشار و هزینهٔ دفاع""}",1.0,authored
+concept:combo,concept,combo,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دنبالهٔ حرکت‌ها تحت قوانین انتقال""}",1.0,authored
+concept:hit-confirm,concept,hit-confirm,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شرط ورود به شاخه پس از رویداد hit""}",1.0,authored
+concept:move-graph,data_structure,move-graph,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گراف حرکت‌ها و شروط گذار""}",1.0,authored
+concept:stamina,mechanic,stamina,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""منبع محدود اکشن در بازی""}",1.0,authored
+concept:cooldown,concept,cooldown,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مدت تا دسترسی دوباره""}",1.0,authored
+concept:data-driven-move,concept,data-driven-move,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حرکت ساخته‌شده با دادهٔ تعریف‌شده و رفتار مشترک""}",1.0,authored
+concept:knockback,concept,knockback,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تغییر حرکت نمایشی پس از hit بازی""}",1.0,authored
+concept:hitstop,mechanic,hitstop,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مکث محسوس محدود پس از تماس""}",1.0,authored
+concept:reaction-event,concept,reaction-event,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""رخداد واحد مبنا برای صدا، pose و camera""}",1.0,authored
+concept:engagement-slot,concept,engagement-slot,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجوز محدود برای فشار مستقیم NPC""}",1.0,authored
+concept:fairness,principle,fairness,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فرصت قابل خواندن برای تصمیم""}",1.0,authored
+concept:threat-rank,concept,threat-rank,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اولویت قابل ثبت برای کسب slot""}",1.0,authored
+concept:combat-contract,concept,combat-contract,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""رابط داده، وضعیت و event در بازی""}",1.0,authored
+concept:validation-matrix,concept,validation-matrix,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دلایل آزمون برای هر قابلیت""}",1.0,authored
+concept:replay,concept,replay,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دنبالهٔ ورودی پایدار و گزارش خروجی""}",1.0,authored
+concept:silhouette,concept,silhouette,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""خط بیرونی که از فاصله هویت را نشان می‌دهد""}",1.0,authored
+concept:gesture,concept,gesture,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ریتم و جهت نیرو در pose""}",1.0,authored
+concept:visual-read,concept,visual-read,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قابلیت تشخیص کنش از شکل""}",1.0,authored
+concept:topology,concept,topology,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نحوهٔ اتصال رأس و یال به سطح""}",1.0,authored
+concept:edge-loop,concept,edge-loop,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حلقه‌ای برای توزیع تغییر شکل""}",1.0,authored
+concept:pinching,concept,pinching,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فشردگی نامطلوب شکل کنار joint""}",1.0,authored
+concept:uv-island,concept,uv-island,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ریزناحیهٔ مستقل در UV""}",1.0,authored
+concept:texel,concept,texel,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""عنصر نمونه‌برداری texture""}",1.0,authored
+concept:padding,concept,padding,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فاصلهٔ حفاظت بین جزیره‌های UV""}",1.0,authored
+concept:armature,concept,armature,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""زنجیرهٔ استخوان‌های کنترل شکل""}",1.0,authored
+concept:rest-transform,concept,rest-transform,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تبدیل هندسی در pose پایه""}",1.0,authored
+concept:axis-conversion,concept,axis-conversion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگاشت جهت‌های up/forward میان ابزارها""}",1.0,authored
+concept:skin-weight,concept,skin-weight,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تأثیر bone بر هر vertex""}",1.0,authored
+concept:inverse-bind,concept,inverse-bind,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگاشت نقطه از bind space به فضای bone""}",1.0,authored
+concept:weight-normalization,concept,weight-normalization,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تبدیل مجموع وزن به یک""}",1.0,authored
+concept:spacing,concept,spacing,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گام جابجایی بین frameهای پیاپی""}",1.0,authored
+concept:marker,concept,marker,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""زمان مشخص event در clip""}",1.0,authored
+concept:root-motion,concept,root-motion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جابجایی شخصیت از خود clip""}",1.0,authored
+concept:pose-mask,concept,pose-mask,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ضریب اثر لایه برای هر joint""}",1.0,authored
+concept:retargeting,concept,retargeting,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگاشت motion بین دو اسکلت""}",1.0,authored
+concept:rest-offset,concept,rest-offset,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اختلاف حالت مرجع بین source و target""}",1.0,authored
+concept:end-effector,concept,end-effector,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""انتهای زنجیرهٔ حرکت""}",1.0,authored
+concept:pole-target,concept,pole-target,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جهت ترجیحی خم""}",1.0,authored
+concept:constraint-limit,concept,constraint-limit,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مرز زاویه یا جابجایی مجاز joint""}",1.0,authored
+concept:rig-contract,concept,rig-contract,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نام‌ها، جهت bone و روابط parent""}",1.0,authored
+concept:import-gate,concept,import-gate,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""معیار تأیید پذیرش دارایی واردشده""}",1.0,authored
+concept:native-conversion,concept,native-conversion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تبدیل یک فایل هنری به فرمتی که engine می‌خواند""}",1.0,authored
+concept:npc-policy,concept,npc-policy,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قاعدهٔ انتخاب عمل agent بازی""}",1.0,authored
+concept:last-known-position,concept,last-known-position,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""موقعیت آخرین مشاهدهٔ معتبر""}",1.0,authored
+concept:behaviour-tree,concept,behaviour-tree,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ترکیب سلسله‌مراتبی شرط و اکشن""}",1.0,authored
+concept:sequence-node,concept,sequence-node,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فرزندان را تا اولین non-success بررسی می‌کند""}",1.0,authored
+concept:selector-node,concept,selector-node,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اولین شاخهٔ غیر failure را انتخاب می‌کند""}",1.0,authored
+concept:utility-score,concept,utility-score,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""امتیاز تخمینی برای مقایسهٔ اعمال""}",1.0,authored
+concept:decision-margin,concept,decision-margin,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کمترین اختلاف لازم برای تعویض انتخاب""}",1.0,authored
+concept:steering,concept,steering,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تغییر سرعت یا جهت برای دنبال کردن حرکت""}",1.0,authored
+concept:arrive,concept,arrive,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کاهش سرعت نزدیک مقصد""}",1.0,authored
+concept:max-acceleration,concept,max-acceleration,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کران نرخ تغییر سرعت""}",1.0,authored
+concept:astar,algorithm,astar,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جست‌وجوی مسیر با هزینهٔ گذشته و تخمین باقی‌مانده""}",1.0,authored
+concept:heuristic,concept,heuristic,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حد پایین مناسب برای برآورد هزینه""}",1.0,authored
+concept:fov,concept,fov,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گسترهٔ زاویه‌ای دید""}",1.0,authored
+concept:occluder,concept,occluder,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""هندسهٔ مسدودکنندهٔ مشاهده""}",1.0,authored
+concept:raycast,concept,raycast,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""پرسش تقاطع پرتو با جهان""}",1.0,authored
+concept:awareness,concept,awareness,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""انباشت شواهد حسی""}",1.0,authored
+concept:decay,concept,decay,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""افت شواهد بدون دادهٔ تازه""}",1.0,authored
+concept:blackboard,data_structure,blackboard,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ذخیرهٔ state و شواهد تصمیم""}",1.0,authored
+concept:coordination-slot,concept,coordination-slot,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجوز محدود مشارکت گروهی""}",1.0,authored
+concept:fallback-path,concept,fallback-path,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""عمل جایگزین در نبود مسیر معتبر""}",1.0,authored
+concept:selection-rectangle,concept,selection-rectangle,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""محدودهٔ دو بعدی انتخاب""}",1.0,authored
+concept:team-filter,concept,team-filter,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قاعدهٔ مالکیت واحد قابل کنترل""}",1.0,authored
+concept:order,concept,order,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فرمان نسخه‌دار به یک actor""}",1.0,authored
+concept:order-queue,data_structure,order-queue,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ترتیب اجرای دستورها""}",1.0,authored
+concept:command-revision,concept,command-revision,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نسل صف برای تشخیص پیام دیررس""}",1.0,authored
+concept:formation,mechanic,formation,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""چیدمان نسبی چند واحد""}",1.0,authored
+concept:slot-offset,concept,slot-offset,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بردار نسبی موقعیت به مرکز""}",1.0,authored
+concept:assignment,concept,assignment,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نگاشت واحد به slot""}",1.0,authored
+concept:chokepoint,concept,chokepoint,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نقطهٔ باریک با ظرفیت عبور محدود""}",1.0,authored
+concept:influence-map,concept,influence-map,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نقشهٔ هزینه یا فرصت""}",1.0,authored
+concept:separation,concept,separation,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نیروی محلی فاصله‌گذاری agentها""}",1.0,authored
+concept:resource-stock,concept,resource-stock,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""موجودی انباشتهٔ منبع""}",1.0,authored
+concept:upkeep,concept,upkeep,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""هزینهٔ دوره‌ای پایدار""}",1.0,authored
+concept:feedback-loop,concept,feedback-loop,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اثر نتیجهٔ تصمیم روی ظرفیت آینده""}",1.0,authored
+concept:assignment-bid,concept,assignment-bid,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""امتیاز رقابت برای نقش""}",1.0,authored
+concept:command-preview,concept,command-preview,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمایش موقت اثر فرمان پیش از ثبت""}",1.0,authored
+concept:feedback-cue,concept,feedback-cue,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""علامت دیداری، متنی یا صوتی نتیجه""}",1.0,authored
+concept:tactical-mode,concept,tactical-mode,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حالت انتخاب و فرمان با camera profile""}",1.0,authored
+concept:confirmation-boundary,concept,confirmation-boundary,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""لحظه‌ای که پیش‌نمایش به فرمان واقعی تبدیل می‌شود""}",1.0,authored
+concept:mode-integrity,principle,mode-integrity,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حفظ مالکیت ورودی و state هنگام جابه‌جایی""}",1.0,authored
+concept:level-metrics,concept,level-metrics,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اندازهٔ مسیر و شیء برای رفتار هدف""}",1.0,authored
+concept:encounter,mechanic,encounter,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""موقعیت تصمیم و فشار زمان‌مند""}",1.0,authored
+concept:affordance,concept,affordance,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نشانهٔ توانایی انجام یک عمل""}",1.0,authored
+concept:value-grouping,concept,value-grouping,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""یکپارچه کردن روشنایی برای نظم دید""}",1.0,authored
+concept:landmark,concept,landmark,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""عنصر هدایتگر مکان و هدف""}",1.0,authored
+concept:contrast,concept,contrast,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نسبت luminance دو زمینه""}",1.0,authored
+concept:terrain,concept,terrain,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""سطح بزرگ طبیعی یا heightfield""}",1.0,authored
+concept:env-object,concept,env-object,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شیء محیطی با descriptor مدل""}",1.0,authored
+concept:collision-mesh,concept,collision-mesh,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""هندسهٔ مستقلی برای آزمون تماس""}",1.0,authored
+concept:lambert,concept,lambert,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مدل diffuse وابسته به dot نرمال و نور""}",1.0,authored
+concept:normal-map,concept,normal-map,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بافت جهت‌های سطح""}",1.0,authored
+concept:shader-stage,concept,shader-stage,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مرحلهٔ پردازش vertex یا fragment""}",1.0,authored
+concept:transmittance,concept,transmittance,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""سهم نور باقی‌مانده در مسیر""}",1.0,authored
+concept:fog-density,concept,fog-density,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نرخ جذب/پراکنش مدل در طول مسیر""}",1.0,authored
+concept:sky-dome,concept,sky-dome,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""پوشش دید دوردست یا بافت جهت‌دار""}",1.0,authored
+concept:particle-lifetime,concept,particle-lifetime,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مدت حضور هر ذره""}",1.0,authored
+concept:effect-budget,concept,effect-budget,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حد زمان/تعداد عناصر VFX""}",1.0,authored
+concept:texture-footprint,concept,texture-footprint,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حجم تقریبی دادهٔ texture""}",1.0,authored
+concept:frustum,concept,frustum,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حجم بین صفحه‌های دید""}",1.0,authored
+concept:bounding-sphere,concept,bounding-sphere,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کره‌ای که mesh را تقریب بیرونی می‌کند""}",1.0,authored
+concept:culling,concept,culling,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حذف کامل شیء خارج دید""}",1.0,authored
+concept:lod,concept,lod,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمایش جایگزین با جزئیات متفاوت""}",1.0,authored
+concept:screen-error,concept,screen-error,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اندازهٔ خطای قابل دید در تصویر""}",1.0,authored
+concept:instancing,concept,instancing,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ترسیم چند نمونه از mesh با دادهٔ per-instance""}",1.0,authored
+concept:draw-call,concept,draw-call,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فرمان CPU برای یک عملیات رسم""}",1.0,authored
+concept:frame-budget,concept,frame-budget,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حد زمانی یک render frame""}",1.0,authored
+concept:asset-budget,concept,asset-budget,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کران polygon، texture و زمان draw""}",1.0,authored
+concept:procedural-art,concept,procedural-art,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دارایی تولیدشده با الگوریتم اصیل""}",1.0,authored
+concept:environment-slice,concept,environment-slice,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""یک سطح کامل جهت تجربه و آزمون""}",1.0,authored
+concept:agency,concept,agency,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""توان تأثیر قابل فهم روی اتفاق""}",1.0,authored
+concept:choice-consequence,concept,choice-consequence,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تغییر وضعیت یا تجربه در پاسخ به انتخاب""}",1.0,authored
+concept:terminal-node,concept,terminal-node,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نقطهٔ معتبر پایان گراف روایت""}",1.0,authored
+concept:faction,concept,faction,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""گروه دارای منافع و قاعدهٔ عمل""}",1.0,authored
+concept:stakes,concept,stakes,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""چیزی که به دلیل تصمیم تغییر ارزش می‌دهد""}",1.0,authored
+concept:world-rule,concept,world-rule,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قانون ثابت جهان برای آزمون روایت""}",1.0,authored
+concept:dialogue-node,concept,dialogue-node,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""متن یا عمل واحد با ورودی و خروجی""}",1.0,authored
+concept:beat,concept,beat,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تغییر کوچک هدف یا ارزش صحنه""}",1.0,authored
+concept:merge-node,concept,merge-node,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نقطهٔ اتصال دو شاخه با شرط‌های معتبر""}",1.0,authored
+concept:quest-flag,concept,quest-flag,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ماندگاری یک واقعیت gameplay""}",1.0,authored
+concept:idempotency,principle,idempotency,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اثر تکرار یک رویداد همان نتیجهٔ اجرای یک‌بار""}",1.0,authored
+concept:save-schema,concept,save-schema,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قرارداد نسخه‌دار دادهٔ ذخیره""}",1.0,authored
+concept:environmental-story,concept,environmental-story,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اطلاعات داستانی از شکل و کارکرد محیط""}",1.0,authored
+concept:staging,concept,staging,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""چیدمان عناصر برای فهم کنش""}",1.0,authored
+concept:diegetic-cue,concept,diegetic-cue,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نشانهٔ درون جهان با کارکرد روایی""}",1.0,authored
+concept:progression,mechanic,progression,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تغییر قابلیت یا محتوای قابل‌دسترسی در زمان""}",1.0,authored
+concept:checkpoint,concept,checkpoint,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""وضعیت معتبر برای ازسرگیری""}",1.0,authored
+concept:soft-lock,concept,soft-lock,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حالت زنده بدون مسیر معتبر پیشرفت""}",1.0,authored
+concept:mission-contract,concept,mission-contract,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""رابط مقصد، state، پیام و نتیجه""}",1.0,authored
+concept:branch-coverage,concept,branch-coverage,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""پیمایش مسیرهای معتبر و خطا""}",1.0,authored
+concept:repeatable-save,concept,repeatable-save,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دادهٔ ذخیرهٔ قابل بازپخش""}",1.0,authored
+concept:response-latency,concept,response-latency,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مدت بین edge ورودی و نخستین پاسخ درک‌شده""}",1.0,authored
+concept:input-to-photon,concept,input-to-photon,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""تأخیر از ورودی تا نور صفحه""}",1.0,authored
+concept:camera-shake,concept,camera-shake,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""افست نمایشی روی camera فعلی""}",1.0,authored
+concept:reduced-motion,concept,reduced-motion,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""حالت کاهش حرکت و تکان برای راحتی""}",1.0,authored
+concept:hud,concept,hud,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نمای لحظه‌ای state بازیکن و جهان""}",1.0,authored
+concept:relative-luminance,mathematical_object,relative-luminance,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""روشنایی خطی نرمال‌شده""}",1.0,authored
+concept:redundant-cue,concept,redundant-cue,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نشانهٔ دوم مستقل برای نتیجه""}",1.0,authored
+concept:focus,concept,focus,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""عنصر مالک navigation یا عمل سطح""}",1.0,authored
+concept:remapping,concept,remapping,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""انتخاب binding دیگر برای action""}",1.0,authored
+concept:focus-trap,concept,focus-trap,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""ماندن ورودی در یک حوزهٔ UI در طول تعامل""}",1.0,authored
+concept:attenuation,concept,attenuation,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کاهش شدت با فاصله""}",1.0,authored
+concept:ducking,concept,ducking,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کم کردن گروه صوتی در حضور cue مهم""}",1.0,authored
+concept:caption,concept,caption,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""توضیح نوشتاری رویداد صوتی""}",1.0,authored
+concept:playtest,concept,playtest,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""آزمون یک مسئله با مشاهدهٔ بازیکن""}",1.0,authored
+concept:task-success,concept,task-success,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اتمام یک هدف تعریف‌شده""}",1.0,authored
+concept:research-bias,concept,research-bias,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اثر سؤال یا نمونه بر اندازه‌گیری""}",1.0,authored
+concept:experience-layer,concept,experience-layer,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مصرف مشترک event توسط HUD، صوت و VFX""}",1.0,authored
+concept:accessibility-matrix,concept,accessibility-matrix,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فهرست راه‌های ادراک و کنترل با آزمون""}",1.0,authored
+concept:cue-contract,concept,cue-contract,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""جهت و مدت و زمان یک نشانه""}",1.0,authored
+concept:scope,concept,scope,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""کران تعهدات یک تحویل""}",1.0,authored
+concept:critical-path,concept,critical-path,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""زنجیرهٔ وابستگی با بیشترین زمان تکمیل""}",1.0,authored
+concept:milestone,concept,milestone,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نقطهٔ تحویل دارای نتیجهٔ داوری‌پذیر""}",1.0,authored
+concept:backlog,concept,backlog,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فهرست اولویت‌دار کار و نتیجهٔ قابل مشاهده""}",1.0,authored
+concept:risk-register,concept,risk-register,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""فهرست شرط، اثر و اقدام هر ریسک""}",1.0,authored
+concept:definition-of-done,concept,definition-of-done,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجموعهٔ شرایط برای بسته شدن کار""}",1.0,authored
+concept:reproducible-build,concept,reproducible-build,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بازسازی نتیجه از ورودی نسخه‌دار""}",1.0,authored
+concept:bundle,concept,bundle,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""آرشیو Git قابل clone offline""}",1.0,authored
+concept:checksum,concept,checksum,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اثر انگشت بایت فایل برای سنجش برابری""}",1.0,authored
+concept:ci,concept,ci,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""اجرای تکرارپذیر چک روی commit""}",1.0,authored
+concept:schema,concept,schema,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""قرارداد ساختار داده""}",1.0,authored
+concept:regression-triage,concept,regression-triage,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""نسبت دادن شکست به ورودی/مرحلهٔ مشخص""}",1.0,authored
+concept:bottleneck,concept,bottleneck,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بخش تعیین‌کنندهٔ زمان frame""}",1.0,authored
+concept:present-time,concept,present-time,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""زمان ارائهٔ فریم به نمایشگر""}",1.0,authored
+concept:p95,concept,p95,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""آستانهٔ رتبه‌ای ۹۵ درصد یک مجموعه""}",1.0,authored
+concept:license-provenance,principle,license-provenance,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""سند صاحب و مجوز هر دارایی""}",1.0,authored
+concept:release-blocker,concept,release-blocker,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""شرطی که تنها پس از رفع آن انتشار مجاز می‌شود""}",1.0,authored
+concept:distribution-scope,concept,distribution-scope,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""محدودهٔ مخاطب و کانال تحویل""}",1.0,authored
+concept:handover,concept,handover,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""مجموعهٔ artifact، نسخه و دستور بازسازی""}",1.0,authored
+concept:validation-scope,concept,validation-scope,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""دامنهٔ تست و مرز نتیجه""}",1.0,authored
+concept:release-candidate,concept,release-candidate,"{""path"": ""curriculum/concepts.json"", ""origin"": ""authored glossary"", ""definition"": ""بستهٔ قابل بررسی پیش از اعلام انتشار""}",1.0,authored
+ref:OG-REPO,resource,Overgrowth source,"{""path"": ""https://github.com/WolfireGames/overgrowth"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-COMPILE,resource,Overgrowth COMPILING.md,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/COMPILING.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-WIKI,resource,Introduction To Overgrowth Modding,"{""path"": ""https://wiki.wolfire.com/Introduction_To_Overgrowth_Modding"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-WIKI-HOME,resource,Wolfire Games Wiki,"{""path"": ""https://wiki.wolfire.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-LEVELS,resource,Overgrowth Levels,"{""path"": ""https://wiki.wolfire.com/Overgrowth_Levels"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-MANIFEST,resource,Mod Loading Design,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Mod%20Loading%20Design.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-LEVEL-XML,resource,Level Format,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Level%20Format.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-EDITOR,resource,Asset Spawner and Editor,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Asset%20Spawner%20and%20Editor.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-YT,resource,Wolfire Games developer videos,"{""path"": ""https://www.youtube.com/@WolfireGames"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:OG-WORKSHOP,resource,Overgrowth Steam Workshop,"{""path"": ""https://steamcommunity.com/app/25000/workshop/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-MODDB,resource,Overgrowth mod and news hub,"{""path"": ""https://www.moddb.com/games/overgrowth"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-DEEP,resource,Overgrowth engine overview,"{""path"": ""https://deepwiki.com/WolfireGames/overgrowth"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-FIGHT,resource,Fighting Design — Second Draft,"{""path"": ""https://www.wolfire.com/blog/2009/06/fighting-design-second-draft/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-STO,resource,Overgrowth store page,"{""path"": ""https://store.steampowered.com/app/25000/Overgrowth/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AS-MANUAL,resource,AngelScript documentation,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AS-FUNCTIONS,resource,Script functions,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/doc_script_func.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AS-HANDLES,resource,Object handles,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/doc_obj_handle.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AS-REGISTRATION,resource,Registering global functions,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/doc_register_func.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MDA,resource,MDA: A Formal Approach to Game Design and Game Research,"{""path"": ""https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SCHELL,book,The Art of Game Design: A Book of Lenses,"{""path"": ""https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:SALEN,book,Rules of Play: Game Design Fundamentals,"{""path"": ""https://mitpress.mit.edu/9780262240451/rules-of-play/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:DORMANS,book,Game Mechanics: Advanced Game Design,"{""path"": ""https://www.informit.com/store/game-mechanics-advanced-game-design-9780321820273"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:KOSTER,book,A Theory of Fun for Game Design,"{""path"": ""https://theoryoffun.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:TYNAN,book,Designing Games: A Guide to Engineering Experiences,"{""path"": ""https://www.oreilly.com/library/view/designing-games/9781449338015/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MIT-LAB,resource,MIT Game Lab,"{""path"": ""https://gamelab.mit.edu/"", ""origin"": ""curated source"", ""access"": ""http_error""}",0.75,unconfirmed
+ref:CALARTS,resource,Experimental Animation,"{""path"": ""https://calarts.edu/academics/programs-and-degrees/bfa-experimental-animation"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GMTK,resource,Game Maker’s Toolkit,"{""path"": ""https://www.youtube.com/@GMTK"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:GDC,resource,GDC Vault,"{""path"": ""https://www.gdcvault.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MACH,resource,Machinations documentation,"{""path"": ""https://machinations.io/docs"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FREYA-C,resource,Math for Game Devs 2022 course index,"{""path"": ""https://gamedevjelly.com/courses/freya-math-for-game-devs/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FREYA-1,lecture,"Math for Game Devs 2022 Part 1: Numbers, Vectors & Dot Product","{""path"": ""https://www.youtube.com/watch?v=fjOdtSu4Lm4"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-3,lecture,Math for Game Devs 2022 Part 3: Matrix4x4 & Cross Product,"{""path"": ""https://www.youtube.com/watch?v=gVgN5SU6BrA"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-10,lecture,"Math for Game Devs 2022 Part 10: Abstract Algebra, Procedural Animation & Splines","{""path"": ""https://www.youtube.com/watch?v=Pku6WAs1fF8"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-QUAT,resource,Visualizing quaternions,"{""path"": ""https://eater.net/quaternions"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:3B1B,resource,Essence of Linear Algebra,"{""path"": ""https://www.3blue1brown.com/topics/linear-algebra"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:NOC,book,The Nature of Code,"{""path"": ""https://natureofcode.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NOC-FORCE,chapter,The Nature of Code: Forces,"{""path"": ""https://natureofcode.com/forces/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NOC-AGENT,chapter,The Nature of Code: Autonomous Agents,"{""path"": ""https://natureofcode.com/autonomous-agents/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:DUNN,book,3D Math Primer for Graphics and Game Development,"{""path"": ""https://gamemath.com/book/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:LENGYEL,book,Foundations of Game Engine Development,"{""path"": ""https://foundationsofgameenginedev.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MILL-PHYS,book,Game Physics Engine Development,"{""path"": ""https://www.routledge.com/Game-Physics-Engine-Development/Millington/p/book/9780123819765"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:RTCD,book,Real-Time Collision Detection,"{""path"": ""https://www.routledge.com/Real-Time-Collision-Detection/Ericson/p/book/9781558607323"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:RTCD-HOME,resource,Real-Time Collision Detection companion resources,"{""path"": ""https://realtimecollisiondetection.net/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:GAFFER,resource,Fix Your Timestep!,"{""path"": ""https://gafferongames.com/post/fix_your_timestep/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GAFFER-EULER,resource,Integration Basics,"{""path"": ""https://gafferongames.com/post/integration_basics/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:BULLET,resource,Bullet Physics SDK,"{""path"": ""https://github.com/bulletphysics/bullet3"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:RECAST,resource,Recast Navigation,"{""path"": ""https://github.com/recastnavigation/recastnavigation"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GREGORY,book,"Game Engine Architecture, Third Edition","{""path"": ""https://www.gameenginebook.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NYSTROM,book,Game Programming Patterns,"{""path"": ""https://gameprogrammingpatterns.com/contents.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-CMD,chapter,Command,"{""path"": ""https://gameprogrammingpatterns.com/command.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-STATE,chapter,State,"{""path"": ""https://gameprogrammingpatterns.com/state.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-LOOP,chapter,Game Loop,"{""path"": ""https://gameprogrammingpatterns.com/game-loop.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-QUEUE,chapter,Event Queue,"{""path"": ""https://gameprogrammingpatterns.com/event-queue.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SANG,book,Game Engine Black Book: DOOM,"{""path"": ""https://fabiensanglard.net/gebbdoom/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:CHERNO,resource,The Cherno,"{""path"": ""https://www.youtube.com/@TheCherno"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:HANDMADE,resource,Handmade Hero,"{""path"": ""https://handmadehero.org/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:PIKUMA,resource,Pikuma courses,"{""path"": ""https://pikuma.com/courses"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:LEARNCPP,resource,Learn C++,"{""path"": ""https://www.learncpp.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:LEARNGL,resource,LearnOpenGL,"{""path"": ""https://learnopengl.com/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:GL-COORD,chapter,LearnOpenGL: Coordinate Systems,"{""path"": ""https://learnopengl.com/Getting-started/Coordinate-Systems"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GL-INST,chapter,LearnOpenGL: Instancing,"{""path"": ""https://learnopengl.com/Advanced-OpenGL/Instancing"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:CMAKE,resource,CMake Tutorial,"{""path"": ""https://cmake.org/cmake/help/latest/guide/tutorial/index.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:RENDERDOC,resource,RenderDoc documentation,"{""path"": ""https://renderdoc.org/docs/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:TRACY,resource,Tracy Profiler,"{""path"": ""https://github.com/wolfpld/tracy"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PRESENTMON,resource,PresentMon,"{""path"": ""https://github.com/GameTechDev/PresentMon"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GIT,book,"Pro Git, 2nd ed.","{""path"": ""https://git-scm.com/book/en/v2"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GIT-BUNDLE,resource,git-bundle,"{""path"": ""https://git-scm.com/docs/git-bundle"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PY-TEST,resource,unittest — Unit testing framework,"{""path"": ""https://docs.python.org/3/library/unittest.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PS-IO,resource,PowerShell Get-FileHash,"{""path"": ""https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FGC,resource,The Fighting Game Glossary,"{""path"": ""https://glossary.infil.net/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FGC-FRAMES,resource,The Fighting Game Glossary: Frame Data,"{""path"": ""https://glossary.infil.net/?t=Frame%20Data"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SIFU,resource,How Sifu’s kung fu combat works,"{""path"": ""https://blog.playstation.com/2021/11/18/how-sifus-kung-fu-combat-works/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:ABSOLVER,resource,Absolver,"{""path"": ""https://www.absolver.com/"", ""origin"": ""curated source"", ""access"": ""http_error""}",0.75,unconfirmed
+ref:SEKIRO,resource,Sekiro: Shadows Die Twice,"{""path"": ""https://www.sekirothegame.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:DMC,resource,Devil May Cry 5,"{""path"": ""https://www.devilmaycry5.com/"", ""origin"": ""curated source"", ""access"": ""http_error""}",0.75,unconfirmed
+ref:SAKURAI,resource,Masahiro Sakurai on Creating Games,"{""path"": ""https://www.youtube.com/@sora_sakurai_en"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:COREA,resource,Core-A Gaming,"{""path"": ""https://www.youtube.com/@CoreAGaming"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:BLENDER,resource,Blender Manual,"{""path"": ""https://docs.blender.org/manual/en/4.3/"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BLEND-ANIM,resource,Animation & Rigging: Blender 4.3,"{""path"": ""https://docs.blender.org/manual/en/4.3/animation/index.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BLEND-UV,resource,UVs: Blender 4.3,"{""path"": ""https://docs.blender.org/manual/en/4.3/modeling/meshes/uv/index.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BLEND-OBJ,resource,Wavefront OBJ: Blender 4.3,"{""path"": ""https://docs.blender.org/manual/en/4.3/files/import_export/obj.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BLEND-STUDIO,resource,Blender Studio training,"{""path"": ""https://studio.blender.org/training/"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:GRANT,resource,Grant Abbitt Blender tutorials,"{""path"": ""https://www.youtube.com/@grabbitt"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:DIKKO,resource,Dikko Blender tutorials,"{""path"": ""https://www.youtube.com/@Dikko"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:PICAUT,resource,Pierrick Picaut Blender animation tutorials,"{""path"": ""https://www.youtube.com/channel/UCXxtsisIDLiiL6YZFrORkUg"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:ANIM-MENTOR,resource,Animation Mentor blog,"{""path"": ""https://www.animationmentor.com/blog/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MIXAMO,resource,Mixamo,"{""path"": ""https://www.mixamo.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:WILLIAMS,book,The Animator’s Survival Kit,"{""path"": ""https://www.faber.co.uk/product/9780571238347-the-animators-survival-kit/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:ILLUSION,book,The Illusion of Life: Disney Animation,"{""path"": ""https://search.worldcat.org/isbn/9780786860708"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FORCE,book,FORCE: Dynamic Life Drawing for Animators,"{""path"": ""https://www.drawingforce.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:ZARINS,book,Anatomy for Sculptors,"{""path"": ""https://anatomy4sculptors.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MILL-AI,book,"AI for Games, Third Edition","{""path"": ""https://www.routledge.com/AI-for-Games/Millington/p/book/9781138483972"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BUCKLAND,book,Programming Game AI by Example,"{""path"": ""https://www.oreilly.com/library/view/programming-game-ai/9781556220784/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GAMEAIPRO,resource,Game AI Pro,"{""path"": ""https://www.gameaipro.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AIANDGAMES,resource,AI and Games,"{""path"": ""https://www.youtube.com/@AIandGames"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:REDBLOB,resource,Introduction to A*,"{""path"": ""https://www.redblobgames.com/pathfinding/a-star/introduction.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:REDBLOB-IMPL,resource,Implementation of A*,"{""path"": ""https://www.redblobgames.com/pathfinding/a-star/implementation.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:REYNOLDS,resource,Steering Behaviors For Autonomous Characters,"{""path"": ""https://www.red3d.com/cwr/steer/gdc99/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FLOCK,resource,"Flocks, Herds and Schools: A Distributed Behavioral Model","{""path"": ""https://www.red3d.com/cwr/papers/1987/boids.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:HNR,resource,A Formal Basis for the Heuristic Determination of Minimum Cost Paths,"{""path"": ""https://doi.org/10.1109/TSSC.1968.300136"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:GOAP,resource,Three States and a Plan: The AI of F.E.A.R.,"{""path"": ""https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:LEVELBOOK,book,The Level Design Book,"{""path"": ""https://book.leveldesignbook.com/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:LEVEL-BLOCK,chapter,The Level Design Book: Blockout,"{""path"": ""https://book.leveldesignbook.com/process/blockout"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:WOLD,resource,World of Level Design,"{""path"": ""https://www.worldofleveldesign.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:80LEVEL,resource,80 Level,"{""path"": ""https://80.lv/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FZD,resource,FZD School of Design,"{""path"": ""https://fzdschool.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:BUCCI,resource,Marco Bucci painting tutorials,"{""path"": ""https://www.youtube.com/@marcobucci"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:POLYCOUNT,resource,Polycount Wiki,"{""path"": ""https://wiki.polycount.com/wiki/Polycount"", ""origin"": ""curated source"", ""access"": ""http_error""}",0.75,unconfirmed
+ref:ARTTRICKS,resource,Game Art Tricks,"{""path"": ""https://simonschreibt.de/game-art-tricks/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GURNEY,book,Color and Light,"{""path"": ""https://publishing.andrewsmcmeel.com/book/color-and-light/"", ""origin"": ""curated source"", ""access"": ""not_found""}",0.75,unconfirmed
+ref:FRAMEINK,book,Framed Ink,"{""path"": ""https://ingramacademic.com/products/framed-ink-9781933492957"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:TOTTEN,book,An Architectural Approach to Level Design,"{""path"": ""https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138082712"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:SHADERS,book,The Book of Shaders,"{""path"": ""https://thebookofshaders.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SCRATCHAPIXEL,resource,Scratchapixel,"{""path"": ""https://www.scratchapixel.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:IQ,resource,Inigo Quilez articles,"{""path"": ""https://iquilezles.org/articles/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SHADERTOY,resource,Shadertoy,"{""path"": ""https://www.shadertoy.com/"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:CLOWARD,resource,Ben Cloward real-time shader lessons,"{""path"": ""https://www.youtube.com/@BenCloward"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:WE,resource,Writing Excuses,"{""path"": ""https://writingexcuses.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SANDERSON,resource,Writing Advice,"{""path"": ""https://www.brandonsanderson.com/pages/writing-advice"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:INK,resource,Writing with ink,"{""path"": ""https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:TWINE,resource,Twine Reference,"{""path"": ""https://twinery.org/reference/en/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:TRUBY,book,The Anatomy of Story,"{""path"": ""https://us.macmillan.com/books/9780865479937/theanatomyofstory/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MCKEE,book,Story,"{""path"": ""https://mckeestory.com/books/story/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:TOOLBOX,book,The Game Narrative Toolbox,"{""path"": ""https://www.routledge.com/The-Game-Narrative-Toolbox/Heussner-Finley-Hepler-Lemay/p/book/9781138787082"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:ISVG,book,Interactive Storytelling for Video Games,"{""path"": ""https://search.worldcat.org/isbn/9780240817170"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:SWINK,book,Game Feel: A Game Designer’s Guide to Virtual Sensation,"{""path"": ""https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:GAMEUI,resource,Game UI Database,"{""path"": ""https://www.gameuidatabase.com/"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:IIG,resource,Interface In Game,"{""path"": ""https://interfaceingame.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:ACCESS,resource,Game Accessibility Guidelines,"{""path"": ""https://gameaccessibilityguidelines.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:XAG,resource,Xbox Accessibility Guidelines,"{""path"": ""https://learn.microsoft.com/en-us/xbox/accessibility/guidelines"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NNG,resource,10 Usability Heuristics for User Interface Design,"{""path"": ""https://www.nngroup.com/articles/ten-usability-heuristics/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:WWISE,resource,Wwise Learn,"{""path"": ""https://www.audiokinetic.com/en/learn/"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:FMOD,resource,FMOD documentation,"{""path"": ""https://www.fmod.com/docs/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:SONNISS,resource,Sonniss GDC Game Audio Bundle,"{""path"": ""https://sonniss.com/gameaudiogdc/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SCHREIER,book,"Blood, Sweat, and Pixels","{""path"": ""https://www.harpercollins.com/products/blood-sweat-and-pixels-jason-schreier"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:KEITH,book,"Agile Game Development: Build, Play, Repeat","{""path"": ""https://www.informit.com/store/agile-game-development-build-play-repeat-9780136204862"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:CHANDLER,book,The Game Production Handbook,"{""path"": ""https://search.worldcat.org/isbn/9781449688097"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:GHSKILLS,resource,GitHub Skills,"{""path"": ""https://skills.github.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GHACT,resource,GitHub Actions billing and usage,"{""path"": ""https://docs.github.com/en/actions/concepts/billing-and-usage"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GDDEV,resource,Game Developer,"{""path"": ""https://www.gamedeveloper.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:IGDA,resource,IGDA resources,"{""path"": ""https://igda.org/resources/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:STEAMWORKS,resource,Steamworks Documentation,"{""path"": ""https://partner.steamgames.com/doc/home"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MANIM,resource,Manim Community Documentation,"{""path"": ""https://docs.manim.community/en/stable/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:JSONSCHEMA,resource,JSON Schema specification,"{""path"": ""https://json-schema.org/specification"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GRAPHML,resource,GraphML Primer,"{""path"": ""http://graphml.graphdrawing.org/primer/graphml-primer.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-2,lecture,Math for Game Devs 2022 Part 2: Solutions for Assignments 1–3,"{""path"": ""https://www.youtube.com/watch?v=0bUJyuwXV0Y"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-4,lecture,Math for Game Devs 2022 Part 4: Solutions for Assignments 4–6,"{""path"": ""https://www.youtube.com/watch?v=KGgkycDmv4I"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-5,lecture,Math for Game Devs 2022 Part 5: Trigonometry & Rotations,"{""path"": ""https://www.youtube.com/watch?v=86MsWRvPjMw"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-6,lecture,Math for Game Devs 2022 Part 6: Solutions for Assignments 7–11,"{""path"": ""https://www.youtube.com/watch?v=o6HBZ5XkVg4"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-7,lecture,Math for Game Devs 2022 Part 7: Interpolation & Point Physics,"{""path"": ""https://www.youtube.com/watch?v=tjTRXzwdU6A"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-8,lecture,Math for Game Devs 2022 Part 8: Trajectories & Derivatives,"{""path"": ""https://www.youtube.com/watch?v=XkAuksIABHI"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-9,lecture,Math for Game Devs 2022 Part 9: Solutions to the final assignments,"{""path"": ""https://www.youtube.com/watch?v=sZKfaio97bc"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:FREYA-BEZIER,video,The Beauty of Bézier Curves,"{""path"": ""https://www.youtube.com/watch?v=aVwxzDHniEw"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:OG-CONSTANCE,resource,Up-To-Date Editor Video Tutorials,"{""path"": ""https://steamcommunity.com/sharedfiles/filedetails/?id=1506056148"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-EDIT-WIKI,resource,Overgrowth Map Editing,"{""path"": ""https://wiki.wolfire.com/Overgrowth_Map_Editing"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-TOOL-LIST,resource,Overgrowth tutorials,"{""path"": ""https://www.moddb.com/games/overgrowth/tutorials"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-MEM,resource,Overgrowth New Asset Management System,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/New%20Asset%20Management%20System.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-CI,resource,Overgrowth build workflow snapshot,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.github/workflows/build.yml"", ""origin"": ""curated source"", ""access"": ""http_error""}",0.75,unconfirmed
+ref:OG-AUX,resource,Overgrowth submodule Gitlinks declaration,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.gitmodules"", ""origin"": ""curated source"", ""access"": ""http_error""}",0.75,unconfirmed
+ref:OG-PROF,resource,Overgrowth View OpenGL query data script,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Tools/view_gl_query_perf_data.py"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-THOUGHTS,resource,Thoughts on How The AI Moves Around,"{""path"": ""https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Thoughts%20on%20How%20The%20AI%20Moves%20Around.md"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-BLENDER,resource,Overgrowth BlenderScript directory,"{""path"": ""https://github.com/WolfireGames/overgrowth/tree/245fe4828631c84c0023d29d1525f5716ccb6106/Data/BlenderScript"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-CAMPAIGN,resource,Overgrowth campaign scripts,"{""path"": ""https://github.com/WolfireGames/overgrowth/tree/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/campaign"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AS-ARRAY,resource,Script arrays,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/doc_datatypes_arrays.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:AS-TYPES,resource,Registering application types,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/doc_register_type.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:AS-PRECOMP,resource,Precompiled byte code,"{""path"": ""https://www.angelcode.com/angelscript/sdk/docs/manual/doc_adv_precompile.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-UPDATE,chapter,Update Method,"{""path"": ""https://gameprogrammingpatterns.com/update-method.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-COMP,chapter,Component,"{""path"": ""https://gameprogrammingpatterns.com/component.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-DATA,chapter,Data Locality,"{""path"": ""https://gameprogrammingpatterns.com/data-locality.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-DIRTY,chapter,Dirty Flag,"{""path"": ""https://gameprogrammingpatterns.com/dirty-flag.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NY-POOL,chapter,Object Pool,"{""path"": ""https://gameprogrammingpatterns.com/object-pool.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:DUNN-MATRIX,chapter,3D Math Primer: Matrices,"{""path"": ""https://gamemath.com/book/matrixintro.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:DUNN-XFORM,chapter,3D Math Primer: Matrix Transforms,"{""path"": ""https://gamemath.com/book/matrixtransforms.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:DUNN-ROT,chapter,3D Math Primer: Orientations,"{""path"": ""https://gamemath.com/book/orient.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:DUNN-INTER,chapter,3D Math Primer: Geometric Tests,"{""path"": ""https://gamemath.com/book/geomtests.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:3B1B-VEC,chapter,Vectors,"{""path"": ""https://www.3blue1brown.com/lessons/vectors"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:3B1B-DOT,chapter,Dot products and duality,"{""path"": ""https://www.3blue1brown.com/lessons/dot-products"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GL-FRUSTUM,chapter,LearnOpenGL: Frustum Culling,"{""path"": ""https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GL-FB,chapter,LearnOpenGL: Framebuffers,"{""path"": ""https://learnopengl.com/Advanced-OpenGL/Framebuffers"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GL-NORMAL,chapter,LearnOpenGL: Normal Mapping,"{""path"": ""https://learnopengl.com/Advanced-Lighting/Normal-Mapping"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GL-PBR,chapter,LearnOpenGL: PBR Theory,"{""path"": ""https://learnopengl.com/PBR/Theory"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:KHR-GLSL,resource,OpenGL Shading Language specification,"{""path"": ""https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.pdf"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:REDBLOB-GRID,resource,Grids and Graphs,"{""path"": ""https://www.redblobgames.com/pathfinding/grids/graphs.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:REDBLOB-DIST,resource,Distance Fields and Pathfinding,"{""path"": ""https://www.redblobgames.com/pathfinding/distance-to-any/"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:COLO,resource,Behavior Trees in Robotics and AI,"{""path"": ""https://arxiv.org/abs/1709.00084"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:BLEND-DEFORM,resource,Armature Modifier: Blender 4.3,"{""path"": ""https://docs.blender.org/manual/en/4.3/modeling/modifiers/deform/armature.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BLEND-IK,resource,IK constraint: Blender 4.3,"{""path"": ""https://docs.blender.org/manual/en/4.3/animation/constraints/tracking/ik_solver.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:BLEND-FBX,resource,FBX: Blender 4.3,"{""path"": ""https://docs.blender.org/manual/en/4.3/files/import_export/fbx.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:GLTF,resource,glTF 2.0 specification,"{""path"": ""https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:LEVEL-LIGHT,chapter,The Level Design Book: Lighting,"{""path"": ""https://book.leveldesignbook.com/process/lighting"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:LEVEL-TEST,chapter,The Level Design Book: Playtesting,"{""path"": ""https://book.leveldesignbook.com/process/playtesting"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:BOS-COLORS,chapter,The Book of Shaders: Colors,"{""path"": ""https://thebookofshaders.com/06/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:BOS-NOISE,chapter,The Book of Shaders: Noise,"{""path"": ""https://thebookofshaders.com/11/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:BOS-SHAPE,chapter,The Book of Shaders: Shaping Functions,"{""path"": ""https://thebookofshaders.com/05/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:SANDERSON-25,video,The Tools to Make Your Worlds Better,"{""path"": ""https://www.youtube.com/watch?v=mGgGBZutVVg"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:XAG-INPUT,resource,Xbox Accessibility Guideline 107: Input,"{""path"": ""https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:XAG-CAPTIONS,resource,Xbox Accessibility Guideline 104: Subtitles and captions,"{""path"": ""https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/104"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:XAG-FLASH,resource,Xbox Accessibility Guideline 118: Photosensitivity,"{""path"": ""https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/118"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:WCAG,resource,WCAG 2.2: Contrast Minimum,"{""path"": ""https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:NNG-TEST,resource,Usability Testing 101,"{""path"": ""https://www.nngroup.com/articles/usability-testing-101/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OPENAL,resource,OpenAL documentation,"{""path"": ""https://www.openal.org/documentation/"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:SDL,resource,SDL2 Wiki,"{""path"": ""https://wiki.libsdl.org/SDL2/FrontPage"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GH-WORK,resource,GitHub Actions workflow syntax,"{""path"": ""https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GH-RUNNERS,resource,GitHub Actions self-hosted runners,"{""path"": ""https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GIT-ATTR,resource,gitattributes,"{""path"": ""https://git-scm.com/docs/gitattributes"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:GIT-FSCK,resource,git-fsck,"{""path"": ""https://git-scm.com/docs/git-fsck"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PERCENTILE,resource,NIST Engineering Statistics Handbook: Percentiles,"{""path"": ""https://www.itl.nist.gov/div898/handbook/prc/section2/prc252.htm"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:MANIM-SCENE,resource,Manim Scene API,"{""path"": ""https://docs.manim.community/en/stable/reference/manim.scene.scene.Scene.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MANIM-AXES,resource,Manim Axes API,"{""path"": ""https://docs.manim.community/en/stable/reference/manim.mobject.graphing.coordinate_systems.Axes.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MANIM-CLI,resource,Manim Configuration,"{""path"": ""https://docs.manim.community/en/stable/guides/configuration.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PD-SIZING,resource,Scrum Guide,"{""path"": ""https://scrumguides.org/scrum-guide.html"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:OG-ENGINE-WIKI,resource,Phoenix Engine,"{""path"": ""https://wiki.wolfire.com/wiki/Phoenix_Engine"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:MANUEL-PEAK,resource,"The Magical Number Seven, Plus or Minus Two","{""path"": ""https://doi.org/10.1037/h0043158"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:ROEDIGER,resource,Test-Enhanced Learning,"{""path"": ""https://doi.org/10.1111/j.1467-9280.2006.01693.x"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:ISO-OBJ,resource,Wavefront OBJ format,"{""path"": ""https://www.loc.gov/preservation/digital/formats/fdd/fdd000507.shtml"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PNG,resource,Portable Network Graphics specification,"{""path"": ""https://www.w3.org/TR/png-3/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PS-PATH,resource,PowerShell Join-Path,"{""path"": ""https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/join-path"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:STEAM-BUILD,resource,Steamworks Uploading to Steam,"{""path"": ""https://partner.steamgames.com/doc/sdk/uploading"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FREE-SOUND,resource,Freesound license FAQ,"{""path"": ""https://freesound.org/help/faq/#licenses"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:FOLIO,resource,Game Audio Learning,"{""path"": ""https://www.gameaudiolearning.com/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:PHYS-CLOTH,resource,Position Based Dynamics,"{""path"": ""https://doi.org/10.1016/j.jvcir.2007.01.005"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:ROSETTA,resource,Quaternions and spatial rotation,"{""path"": ""https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:RAY-TRACING,book,Ray Tracing in One Weekend,"{""path"": ""https://raytracing.github.io/books/RayTracingInOneWeekend.html"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:GJK,resource,A fast procedure for computing the distance between complex objects in three-dimensional space,"{""path"": ""https://doi.org/10.1109/56.2083"", ""origin"": ""curated source"", ""access"": ""reachable""}",0.75,reachable
+ref:IMGUI,resource,Dear ImGui wiki,"{""path"": ""https://github.com/ocornut/imgui/wiki"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:CHEAT,resource,SDL2 GameController API,"{""path"": ""https://wiki.libsdl.org/SDL2/CategoryGameController"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:BPO,resource,Blender Python API: Operators,"{""path"": ""https://docs.blender.org/api/4.3/bpy.ops.html"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+ref:EDITORKEYS,resource,Basic Map Editing Controls,"{""path"": ""https://www.wolfire.com/blog/2010/02/Basic-Map-Editing-Controls/"", ""origin"": ""curated source"", ""access"": ""title_matched""}",0.92,reachable
+ref:HCI-NORMAN,resource,"Affordance, Conventions, and Design","{""path"": ""https://doi.org/10.1145/301153.301168"", ""origin"": ""curated source"", ""access"": ""restricted""}",0.75,unconfirmed
+mastery:L0,mastery,L0 · Unfamiliar,"{""path"": ""curriculum/mastery-rubric.md"", ""origin"": ""assessment""}",1.0,authored
+mastery:L1,mastery,L1 · Explain,"{""path"": ""curriculum/mastery-rubric.md"", ""origin"": ""assessment""}",1.0,authored
+mastery:L2,mastery,L2 · Model,"{""path"": ""curriculum/mastery-rubric.md"", ""origin"": ""assessment""}",1.0,authored
+mastery:L3,mastery,L3 · Implement,"{""path"": ""curriculum/mastery-rubric.md"", ""origin"": ""assessment""}",1.0,authored
+mastery:L4,mastery,L4 · Debug and optimize,"{""path"": ""curriculum/mastery-rubric.md"", ""origin"": ""assessment""}",1.0,authored
+mastery:L5,mastery,L5 · Extend and teach,"{""path"": ""curriculum/mastery-rubric.md"", ""origin"": ""assessment""}",1.0,authored
+C01.01,lesson,Modding Theory and Total Conversion,"{""path"": ""curriculum/modules/C01/C01.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.01,exercise,Reference fixture for C01.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.01""}",1.0,fixture
+lab:resolve,experiment,resolve,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C01.02,lesson,Development Environment,"{""path"": ""curriculum/modules/C01/C01.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.02,exercise,Reference fixture for C01.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.02""}",1.0,fixture
+lab:package-path,experiment,package-path,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C01.03,lesson,Engine Files and Asset Dependencies,"{""path"": ""curriculum/modules/C01/C01.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.03,exercise,Reference fixture for C01.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.03""}",1.0,fixture
+lab:asset-graph,experiment,asset-graph,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C01.04,lesson,Mod Packages and File Resolution,"{""path"": ""curriculum/modules/C01/C01.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.04,exercise,Reference fixture for C01.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.04""}",1.0,fixture
+C01.05,lesson,Level Editor and Greyboxing,"{""path"": ""curriculum/modules/C01/C01.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.05,exercise,Reference fixture for C01.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.05""}",1.0,fixture
+lab:camera-lens,experiment,camera-lens,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C01.06,lesson,AngelScript and Gameplay Hooks,"{""path"": ""curriculum/modules/C01/C01.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.06,exercise,Reference fixture for C01.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.06""}",1.0,fixture
+lab:drill,experiment,drill,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C01.07,lesson,"Git, Debugging and Testing","{""path"": ""curriculum/modules/C01/C01.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.07,exercise,Reference fixture for C01.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.07""}",1.0,fixture
+lab:assertions,experiment,assertions,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C01.08,lesson,Floating Arena Capstone,"{""path"": ""curriculum/modules/C01/C01.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C01.08,exercise,Reference fixture for C01.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C01.08""}",1.0,fixture
+C02.01,lesson,Game Engine Architecture,"{""path"": ""curriculum/modules/C02/C02.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.01,exercise,Reference fixture for C02.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.01""}",1.0,fixture
+lab:source-audit,experiment,source-audit,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.02,lesson,Source Code Archaeology,"{""path"": ""curriculum/modules/C02/C02.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.02,exercise,Reference fixture for C02.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.02""}",1.0,fixture
+C02.03,lesson,"Game Loop, Time and Lifecycle","{""path"": ""curriculum/modules/C02/C02.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.03,exercise,Reference fixture for C02.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.03""}",1.0,fixture
+lab:fixed-step,experiment,fixed-step,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.04,lesson,Object Model and SceneGraph,"{""path"": ""curriculum/modules/C02/C02.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.04,exercise,Reference fixture for C02.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.04""}",1.0,fixture
+lab:ownership,experiment,ownership,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.05,lesson,AngelScript–C++ Binding,"{""path"": ""curriculum/modules/C02/C02.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.05,exercise,Reference fixture for C02.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.05""}",1.0,fixture
+C02.06,lesson,"Input, Camera and Character Controllers","{""path"": ""curriculum/modules/C02/C02.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.06,exercise,Reference fixture for C02.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.06""}",1.0,fixture
+lab:move-basis,experiment,move-basis,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.07,lesson,"Physics, Animation and Combat Pipeline","{""path"": ""curriculum/modules/C02/C02.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.07,exercise,Reference fixture for C02.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.07""}",1.0,fixture
+lab:contact,experiment,contact,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.08,lesson,"Rendering, Assets and Memory","{""path"": ""curriculum/modules/C02/C02.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.08,exercise,Reference fixture for C02.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.08""}",1.0,fixture
+lab:assets-memory,experiment,assets-memory,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.09,lesson,"Build, Debugging and Profiling","{""path"": ""curriculum/modules/C02/C02.09.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.09,exercise,Reference fixture for C02.09,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.09""}",1.0,fixture
+lab:frame-budget,experiment,frame-budget,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C02.10,lesson,Phoenix Workbench Capstone,"{""path"": ""curriculum/modules/C02/C02.10.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C02.10,exercise,Reference fixture for C02.10,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C02.10""}",1.0,fixture
+C03.01,lesson,"Vectors, Dot and Cross","{""path"": ""curriculum/modules/C03/C03.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.01,exercise,Reference fixture for C03.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.01""}",1.0,fixture
+lab:vector,experiment,vector,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.02,lesson,Matrices and Coordinate Spaces,"{""path"": ""curriculum/modules/C03/C03.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.02,exercise,Reference fixture for C03.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.02""}",1.0,fixture
+lab:transform,experiment,transform,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.03,lesson,Trigonometry and Projection,"{""path"": ""curriculum/modules/C03/C03.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.03,exercise,Reference fixture for C03.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.03""}",1.0,fixture
+lab:projection,experiment,projection,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.04,lesson,Quaternions and Rotations,"{""path"": ""curriculum/modules/C03/C03.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.04,exercise,Reference fixture for C03.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.04""}",1.0,fixture
+lab:quaternion,experiment,quaternion,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.05,lesson,"Interpolation, Bézier and Splines","{""path"": ""curriculum/modules/C03/C03.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.05,exercise,Reference fixture for C03.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.05""}",1.0,fixture
+lab:bezier,experiment,bezier,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.06,lesson,Calculus and Ballistic Trajectories,"{""path"": ""curriculum/modules/C03/C03.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.06,exercise,Reference fixture for C03.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.06""}",1.0,fixture
+lab:ballistic,experiment,ballistic,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.07,lesson,Numerical Integration and Fixed Time,"{""path"": ""curriculum/modules/C03/C03.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.07,exercise,Reference fixture for C03.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.07""}",1.0,fixture
+lab:integrate,experiment,integrate,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.08,lesson,"Collision, Slabs and Sweeps","{""path"": ""curriculum/modules/C03/C03.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.08,exercise,Reference fixture for C03.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.08""}",1.0,fixture
+lab:sweep,experiment,sweep,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.09,lesson,"Momentum, Impulse and Rigid Bodies","{""path"": ""curriculum/modules/C03/C03.09.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.09,exercise,Reference fixture for C03.09,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.09""}",1.0,fixture
+lab:impulse,experiment,impulse,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C03.10,lesson,"Constraints, IK and Procedural Motion Capstone","{""path"": ""curriculum/modules/C03/C03.10.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C03.10,exercise,Reference fixture for C03.10,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C03.10""}",1.0,fixture
+lab:constraint,experiment,constraint,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C04.01,lesson,Input Abstraction and Commands,"{""path"": ""curriculum/modules/C04/C04.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.01,exercise,Reference fixture for C04.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.01""}",1.0,fixture
+lab:commands,experiment,commands,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C04.02,lesson,Camera-Relative Locomotion,"{""path"": ""curriculum/modules/C04/C04.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.02,exercise,Reference fixture for C04.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.02""}",1.0,fixture
+C04.03,lesson,"Projection Profiles, Isometric and Side View","{""path"": ""curriculum/modules/C04/C04.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.03,exercise,Reference fixture for C04.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.03""}",1.0,fixture
+C04.04,lesson,Third-Person Collision and Obstruction,"{""path"": ""curriculum/modules/C04/C04.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.04,exercise,Reference fixture for C04.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.04""}",1.0,fixture
+lab:camera-boom,experiment,camera-boom,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C04.05,lesson,Lock-On and Target Visibility,"{""path"": ""curriculum/modules/C04/C04.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.05,exercise,Reference fixture for C04.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.05""}",1.0,fixture
+lab:vision,experiment,vision,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C04.06,lesson,Transitions and Frame-Rate Independence,"{""path"": ""curriculum/modules/C04/C04.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.06,exercise,Reference fixture for C04.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.06""}",1.0,fixture
+lab:camera-switch,experiment,camera-switch,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C04.07,lesson,"Mode Switching, Controller and UI Focus","{""path"": ""curriculum/modules/C04/C04.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.07,exercise,Reference fixture for C04.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.07""}",1.0,fixture
+C04.08,lesson,Multi-Profile Framework Capstone,"{""path"": ""curriculum/modules/C04/C04.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C04.08,exercise,Reference fixture for C04.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C04.08""}",1.0,fixture
+C05.01,lesson,"Risk, Reward and Readability","{""path"": ""curriculum/modules/C05/C05.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.01,exercise,Reference fixture for C05.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.01""}",1.0,fixture
+lab:combat-tradeoff,experiment,combat-tradeoff,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C05.02,lesson,Attack Phase Machine and Frame Data,"{""path"": ""curriculum/modules/C05/C05.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.02,exercise,Reference fixture for C05.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.02""}",1.0,fixture
+lab:frames,experiment,frames,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C05.03,lesson,"Hitboxes, Sweep and Dedupe","{""path"": ""curriculum/modules/C05/C05.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.03,exercise,Reference fixture for C05.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.03""}",1.0,fixture
+C05.04,lesson,Input Buffer and Cancel Windows,"{""path"": ""curriculum/modules/C05/C05.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.04,exercise,Reference fixture for C05.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.04""}",1.0,fixture
+lab:buffer,experiment,buffer,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C05.05,lesson,"Guard, Parry, Dodge and Posture","{""path"": ""curriculum/modules/C05/C05.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.05,exercise,Reference fixture for C05.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.05""}",1.0,fixture
+lab:defence,experiment,defence,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C05.06,lesson,Combo Grammar and Hit Confirmation,"{""path"": ""curriculum/modules/C05/C05.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.06,exercise,Reference fixture for C05.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.06""}",1.0,fixture
+C05.07,lesson,"Stamina, Weapons and Ability Contracts","{""path"": ""curriculum/modules/C05/C05.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.07,exercise,Reference fixture for C05.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.07""}",1.0,fixture
+lab:resources,experiment,resources,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C05.08,lesson,"Hit Reaction, Knockback and Feedback","{""path"": ""curriculum/modules/C05/C05.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.08,exercise,Reference fixture for C05.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.08""}",1.0,fixture
+C05.09,lesson,Group Combat and Engagement Budget,"{""path"": ""curriculum/modules/C05/C05.09.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.09,exercise,Reference fixture for C05.09,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.09""}",1.0,fixture
+lab:engagement,experiment,engagement,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C05.10,lesson,Extensible Combat Framework Capstone,"{""path"": ""curriculum/modules/C05/C05.10.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C05.10,exercise,Reference fixture for C05.10,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C05.10""}",1.0,fixture
+lab:acceptance,experiment,acceptance,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.01,lesson,"Character Intent, Gesture and Silhouette","{""path"": ""curriculum/modules/C06/C06.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.01,exercise,Reference fixture for C06.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.01""}",1.0,fixture
+lab:contrast,experiment,contrast,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.02,lesson,Modeling Topology and Joint Deformation,"{""path"": ""curriculum/modules/C06/C06.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.02,exercise,Reference fixture for C06.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.02""}",1.0,fixture
+lab:skin,experiment,skin,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.03,lesson,"UVs, Materials and Mip Safety","{""path"": ""curriculum/modules/C06/C06.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.03,exercise,Reference fixture for C06.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.03""}",1.0,fixture
+lab:uv-footprint,experiment,uv-footprint,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.04,lesson,"Armatures, Bind Pose and Export Axes","{""path"": ""curriculum/modules/C06/C06.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.04,exercise,Reference fixture for C06.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.04""}",1.0,fixture
+C06.05,lesson,Linear Blend Skinning and Weights,"{""path"": ""curriculum/modules/C06/C06.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.05,exercise,Reference fixture for C06.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.05""}",1.0,fixture
+C06.06,lesson,"Animation Timing, Spacing and Markers","{""path"": ""curriculum/modules/C06/C06.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.06,exercise,Reference fixture for C06.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.06""}",1.0,fixture
+lab:clip-events,experiment,clip-events,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.07,lesson,"Blend, Retargeting and Animation Layers","{""path"": ""curriculum/modules/C06/C06.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.07,exercise,Reference fixture for C06.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.07""}",1.0,fixture
+lab:blend,experiment,blend,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.08,lesson,"IK, Ragdoll and Procedural Corrections","{""path"": ""curriculum/modules/C06/C06.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.08,exercise,Reference fixture for C06.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.08""}",1.0,fixture
+lab:inverse-kinematics,experiment,inverse-kinematics,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C06.09,lesson,Original Playable Character Capstone,"{""path"": ""curriculum/modules/C06/C06.09.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C06.09,exercise,Reference fixture for C06.09,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C06.09""}",1.0,fixture
+C07.01,lesson,NPC State Machines and Memory,"{""path"": ""curriculum/modules/C07/C07.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.01,exercise,Reference fixture for C07.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.01""}",1.0,fixture
+C07.02,lesson,Behavior Trees,"{""path"": ""curriculum/modules/C07/C07.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.02,exercise,Reference fixture for C07.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.02""}",1.0,fixture
+lab:behaviour,experiment,behaviour,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C07.03,lesson,Utility AI and Decision Hysteresis,"{""path"": ""curriculum/modules/C07/C07.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.03,exercise,Reference fixture for C07.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.03""}",1.0,fixture
+lab:utility,experiment,utility,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C07.04,lesson,"Steering: Seek, Arrive and Avoid","{""path"": ""curriculum/modules/C07/C07.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.04,exercise,Reference fixture for C07.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.04""}",1.0,fixture
+lab:steering,experiment,steering,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C07.05,lesson,"Navigation, Navmesh and A*","{""path"": ""curriculum/modules/C07/C07.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.05,exercise,Reference fixture for C07.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.05""}",1.0,fixture
+lab:astar,experiment,astar,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C07.06,lesson,"Field of View, Range and Occlusion","{""path"": ""curriculum/modules/C07/C07.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.06,exercise,Reference fixture for C07.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.06""}",1.0,fixture
+C07.07,lesson,"Hearing, Suspicion and Investigation","{""path"": ""curriculum/modules/C07/C07.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.07,exercise,Reference fixture for C07.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.07""}",1.0,fixture
+lab:awareness,experiment,awareness,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C07.08,lesson,NPC Framework Capstone,"{""path"": ""curriculum/modules/C07/C07.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C07.08,exercise,Reference fixture for C07.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C07.08""}",1.0,fixture
+C08.01,lesson,Unit Selection and Tactical Projection,"{""path"": ""curriculum/modules/C08/C08.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.01,exercise,Reference fixture for C08.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.01""}",1.0,fixture
+lab:selection,experiment,selection,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C08.02,lesson,Command Queues and Ownership,"{""path"": ""curriculum/modules/C08/C08.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.02,exercise,Reference fixture for C08.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.02""}",1.0,fixture
+lab:orders,experiment,orders,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C08.03,lesson,Formations and Assignment,"{""path"": ""curriculum/modules/C08/C08.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.03,exercise,Reference fixture for C08.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.03""}",1.0,fixture
+lab:formation,experiment,formation,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C08.04,lesson,Chokepoints and Group Flow,"{""path"": ""curriculum/modules/C08/C08.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.04,exercise,Reference fixture for C08.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.04""}",1.0,fixture
+C08.05,lesson,Strategic Resource Feedback,"{""path"": ""curriculum/modules/C08/C08.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.05,exercise,Reference fixture for C08.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.05""}",1.0,fixture
+lab:economy,experiment,economy,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C08.06,lesson,Multi-Agent Allocation and Tactical UI,"{""path"": ""curriculum/modules/C08/C08.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.06,exercise,Reference fixture for C08.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.06""}",1.0,fixture
+C08.07,lesson,Tactical Command Mode Capstone,"{""path"": ""curriculum/modules/C08/C08.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C08.07,exercise,Reference fixture for C08.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C08.07""}",1.0,fixture
+C09.01,lesson,"Levels, Metrics and Encounters","{""path"": ""curriculum/modules/C09/C09.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.01,exercise,Reference fixture for C09.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.01""}",1.0,fixture
+C09.02,lesson,"Composition, Color and Value","{""path"": ""curriculum/modules/C09/C09.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.02,exercise,Reference fixture for C09.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.02""}",1.0,fixture
+C09.03,lesson,"Terrain, Island Meshes and Collision","{""path"": ""curriculum/modules/C09/C09.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.03,exercise,Reference fixture for C09.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.03""}",1.0,fixture
+C09.04,lesson,"Materials, Normal Maps and GLSL","{""path"": ""curriculum/modules/C09/C09.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.04,exercise,Reference fixture for C09.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.04""}",1.0,fixture
+lab:lambert,experiment,lambert,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C09.05,lesson,"Sky, Clouds and Exponential Fog","{""path"": ""curriculum/modules/C09/C09.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.05,exercise,Reference fixture for C09.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.05""}",1.0,fixture
+lab:fog,experiment,fog,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C09.06,lesson,"VFX, Texture Footprints and Materials","{""path"": ""curriculum/modules/C09/C09.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.06,exercise,Reference fixture for C09.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.06""}",1.0,fixture
+C09.07,lesson,View Frustum and Conservative Culling,"{""path"": ""curriculum/modules/C09/C09.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.07,exercise,Reference fixture for C09.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.07""}",1.0,fixture
+lab:visibility,experiment,visibility,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C09.08,lesson,LOD and Hysteresis,"{""path"": ""curriculum/modules/C09/C09.08.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.08,exercise,Reference fixture for C09.08,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.08""}",1.0,fixture
+lab:lod,experiment,lod,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C09.09,lesson,"Instancing, Draw Calls and Scene Budgets","{""path"": ""curriculum/modules/C09/C09.09.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.09,exercise,Reference fixture for C09.09,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.09""}",1.0,fixture
+C09.10,lesson,Floating Island Environment Capstone,"{""path"": ""curriculum/modules/C09/C09.10.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C09.10,exercise,Reference fixture for C09.10,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C09.10""}",1.0,fixture
+C10.01,lesson,Agency and Interactive Narrative,"{""path"": ""curriculum/modules/C10/C10.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.01,exercise,Reference fixture for C10.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.01""}",1.0,fixture
+lab:story-graph,experiment,story-graph,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C10.02,lesson,"Worldbuilding, Factions and Stakes","{""path"": ""curriculum/modules/C10/C10.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.02,exercise,Reference fixture for C10.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.02""}",1.0,fixture
+lab:mission,experiment,mission,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C10.03,lesson,"Dialogue, Branching and Scene Beats","{""path"": ""curriculum/modules/C10/C10.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.03,exercise,Reference fixture for C10.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.03""}",1.0,fixture
+C10.04,lesson,"Quests, Idempotency and Save State","{""path"": ""curriculum/modules/C10/C10.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.04,exercise,Reference fixture for C10.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.04""}",1.0,fixture
+C10.05,lesson,Environmental Storytelling and Staging,"{""path"": ""curriculum/modules/C10/C10.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.05,exercise,Reference fixture for C10.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.05""}",1.0,fixture
+C10.06,lesson,Progression and Campaign Scripting,"{""path"": ""curriculum/modules/C10/C10.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.06,exercise,Reference fixture for C10.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.06""}",1.0,fixture
+C10.07,lesson,First Story Mission Capstone,"{""path"": ""curriculum/modules/C10/C10.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C10.07,exercise,Reference fixture for C10.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C10.07""}",1.0,fixture
+C11.01,lesson,Game Feel and End-to-End Responsiveness,"{""path"": ""curriculum/modules/C11/C11.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.01,exercise,Reference fixture for C11.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.01""}",1.0,fixture
+lab:feedback,experiment,feedback,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C11.02,lesson,"Hit-Stop, Shake and Reduced Motion","{""path"": ""curriculum/modules/C11/C11.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.02,exercise,Reference fixture for C11.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.02""}",1.0,fixture
+C11.03,lesson,"HUD, Accessibility and Contrast","{""path"": ""curriculum/modules/C11/C11.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.03,exercise,Reference fixture for C11.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.03""}",1.0,fixture
+C11.04,lesson,"Menus, Focus and Remapping","{""path"": ""curriculum/modules/C11/C11.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.04,exercise,Reference fixture for C11.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.04""}",1.0,fixture
+C11.05,lesson,"Interactive Audio, Attenuation and Captions","{""path"": ""curriculum/modules/C11/C11.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.05,exercise,Reference fixture for C11.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.05""}",1.0,fixture
+lab:audio,experiment,audio,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C11.06,lesson,Usability Tests and Evidence,"{""path"": ""curriculum/modules/C11/C11.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.06,exercise,Reference fixture for C11.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.06""}",1.0,fixture
+lab:playtest,experiment,playtest,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C11.07,lesson,Integrated Experience Layer Capstone,"{""path"": ""curriculum/modules/C11/C11.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C11.07,exercise,Reference fixture for C11.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C11.07""}",1.0,fixture
+C12.01,lesson,"Production, Scope and Vertical Slices","{""path"": ""curriculum/modules/C12/C12.01.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.01,exercise,Reference fixture for C12.01,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.01""}",1.0,fixture
+lab:work-estimate,experiment,work-estimate,"{""path"": ""labs/run.py"", ""origin"": ""offline lab""}",1.0,fixture
+C12.02,lesson,"Backlog, Risks and Definition of Done","{""path"": ""curriculum/modules/C12/C12.02.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.02,exercise,Reference fixture for C12.02,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.02""}",1.0,fixture
+C12.03,lesson,"Git, Build Engineering and Safe Packaging","{""path"": ""curriculum/modules/C12/C12.03.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.03,exercise,Reference fixture for C12.03,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.03""}",1.0,fixture
+C12.04,lesson,Continuous Validation and Regression Triage,"{""path"": ""curriculum/modules/C12/C12.04.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.04,exercise,Reference fixture for C12.04,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.04""}",1.0,fixture
+C12.05,lesson,"CPU, GPU, Memory and Benchmark Discipline","{""path"": ""curriculum/modules/C12/C12.05.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.05,exercise,Reference fixture for C12.05,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.05""}",1.0,fixture
+C12.06,lesson,"QA, Licensing and Distribution Boundaries","{""path"": ""curriculum/modules/C12/C12.06.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.06,exercise,Reference fixture for C12.06,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.06""}",1.0,fixture
+C12.07,lesson,Tested Packaged Vertical Slice Capstone,"{""path"": ""curriculum/modules/C12/C12.07.md"", ""origin"": ""authored curriculum""}",1.0,authored
+exercise:C12.07,exercise,Reference fixture for C12.07,"{""path"": ""labs/data/cases.json"", ""origin"": ""executable case"", ""case"": ""C12.07""}",1.0,fixture
+T-REPO,test,"Git filesystem, paths and refs","{""path"": ""tools/validate.py"", ""origin"": ""test registry""}",1.0,static
+T-INDEX,test,Engine index and SHA anchors,"{""path"": ""tools/index_engine.py"", ""origin"": ""test registry""}",1.0,static
+T-CATALOG,test,Catalog field integrity and HTTP evidence,"{""path"": ""tools/research_catalog.py"", ""origin"": ""test registry""}",1.0,static
+T-LESSONS,test,All authored lab fixtures,"{""path"": ""tests/test_lab.py"", ""origin"": ""test registry""}",1.0,fixture
+T-GRAPH,test,"Graph JSONL, CSV and GraphML integrity","{""path"": ""tools/validate.py"", ""origin"": ""test registry""}",1.0,static
+T-MANIM,test,Manim syntax and coverage,"{""path"": ""tools/validate.py"", ""origin"": ""test registry""}",1.0,static
+T-MANIM-RENDER,test,Manim media renders,"{""path"": ""visualizations/README.md"", ""origin"": ""test registry""}",1.0,required_approval
+T-ASSETS,test,Local mod paths and hashes,"{""path"": ""tools/validate.py"", ""origin"": ""test registry""}",1.0,static
+T-HARNESS,test,Pinned AngelScript and TinyXML fixture,"{""path"": ""tests/native/arena_harness.cpp"", ""origin"": ""test registry""}",1.0,fixture
+T-DEPLOY,test,Temp install preview and no overwrite,"{""path"": ""tests/test_lab.py"", ""origin"": ""test registry""}",1.0,fixture
+T-WINDOWS,test,Installed Windows runtime smoke,"{""path"": ""reports/NATIVE-SMOKE.md"", ""origin"": ""test registry""}",1.0,pending
+T-RIG,test,Original Nila rig and animation actions,"{""path"": ""assets/characters/Nila-provenance.json"", ""origin"": ""test registry""}",1.0,fixture
+T-SLICE,test,Offline integration replay,"{""path"": ""experiments/vertical_slice.py"", ""origin"": ""test registry""}",1.0,fixture
+experiment:engine-index,experiment,Pinned source and symbol extraction,"{""path"": ""engineering/source-analysis/coverage.json"", ""origin"": ""project experiment""}",1.0,static
+experiment:source-ledger,experiment,HTTP access evidence and source match,"{""path"": ""research/access-evidence.jsonl"", ""origin"": ""project experiment""}",1.0,static
+experiment:knowledge-export,experiment,Typed graph export,"{""path"": ""tools/build_graph.py"", ""origin"": ""project experiment""}",1.0,static
+experiment:lesson-fixtures,experiment,Executable course examples,"{""path"": ""labs/run.py"", ""origin"": ""project experiment""}",1.0,fixture
+experiment:slice,experiment,Cross-module replay,"{""path"": ""experiments/vertical_slice.py"", ""origin"": ""project experiment""}",1.0,fixture
+experiment:manim,experiment,Manim source scenes,"{""path"": ""visualizations/manim/scenes.py"", ""origin"": ""project experiment""}",1.0,static
+experiment:arena-host,experiment,Native AngelScript on fixture bindings,"{""path"": ""tests/native/arena_harness.cpp"", ""origin"": ""project experiment""}",1.0,fixture
+experiment:runtime,experiment,Licensed engine integration,"{""path"": ""reports/NATIVE-SMOKE.md"", ""origin"": ""project experiment""}",1.0,pending
+experiment:deployment,experiment,Isolated package deployment,"{""path"": ""scripts/deploy_mod.py"", ""origin"": ""project experiment""}",1.0,fixture
+experiment:blender,experiment,Nila rig bake and preview,"{""path"": ""labs/animation/build_nila.py"", ""origin"": ""project experiment""}",1.0,fixture
+A1,task,Initialize and checkpoint private Git repository,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+B1,task,Catalogue primary and comparative resources,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+B2,task,Deep chapter and timestamp evidence across the complete corpus,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,authored
+C1,task,"Pin, inventory and index Phoenix","{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+D1,task,Author C01–C12 and separate solution keys,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+E1,task,Build cross-evidence graph and vector formats,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+F1,task,Implement reproducible offline labs and integration replay,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,fixture
+F2,task,Author and check Manim scenes,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+F3,task,Render representative Manim scenes with CE,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,required_approval
+G1,task,Build original Floating Arena package and deterministic drill,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,fixture
+G2,task,Implement Phoenix Workbench diagnostics,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,fixture
+G3,task,"Build dry-run, safe staging and backups on Windows paths","{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+G4,task,Exercise licensed Windows game and collect native docs,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,pending
+G5,task,Create original Nila editable character and Blender test,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,fixture
+G6,task,Convert Nila to original playable Phoenix actor,"{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,pending
+G7,task,"Model combat, tactical modes, mission and UX connections","{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,fixture
+G8,task,"Integrate new views, playable actor and story modes into Phoenix","{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,pending
+H1,task,"Validate schema, graph, code and build the private mod zip","{""path"": ""workspace/TASKS.json"", ""origin"": ""project backlog""}",1.0,static
+R01,requirement,"Private Git, main, feature refs and immutable engine pin","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R02,requirement,Source intelligence and native extension evidence,"{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R03,requirement,"12 modules, authored lessons and 300-hour schedule","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R04,requirement,"Curated, deduplicated, accessible research corpus","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R05,requirement,Persistent source-to-skill knowledge and evidence graph,"{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R06,requirement,"Executable math, AI, animation, graphics and engineering labs","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R07,requirement,Manim visual sources and representative validation,"{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R08,requirement,White Rim original native mod and floating training arena,"{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R09,requirement,"Phoenix Workbench, binding probes, lifecycle and diagnostics","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R10,requirement,"Windows setup detection, dry runs, hashes and safe backups","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R11,requirement,Private packaging and free continuous validation,"{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R12,requirement,"Assessment, mastery, spaced practice and remediation","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R13,requirement,"Original humanoid, animation and native data pipeline","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R14,requirement,"Camera profiles, control ownership, modes and combat","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R15,requirement,"Original factions, campaign, accessibility and feedback","{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+R16,requirement,Target laptop smoke and first benchmark,"{""path"": ""workspace/REQUIREMENTS.json"", ""origin"": ""master execution requirements""}",1.0,authored
+decision:D01,decision,Script-first and pinned reference,"{""path"": ""engineering/decisions/0001-script-first.md"", ""origin"": ""decision""}",1.0,authored
+asset:mod/Data/Images/f1ux-arena/thumbnail.png,asset,thumbnail.png,"{""path"": ""mod/Data/Images/f1ux-arena/thumbnail.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Levels/f1ux-arena/floating_arena.xml,asset,floating_arena.xml,"{""path"": ""mod/Data/Levels/f1ux-arena/floating_arena.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Levels/f1ux-arena/phoenix_workbench.xml,asset,phoenix_workbench.xml,"{""path"": ""mod/Data/Levels/f1ux-arena/phoenix_workbench.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Models/f1ux-arena/beacon-a.obj,asset,beacon-a.obj,"{""path"": ""mod/Data/Models/f1ux-arena/beacon-a.obj"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Models/f1ux-arena/beacon-b.obj,asset,beacon-b.obj,"{""path"": ""mod/Data/Models/f1ux-arena/beacon-b.obj"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Models/f1ux-arena/cloud.obj,asset,cloud.obj,"{""path"": ""mod/Data/Models/f1ux-arena/cloud.obj"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Models/f1ux-arena/island.obj,asset,island.obj,"{""path"": ""mod/Data/Models/f1ux-arena/island.obj"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Models/f1ux-arena/stone.obj,asset,stone.obj,"{""path"": ""mod/Data/Models/f1ux-arena/stone.obj"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Objects/f1ux-arena/beacon-a.xml,asset,beacon-a.xml,"{""path"": ""mod/Data/Objects/f1ux-arena/beacon-a.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Objects/f1ux-arena/beacon-b.xml,asset,beacon-b.xml,"{""path"": ""mod/Data/Objects/f1ux-arena/beacon-b.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Objects/f1ux-arena/cloud.xml,asset,cloud.xml,"{""path"": ""mod/Data/Objects/f1ux-arena/cloud.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Objects/f1ux-arena/island.xml,asset,island.xml,"{""path"": ""mod/Data/Objects/f1ux-arena/island.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Objects/f1ux-arena/stone.xml,asset,stone.xml,"{""path"": ""mod/Data/Objects/f1ux-arena/stone.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Scripts/f1ux-arena/arena.as,asset,arena.as,"{""path"": ""mod/Data/Scripts/f1ux-arena/arena.as"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Sounds/f1ux-arena/gate.wav,asset,gate.wav,"{""path"": ""mod/Data/Sounds/f1ux-arena/gate.wav"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Sounds/f1ux-arena/lost.wav,asset,lost.wav,"{""path"": ""mod/Data/Sounds/f1ux-arena/lost.wav"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Sounds/f1ux-arena/start.wav,asset,start.wav,"{""path"": ""mod/Data/Sounds/f1ux-arena/start.wav"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Sounds/f1ux-arena/win.wav,asset,win.wav,"{""path"": ""mod/Data/Sounds/f1ux-arena/win.wav"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/beacon-a.png,asset,beacon-a.png,"{""path"": ""mod/Data/Textures/f1ux-arena/beacon-a.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/beacon-b.png,asset,beacon-b.png,"{""path"": ""mod/Data/Textures/f1ux-arena/beacon-b.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/cloud.png,asset,cloud.png,"{""path"": ""mod/Data/Textures/f1ux-arena/cloud.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/island.png,asset,island.png,"{""path"": ""mod/Data/Textures/f1ux-arena/island.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/normal.png,asset,normal.png,"{""path"": ""mod/Data/Textures/f1ux-arena/normal.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/sky.png,asset,sky.png,"{""path"": ""mod/Data/Textures/f1ux-arena/sky.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/Data/Textures/f1ux-arena/stone.png,asset,stone.png,"{""path"": ""mod/Data/Textures/f1ux-arena/stone.png"", ""origin"": ""original project asset""}",1.0,static
+asset:mod/mod.xml,asset,mod.xml,"{""path"": ""mod/mod.xml"", ""origin"": ""original project asset""}",1.0,static
+asset:assets/characters/Nila-preview.png,asset,Nila-preview.png,"{""path"": ""assets/characters/Nila-preview.png"", ""origin"": ""original project asset""}",1.0,static
+asset:assets/characters/Nila-provenance.json,asset,Nila-provenance.json,"{""path"": ""assets/characters/Nila-provenance.json"", ""origin"": ""original project asset""}",1.0,static
+asset:assets/characters/Nila.blend,asset,Nila.blend,"{""path"": ""assets/characters/Nila.blend"", ""origin"": ""original project asset""}",1.0,static

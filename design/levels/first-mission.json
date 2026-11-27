@@ -1,0 +1,12 @@
+{
+  "id": "fallen-signal",
+  "start": "gate-empty",
+  "terminal_flags": ["keepers-ending","guild-ending"],
+  "events": {
+    "brief": ["brief",[],["briefed"],[]],
+    "scan": ["scan",["briefed"],["scanned","decide"],[]],
+    "recover": ["recover",["scanned"],["seal"],[]],
+    "deliver": ["deliver",["decide","seal"],["keepers-ending"],["decide","seal"]],
+    "reroute": ["reroute",["decide"],["guild-ending"],["decide","seal"]]
+  }
+}

@@ -116,7 +116,7 @@ def make_object(name):
         ("Model", f"Data/Models/{NS}/{name}.obj"),
         ("ColorMap", f"Data/Textures/{NS}/{name}.png"),
         ("NormalMap", f"Data/Textures/{NS}/normal.png"),
-        ("ShaderName", "envobject"),
+        ("ShaderName", "envobject #TANGENT"),
         ("label", name.replace("-", " ").title()),
     ):
         child(item, tag, value)

@@ -26,8 +26,8 @@ def bootstrap(apply=False):
     print(f"{'Apply' if apply else 'Preview'}: {remote} @ {commit} -> {target}")
     if not apply:
         return
-    if target.exists():
-        if not (target / ".git").exists():
+    if target.exists() or target.is_symlink():
+        if target.is_symlink() or not (target / ".git").exists():
             raise SystemExit("Existing destination is outside this bootstrap. Use a fresh checkout.")
         head = git(target, "rev-parse", "HEAD", capture=True).stdout.strip()
         origin = git(target, "remote", "get-url", "origin", capture=True).stdout.strip()
@@ -36,21 +36,24 @@ def bootstrap(apply=False):
             raise SystemExit(f"Preserving existing engine checkout. HEAD={head}, dirty={bool(dirty)}")
         print("Existing reference verified")
         return
-    with tempfile.TemporaryDirectory(prefix=".overgrowth-", dir=target.parent) as temporary:
-        checkout = Path(temporary) / "reference"
-        git(target.parent, "clone", "--depth=1", "--filter=blob:none", "--no-checkout",
-            "--no-recurse-submodules", "--branch", PIN["branch_observed"], remote, str(checkout))
-        if git(checkout, "cat-file", "-e", commit + "^{commit}", check=False).returncode:
-            git(checkout, "fetch", "--depth=1", "--filter=blob:none", "origin", commit)
-        git(checkout, "sparse-checkout", "set", "--no-cone", *SPARSE_PATHS)
-        git(checkout, "checkout", "--detach", commit)
-        # Reserve a new path so another process cannot populate the destination.
-        target.mkdir()
-        try:
-            for child in checkout.iterdir():
-                child.rename(target / child.name)
-        except OSError as failure:
-            raise SystemExit(f"Partial checkout preserved at {target}: {failure}") from failure
+    lock = target.parent / ".overgrowth-bootstrap.lock"
+    lock.mkdir()
+    try:
+        if target.exists() or target.is_symlink():
+            raise SystemExit(f"Destination appeared: {target}")
+        with tempfile.TemporaryDirectory(prefix=".overgrowth-", dir=target.parent) as temporary:
+            checkout = Path(temporary) / "reference"
+            git(target.parent, "clone", "--depth=1", "--filter=blob:none", "--no-checkout",
+                "--no-recurse-submodules", "--branch", PIN["branch_observed"], remote, str(checkout))
+            if git(checkout, "cat-file", "-e", commit + "^{commit}", check=False).returncode:
+                git(checkout, "fetch", "--depth=1", "--filter=blob:none", "origin", commit)
+            git(checkout, "sparse-checkout", "set", "--no-cone", *SPARSE_PATHS)
+            git(checkout, "checkout", "--detach", commit)
+            if target.exists() or target.is_symlink():
+                raise SystemExit(f"Existing destination preserved: {target}")
+            checkout.rename(target)
+    finally:
+        lock.rmdir()
     print(f"Verified checkout: {git(target, 'rev-parse', 'HEAD', capture=True).stdout.strip()}")
 
 if __name__ == "__main__":

@@ -61,3 +61,4 @@ OG-CAMPAIGN|Source/Main/engine.cpp|campaign->Initialize(campaign_path, campaign_
 OG-AUDIO|Source/Main/engine.cpp|sound.Initialize(preferred_audio_device.c_str());|Audio initialized by engine
 OG-PHYSICS|Source/Main/scenegraph.cpp|bullet_world_->Update(|SceneGraph advances physics world
 OG-BUILD|Projects/CMakeLists.txt|SET(AUX_DATA "" CACHE PATH|Separate installed data reference
+OG-AS-SOUND|Source/Scripting/angelscript/asfuncs.cpp|int PlaySound(string path)|Relative path sound request exposed to script contexts
