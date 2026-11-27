@@ -1,0 +1,506 @@
+{
+  "nodes": [
+    {
+      "id": "C01.01",
+      "title": "Modding Theory and Total Conversion"
+    },
+    {
+      "id": "C01.02",
+      "title": "Development Environment"
+    },
+    {
+      "id": "C01.03",
+      "title": "Engine Files and Asset Dependencies"
+    },
+    {
+      "id": "C01.04",
+      "title": "Mod Packages and File Resolution"
+    },
+    {
+      "id": "C01.05",
+      "title": "Level Editor and Greyboxing"
+    },
+    {
+      "id": "C01.06",
+      "title": "AngelScript and Gameplay Hooks"
+    },
+    {
+      "id": "C01.07",
+      "title": "Git, Debugging and Testing"
+    },
+    {
+      "id": "C01.08",
+      "title": "Floating Arena Capstone"
+    },
+    {
+      "id": "C02.01",
+      "title": "Game Engine Architecture"
+    },
+    {
+      "id": "C02.02",
+      "title": "Source Code Archaeology"
+    },
+    {
+      "id": "C02.03",
+      "title": "Game Loop, Time and Lifecycle"
+    },
+    {
+      "id": "C02.04",
+      "title": "Object Model and SceneGraph"
+    },
+    {
+      "id": "C02.05",
+      "title": "AngelScript–C++ Binding"
+    },
+    {
+      "id": "C02.06",
+      "title": "Input, Camera and Character Controllers"
+    },
+    {
+      "id": "C02.07",
+      "title": "Physics, Animation and Combat Pipeline"
+    },
+    {
+      "id": "C02.08",
+      "title": "Rendering, Assets and Memory"
+    },
+    {
+      "id": "C02.09",
+      "title": "Build, Debugging and Profiling"
+    },
+    {
+      "id": "C02.10",
+      "title": "Phoenix Workbench Capstone"
+    },
+    {
+      "id": "C03.01",
+      "title": "Vectors, Dot and Cross"
+    },
+    {
+      "id": "C03.02",
+      "title": "Matrices and Coordinate Spaces"
+    },
+    {
+      "id": "C03.03",
+      "title": "Trigonometry and Projection"
+    },
+    {
+      "id": "C03.04",
+      "title": "Quaternions and Rotations"
+    },
+    {
+      "id": "C03.05",
+      "title": "Interpolation, Bézier and Splines"
+    },
+    {
+      "id": "C03.06",
+      "title": "Calculus and Ballistic Trajectories"
+    },
+    {
+      "id": "C03.07",
+      "title": "Numerical Integration and Fixed Time"
+    },
+    {
+      "id": "C03.08",
+      "title": "Collision, Slabs and Sweeps"
+    },
+    {
+      "id": "C03.09",
+      "title": "Momentum, Impulse and Rigid Bodies"
+    },
+    {
+      "id": "C03.10",
+      "title": "Constraints, IK and Procedural Motion Capstone"
+    },
+    {
+      "id": "C04.01",
+      "title": "Input Abstraction and Commands"
+    },
+    {
+      "id": "C04.02",
+      "title": "Camera-Relative Locomotion"
+    },
+    {
+      "id": "C04.03",
+      "title": "Projection Profiles, Isometric and Side View"
+    },
+    {
+      "id": "C04.04",
+      "title": "Third-Person Collision and Obstruction"
+    },
+    {
+      "id": "C04.05",
+      "title": "Lock-On and Target Visibility"
+    },
+    {
+      "id": "C04.06",
+      "title": "Transitions and Frame-Rate Independence"
+    },
+    {
+      "id": "C04.07",
+      "title": "Mode Switching, Controller and UI Focus"
+    },
+    {
+      "id": "C04.08",
+      "title": "Multi-Profile Framework Capstone"
+    },
+    {
+      "id": "C05.01",
+      "title": "Risk, Reward and Readability"
+    },
+    {
+      "id": "C05.02",
+      "title": "Attack Phase Machine and Frame Data"
+    },
+    {
+      "id": "C05.03",
+      "title": "Hitboxes, Sweep and Dedupe"
+    },
+    {
+      "id": "C05.04",
+      "title": "Input Buffer and Cancel Windows"
+    },
+    {
+      "id": "C05.05",
+      "title": "Guard, Parry, Dodge and Posture"
+    },
+    {
+      "id": "C05.06",
+      "title": "Combo Grammar and Hit Confirmation"
+    },
+    {
+      "id": "C05.07",
+      "title": "Stamina, Weapons and Ability Contracts"
+    },
+    {
+      "id": "C05.08",
+      "title": "Hit Reaction, Knockback and Feedback"
+    },
+    {
+      "id": "C05.09",
+      "title": "Group Combat and Engagement Budget"
+    },
+    {
+      "id": "C05.10",
+      "title": "Extensible Combat Framework Capstone"
+    },
+    {
+      "id": "C06.01",
+      "title": "Character Intent, Gesture and Silhouette"
+    },
+    {
+      "id": "C06.02",
+      "title": "Modeling Topology and Joint Deformation"
+    },
+    {
+      "id": "C06.03",
+      "title": "UVs, Materials and Mip Safety"
+    },
+    {
+      "id": "C06.04",
+      "title": "Armatures, Bind Pose and Export Axes"
+    },
+    {
+      "id": "C06.05",
+      "title": "Linear Blend Skinning and Weights"
+    },
+    {
+      "id": "C06.06",
+      "title": "Animation Timing, Spacing and Markers"
+    },
+    {
+      "id": "C06.07",
+      "title": "Blend, Retargeting and Animation Layers"
+    },
+    {
+      "id": "C06.08",
+      "title": "IK, Ragdoll and Procedural Corrections"
+    },
+    {
+      "id": "C06.09",
+      "title": "Original Playable Character Capstone"
+    }
+  ],
+  "edges": [
+    {
+      "source": "C01.01",
+      "target": "C01.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.02",
+      "target": "C01.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.03",
+      "target": "C01.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.04",
+      "target": "C01.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.05",
+      "target": "C01.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.06",
+      "target": "C01.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.07",
+      "target": "C01.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.08",
+      "target": "C02.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.01",
+      "target": "C02.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.02",
+      "target": "C02.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.03",
+      "target": "C02.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.04",
+      "target": "C02.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.05",
+      "target": "C02.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.06",
+      "target": "C02.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.07",
+      "target": "C02.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.08",
+      "target": "C02.09",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.09",
+      "target": "C02.10",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.08",
+      "target": "C03.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.01",
+      "target": "C03.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.02",
+      "target": "C03.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.03",
+      "target": "C03.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.04",
+      "target": "C03.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.05",
+      "target": "C03.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.06",
+      "target": "C03.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.07",
+      "target": "C03.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.08",
+      "target": "C03.09",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.09",
+      "target": "C03.10",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.10",
+      "target": "C04.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.10",
+      "target": "C04.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.01",
+      "target": "C04.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.02",
+      "target": "C04.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.03",
+      "target": "C04.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.04",
+      "target": "C04.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.05",
+      "target": "C04.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.06",
+      "target": "C04.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.07",
+      "target": "C04.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.08",
+      "target": "C05.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.01",
+      "target": "C05.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.02",
+      "target": "C05.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.03",
+      "target": "C05.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.04",
+      "target": "C05.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.05",
+      "target": "C05.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.06",
+      "target": "C05.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.07",
+      "target": "C05.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.08",
+      "target": "C05.09",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.09",
+      "target": "C05.10",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.10",
+      "target": "C06.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.10",
+      "target": "C06.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.01",
+      "target": "C06.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.02",
+      "target": "C06.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.03",
+      "target": "C06.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.04",
+      "target": "C06.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.05",
+      "target": "C06.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.06",
+      "target": "C06.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.07",
+      "target": "C06.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.08",
+      "target": "C06.09",
+      "relation": "PREREQUISITE_OF"
+    }
+  ]
+}

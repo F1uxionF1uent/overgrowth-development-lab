@@ -1,0 +1,1630 @@
+{
+  "C01.01": {
+    "lab": "resolve",
+    "input": {
+      "path": "Data/Levels/f1ux-arena/floating_arena.xml",
+      "mods": {
+        "arena": [
+          "Data/Levels/f1ux-arena/floating_arena.xml"
+        ]
+      },
+      "core": []
+    },
+    "expect": {
+      "winner": "arena",
+      "collision": false
+    }
+  },
+  "C01.02": {
+    "lab": "package-path",
+    "input": {
+      "paths": [
+        "Data/Levels/start.xml",
+        "Data/Models/White Rim/island.obj",
+        "Data/../core.bin",
+        "C:/Games/Overgrowth.exe",
+        "Data\\Scripts\\arena.as"
+      ]
+    },
+    "expect": {
+      "accepted": [
+        "Data/Levels/start.xml",
+        "Data/Models/White Rim/island.obj"
+      ],
+      "rejected": [
+        "Data/../core.bin",
+        "C:/Games/Overgrowth.exe",
+        "Data\\Scripts\\arena.as"
+      ]
+    }
+  },
+  "C01.03": {
+    "lab": "asset-graph",
+    "input": {
+      "root": "level",
+      "edges": [
+        [
+          "level",
+          "actor"
+        ],
+        [
+          "actor",
+          "character"
+        ],
+        [
+          "character",
+          "skeleton"
+        ],
+        [
+          "character",
+          "move"
+        ],
+        [
+          "skeleton",
+          "ragdoll"
+        ]
+      ],
+      "available": [
+        "level",
+        "actor",
+        "character",
+        "skeleton",
+        "move"
+      ]
+    },
+    "expect": {
+      "closure": [
+        "actor",
+        "character",
+        "level",
+        "move",
+        "ragdoll",
+        "skeleton"
+      ],
+      "missing": [
+        "ragdoll"
+      ]
+    }
+  },
+  "C01.04": {
+    "lab": "resolve",
+    "input": {
+      "path": "Data/Scripts/level.as",
+      "mods": {
+        "alpha": [
+          "Data/Scripts/level.as"
+        ],
+        "beta": [
+          "Data/Scripts/level.as"
+        ]
+      },
+      "core": [
+        "Data/Scripts/level.as"
+      ],
+      "overload": [
+        "Data/Scripts/level.as"
+      ]
+    },
+    "expect": {
+      "winner": "alpha",
+      "collision": true,
+      "matches": [
+        "alpha",
+        "beta"
+      ]
+    }
+  },
+  "C01.05": {
+    "lab": "camera-lens",
+    "input": {
+      "point": [
+        2,
+        0,
+        -4
+      ],
+      "fov_y": 90,
+      "aspect": 1
+    },
+    "expect": {
+      "xy": [
+        0.5,
+        0.0
+      ],
+      "visible": true
+    }
+  },
+  "C01.06": {
+    "lab": "drill",
+    "input": {
+      "events": [
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          false
+        ]
+      ]
+    },
+    "expect": {
+      "trace": [
+        "a",
+        "a",
+        "b",
+        "won"
+      ],
+      "terminal": "won"
+    }
+  },
+  "C01.07": {
+    "lab": "assertions",
+    "input": {
+      "cases": [
+        [
+          "correct_gate",
+          "b",
+          "b"
+        ],
+        [
+          "wrong_gate",
+          "won",
+          "a"
+        ],
+        [
+          "reset",
+          "ready",
+          "ready"
+        ]
+      ]
+    },
+    "expect": {
+      "count": 3,
+      "failed": [
+        "wrong_gate"
+      ],
+      "pass": 2
+    }
+  },
+  "C01.08": {
+    "lab": "drill",
+    "input": {
+      "events": [
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          false
+        ]
+      ]
+    },
+    "expect": {
+      "trace": [
+        "a",
+        "lost",
+        "ready",
+        "a",
+        "b",
+        "won"
+      ],
+      "terminal": "won"
+    }
+  },
+  "C02.01": {
+    "lab": "source-audit",
+    "input": {
+      "ids": [
+        "OG-BOOT",
+        "OG-INIT",
+        "OG-LOAD",
+        "OG-DRAW",
+        "OG-SCENE-TICK"
+      ]
+    },
+    "expect": {
+      "found": [
+        "OG-BOOT",
+        "OG-INIT",
+        "OG-LOAD",
+        "OG-DRAW",
+        "OG-SCENE-TICK"
+      ],
+      "unknown": []
+    }
+  },
+  "C02.02": {
+    "lab": "source-audit",
+    "input": {
+      "ids": [
+        "OG-AS-CTX",
+        "OG-AS-LEVEL-DOC",
+        "OG-AS-CHAR-DOC",
+        "OG-GUESSED-API"
+      ]
+    },
+    "expect": {
+      "found": [
+        "OG-AS-CTX",
+        "OG-AS-LEVEL-DOC",
+        "OG-AS-CHAR-DOC"
+      ],
+      "unknown": [
+        "OG-GUESSED-API"
+      ]
+    }
+  },
+  "C02.03": {
+    "lab": "fixed-step",
+    "input": {
+      "frame_ms": [
+        7,
+        23,
+        35
+      ],
+      "step_ms": 10,
+      "max_steps": 2
+    },
+    "expect": {
+      "ticks": 4,
+      "remainder_ms": 5,
+      "steps_per_frame": [
+        0,
+        2,
+        2
+      ],
+      "dropped_ticks": 2
+    }
+  },
+  "C02.04": {
+    "lab": "ownership",
+    "input": {
+      "operations": [
+        [
+          "create",
+          4,
+          0
+        ],
+        [
+          "read",
+          4,
+          1
+        ],
+        [
+          "delete",
+          4,
+          1
+        ],
+        [
+          "create",
+          4,
+          0
+        ],
+        [
+          "read",
+          4,
+          1
+        ],
+        [
+          "read",
+          4,
+          2
+        ]
+      ]
+    },
+    "expect": {
+      "trace": [
+        1,
+        true,
+        2,
+        false,
+        true
+      ],
+      "stale": 1,
+      "live": 1
+    }
+  },
+  "C02.05": {
+    "lab": "source-audit",
+    "input": {
+      "ids": [
+        "OG-AS-CAMERA",
+        "OG-AS-DEBUG",
+        "OG-AS-LEVEL-DOC",
+        "OG-AS-CHAR-DOC"
+      ]
+    },
+    "expect": {
+      "found": [
+        "OG-AS-CAMERA",
+        "OG-AS-DEBUG",
+        "OG-AS-LEVEL-DOC",
+        "OG-AS-CHAR-DOC"
+      ],
+      "unknown": []
+    }
+  },
+  "C02.06": {
+    "lab": "move-basis",
+    "input": {
+      "forward": [
+        0,
+        -0.2,
+        -1
+      ],
+      "axes": [
+        1,
+        1
+      ],
+      "speed": 4
+    },
+    "expect": {
+      "velocity": [
+        2.828427,
+        0.0,
+        -2.828427
+      ]
+    }
+  },
+  "C02.07": {
+    "lab": "contact",
+    "input": {
+      "attack": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "hurt": [
+        [
+          "A",
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          "A",
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          "B",
+          [
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ]
+      ],
+      "already": []
+    },
+    "expect": {
+      "hits": [
+        "A"
+      ]
+    }
+  },
+  "C02.08": {
+    "lab": "assets-memory",
+    "input": {
+      "images": [
+        [
+          8,
+          4,
+          4,
+          true
+        ],
+        [
+          4,
+          4,
+          4,
+          false
+        ]
+      ]
+    },
+    "expect": {
+      "bytes": 236
+    }
+  },
+  "C02.09": {
+    "lab": "frame-budget",
+    "input": {
+      "samples": [
+        13,
+        14,
+        12,
+        15,
+        19,
+        11
+      ],
+      "budget": 16.67
+    },
+    "expect": {
+      "p50_ms": 13.5,
+      "p95_ms": 19,
+      "outliers": 1,
+      "pass": false
+    }
+  },
+  "C02.10": {
+    "lab": "source-audit",
+    "input": {
+      "ids": [
+        "OG-AS-OBJECTS",
+        "OG-AS-CAMERA",
+        "OG-AS-DEBUG",
+        "OG-AS-CLOCK",
+        "OG-AS-CHARACTERS"
+      ]
+    },
+    "expect": {
+      "found": [
+        "OG-AS-OBJECTS",
+        "OG-AS-CAMERA",
+        "OG-AS-DEBUG",
+        "OG-AS-CLOCK",
+        "OG-AS-CHARACTERS"
+      ],
+      "unknown": []
+    }
+  },
+  "C03.01": {
+    "lab": "vector",
+    "input": {
+      "a": [
+        3,
+        0,
+        4
+      ],
+      "b": [
+        1,
+        0,
+        0
+      ]
+    },
+    "expect": {
+      "dot": 3,
+      "cross": [
+        0,
+        4,
+        0
+      ],
+      "cosine": 0.6
+    }
+  },
+  "C03.02": {
+    "lab": "transform",
+    "input": {
+      "point": [
+        1,
+        0,
+        0
+      ],
+      "scale": [
+        2,
+        1,
+        1
+      ],
+      "radians": 1.5707963267948966,
+      "offset": [
+        4,
+        1,
+        1
+      ]
+    },
+    "expect": {
+      "point": [
+        4.0,
+        1.0,
+        -1.0
+      ]
+    }
+  },
+  "C03.03": {
+    "lab": "projection",
+    "input": {
+      "point": [
+        3,
+        2,
+        4
+      ],
+      "axis": [
+        2,
+        0,
+        0
+      ]
+    },
+    "expect": {
+      "parallel": [
+        3.0,
+        0.0,
+        0.0
+      ],
+      "perpendicular": [
+        0.0,
+        2.0,
+        4.0
+      ]
+    }
+  },
+  "C03.04": {
+    "lab": "quaternion",
+    "input": {
+      "q": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "r": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "t": 0.5,
+      "point": [
+        1,
+        0,
+        0
+      ]
+    },
+    "expect": {
+      "q": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "point": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  },
+  "C03.05": {
+    "lab": "bezier",
+    "input": {
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "t": 0.5
+    },
+    "expect": {
+      "point": [
+        2.0,
+        2.0
+      ],
+      "construction_levels": [
+        3,
+        2,
+        1
+      ]
+    }
+  },
+  "C03.06": {
+    "lab": "ballistic",
+    "input": {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "speed": [
+        3,
+        10,
+        0
+      ],
+      "gravity": [
+        0,
+        -10,
+        0
+      ],
+      "t": 1
+    },
+    "expect": {
+      "point": [
+        3.0,
+        5.0,
+        0.0
+      ],
+      "velocity": [
+        3,
+        0,
+        0
+      ]
+    }
+  },
+  "C03.07": {
+    "lab": "integrate",
+    "input": {
+      "position": 0,
+      "velocity": 0,
+      "acceleration": 2,
+      "dt": 0.5,
+      "steps": 2
+    },
+    "expect": {
+      "explicit": 0.5,
+      "semi_implicit": 1.5,
+      "analytic": 1.0,
+      "end_velocity": 2.0
+    }
+  },
+  "C03.08": {
+    "lab": "sweep",
+    "input": {
+      "start": [
+        0,
+        0
+      ],
+      "delta": [
+        8,
+        0
+      ],
+      "lower": [
+        3,
+        -1
+      ],
+      "upper": [
+        4,
+        1
+      ]
+    },
+    "expect": {
+      "hit": true,
+      "t": 0.375
+    }
+  },
+  "C03.09": {
+    "lab": "impulse",
+    "input": {
+      "u": 3,
+      "w": -1,
+      "m": 2,
+      "n": 2,
+      "restitution": 1
+    },
+    "expect": {
+      "j": 8.0,
+      "after": [
+        -1.0,
+        3.0
+      ],
+      "momentum": 4.0
+    }
+  },
+  "C03.10": {
+    "lab": "constraint",
+    "input": {
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        6,
+        0
+      ],
+      "rest": 4,
+      "inv_a": 0,
+      "inv_b": 1
+    },
+    "expect": {
+      "a": [
+        0.0,
+        0.0
+      ],
+      "b": [
+        4.0,
+        0.0
+      ],
+      "error": 0.0
+    }
+  },
+  "C04.01": {
+    "lab": "commands",
+    "input": {
+      "events": [
+        [
+          0,
+          "move",
+          0.1
+        ],
+        [
+          1,
+          "move",
+          0.3
+        ],
+        [
+          2,
+          "interact",
+          true
+        ],
+        [
+          3,
+          "interact",
+          true
+        ],
+        [
+          4,
+          "interact",
+          false
+        ],
+        [
+          5,
+          "interact",
+          true
+        ]
+      ],
+      "deadzone": 0.2
+    },
+    "expect": {
+      "commands": [
+        [
+          1,
+          "walk:move"
+        ],
+        [
+          2,
+          "walk:interact"
+        ],
+        [
+          5,
+          "walk:interact"
+        ]
+      ]
+    }
+  },
+  "C04.02": {
+    "lab": "move-basis",
+    "input": {
+      "forward": [
+        1,
+        -0.3,
+        0
+      ],
+      "axes": [
+        1,
+        0
+      ],
+      "speed": 4
+    },
+    "expect": {
+      "velocity": [
+        0.0,
+        0.0,
+        4.0
+      ]
+    }
+  },
+  "C04.03": {
+    "lab": "camera-lens",
+    "input": {
+      "point": [
+        3,
+        2,
+        -20
+      ],
+      "fov_y": 90,
+      "aspect": 1.5,
+      "ortho_height": 8
+    },
+    "expect": {
+      "xy": [
+        0.5,
+        0.5
+      ],
+      "visible": true
+    }
+  },
+  "C04.04": {
+    "lab": "camera-boom",
+    "input": {
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "desired": [
+        0,
+        0,
+        -6
+      ],
+      "obstacle_min": [
+        -1,
+        -1,
+        -5
+      ],
+      "obstacle_max": [
+        1,
+        1,
+        -3
+      ],
+      "clearance": 0.5
+    },
+    "expect": {
+      "camera": [
+        0.0,
+        0.0,
+        -2.5
+      ],
+      "blocked": true
+    }
+  },
+  "C04.05": {
+    "lab": "vision",
+    "input": {
+      "observer": [
+        0,
+        0
+      ],
+      "facing": [
+        1,
+        0
+      ],
+      "target": [
+        4,
+        0
+      ],
+      "fov": 90,
+      "radius": 8,
+      "occluders": [
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    "expect": {
+      "visible": false,
+      "reason": "occluded"
+    }
+  },
+  "C04.06": {
+    "lab": "camera-switch",
+    "input": {
+      "x": 0,
+      "target": 8,
+      "rate": 0.6931471805599453,
+      "frame_seconds": [
+        1,
+        1
+      ]
+    },
+    "expect": {
+      "samples": [
+        4.0,
+        6.0
+      ],
+      "total_seconds": 2
+    }
+  },
+  "C04.07": {
+    "lab": "commands",
+    "input": {
+      "events": [
+        [
+          0,
+          "interact",
+          true
+        ],
+        [
+          1,
+          "mode",
+          "tactical"
+        ],
+        [
+          2,
+          "move",
+          0.8
+        ],
+        [
+          3,
+          "interact",
+          false
+        ],
+        [
+          4,
+          "interact",
+          true
+        ]
+      ],
+      "deadzone": 0.2
+    },
+    "expect": {
+      "commands": [
+        [
+          0,
+          "walk:interact"
+        ],
+        [
+          1,
+          "mode:tactical"
+        ],
+        [
+          2,
+          "tactical:move"
+        ],
+        [
+          4,
+          "tactical:interact"
+        ]
+      ]
+    }
+  },
+  "C04.08": {
+    "lab": "camera-switch",
+    "input": {
+      "x": 2,
+      "target": 10,
+      "rate": 0.6931471805599453,
+      "frame_seconds": [
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    "expect": {
+      "samples": [
+        2.0,
+        6.0,
+        8.0,
+        9.5
+      ],
+      "total_seconds": 4
+    }
+  },
+  "C05.01": {
+    "lab": "combat-tradeoff",
+    "input": {
+      "options": [
+        [
+          "quick",
+          0.8,
+          6,
+          4
+        ],
+        [
+          "heavy",
+          0.4,
+          18,
+          9
+        ]
+      ]
+    },
+    "expect": {
+      "expected": {
+        "quick": 4.0,
+        "heavy": 1.8
+      },
+      "best": "quick"
+    }
+  },
+  "C05.02": {
+    "lab": "frames",
+    "input": {
+      "startup": 4,
+      "active": 2,
+      "recovery": 6,
+      "tick": 6,
+      "hits": [
+        [
+          3,
+          "A"
+        ],
+        [
+          4,
+          "A"
+        ],
+        [
+          5,
+          "A"
+        ],
+        [
+          6,
+          "B"
+        ]
+      ]
+    },
+    "expect": {
+      "phase": "recovery",
+      "unique_hits": [
+        "A"
+      ],
+      "total": 12
+    }
+  },
+  "C05.03": {
+    "lab": "contact",
+    "input": {
+      "attack": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "hurt": [
+        [
+          "A",
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          "B",
+          [
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        ],
+        [
+          "C",
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      ],
+      "already": [
+        "A"
+      ]
+    },
+    "expect": {
+      "hits": [
+        "B"
+      ]
+    }
+  },
+  "C05.04": {
+    "lab": "buffer",
+    "input": {
+      "events": [
+        [
+          6,
+          "quick"
+        ],
+        [
+          7,
+          "dash"
+        ],
+        [
+          10,
+          "heavy"
+        ]
+      ],
+      "open_frame": 9,
+      "close_frame": 12,
+      "lifetime": 3
+    },
+    "expect": {
+      "at": 9,
+      "action": "dash"
+    }
+  },
+  "C05.05": {
+    "lab": "defence",
+    "input": {
+      "hit_frame": 11,
+      "guard_frame": 9,
+      "parry_ticks": 2,
+      "dodge_start": 14,
+      "dodge_end": 16,
+      "guard": 5,
+      "cost": 3
+    },
+    "expect": {
+      "outcome": "block",
+      "guard_remaining": 2
+    }
+  },
+  "C05.06": {
+    "lab": "buffer",
+    "input": {
+      "events": [
+        [
+          0,
+          "branch"
+        ],
+        [
+          8,
+          "recover"
+        ],
+        [
+          9,
+          "branch"
+        ]
+      ],
+      "open_frame": 8,
+      "close_frame": 9,
+      "lifetime": 4
+    },
+    "expect": {
+      "at": 8,
+      "action": "recover"
+    }
+  },
+  "C05.07": {
+    "lab": "resources",
+    "input": {
+      "start": 4,
+      "cap": 8,
+      "changes": [
+        -5,
+        -3,
+        6,
+        -4,
+        -4,
+        1
+      ]
+    },
+    "expect": {
+      "levels": [
+        4,
+        4,
+        1,
+        7,
+        3,
+        3,
+        4
+      ],
+      "actions": 2
+    }
+  },
+  "C05.08": {
+    "lab": "impulse",
+    "input": {
+      "u": 4,
+      "w": 0,
+      "m": 1,
+      "n": 3,
+      "restitution": 0
+    },
+    "expect": {
+      "j": 3.0,
+      "after": [
+        1.0,
+        1.0
+      ],
+      "momentum": 4.0
+    }
+  },
+  "C05.09": {
+    "lab": "engagement",
+    "input": {
+      "queue": [
+        [
+          "N3",
+          2
+        ],
+        [
+          "N1",
+          1
+        ],
+        [
+          "N2",
+          1
+        ],
+        [
+          "N4",
+          0
+        ]
+      ],
+      "slots": 2
+    },
+    "expect": {
+      "granted": [
+        "N4",
+        "N1"
+      ],
+      "waiting": [
+        "N2",
+        "N3"
+      ]
+    }
+  },
+  "C05.10": {
+    "lab": "acceptance",
+    "input": {
+      "checks": [
+        [
+          "timing",
+          "pass"
+        ],
+        [
+          "dedupe",
+          "pass"
+        ],
+        [
+          "native_actor",
+          "blocked"
+        ],
+        [
+          "duplicate_cue",
+          "fail"
+        ]
+      ]
+    },
+    "expect": {
+      "ready": false,
+      "blocked": [
+        "native_actor"
+      ],
+      "failures": [
+        "duplicate_cue"
+      ]
+    }
+  },
+  "C06.01": {
+    "lab": "contrast",
+    "input": {
+      "first": [
+        0,
+        0,
+        0
+      ],
+      "second": [
+        255,
+        255,
+        255
+      ]
+    },
+    "expect": {
+      "ratio": 21.0,
+      "passes_4_5": true
+    }
+  },
+  "C06.02": {
+    "lab": "skin",
+    "input": {
+      "point": [
+        1,
+        1,
+        0
+      ],
+      "offsets": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "weights": [
+        1,
+        1
+      ]
+    },
+    "expect": {
+      "point": [
+        1.0,
+        2.0,
+        0.0
+      ],
+      "total_before_normalization": 2
+    }
+  },
+  "C06.03": {
+    "lab": "uv-footprint",
+    "input": {
+      "islands": [
+        [
+          4,
+          4,
+          20,
+          20
+        ],
+        [
+          22,
+          4,
+          40,
+          20
+        ],
+        [
+          60,
+          0,
+          64,
+          7
+        ]
+      ],
+      "size": 64,
+      "margin": 2
+    },
+    "expect": {
+      "overlap_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "out_of_bounds": [
+        2
+      ]
+    }
+  },
+  "C06.04": {
+    "lab": "transform",
+    "input": {
+      "point": [
+        0,
+        0,
+        2
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "radians": 1.5707963267948966,
+      "offset": [
+        0,
+        1,
+        0
+      ]
+    },
+    "expect": {
+      "point": [
+        2.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "C06.05": {
+    "lab": "skin",
+    "input": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ],
+      "weights": [
+        3,
+        1
+      ]
+    },
+    "expect": {
+      "point": [
+        1.5,
+        1.0,
+        0.0
+      ],
+      "total_before_normalization": 4
+    }
+  },
+  "C06.06": {
+    "lab": "clip-events",
+    "input": {
+      "old": 0.75,
+      "new": 1.3,
+      "duration": 1,
+      "markers": [
+        [
+          0.2,
+          "left"
+        ],
+        [
+          0.8,
+          "right"
+        ]
+      ]
+    },
+    "expect": {
+      "events": [
+        "right",
+        "left"
+      ],
+      "phase": 0.3
+    }
+  },
+  "C06.07": {
+    "lab": "blend",
+    "input": {
+      "a": [
+        0,
+        0,
+        0
+      ],
+      "b": [
+        12,
+        20,
+        -10
+      ],
+      "mix": 0.5,
+      "mask": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    "expect": {
+      "pose": [
+        6.0,
+        0.0,
+        -2.5
+      ]
+    }
+  },
+  "C06.08": {
+    "lab": "inverse-kinematics",
+    "input": {
+      "upper": 3,
+      "lower": 4,
+      "target": [
+        5,
+        0
+      ],
+      "bend": 1
+    },
+    "expect": {
+      "joint": [
+        1.8,
+        2.4
+      ],
+      "tip": [
+        5.0,
+        0.0
+      ],
+      "clamped": false
+    }
+  },
+  "C06.09": {
+    "lab": "inverse-kinematics",
+    "input": {
+      "upper": 2,
+      "lower": 3,
+      "target": [
+        9,
+        0
+      ],
+      "bend": -1
+    },
+    "expect": {
+      "joint": [
+        2.0,
+        0.0
+      ],
+      "tip": [
+        5.0,
+        0.0
+      ],
+      "clamped": true
+    }
+  }
+}

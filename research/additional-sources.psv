@@ -1,0 +1,85 @@
+# Selected individual lectures, articles and standards
+FREYA-2|Math for Game Devs 2022 Part 2: Spaces & Matrix Transformations|Freya Holmér|2022|video|https://www.youtube.com/watch?v=0bUJyuwXV0Y|free|Spaces and matrix transformations|C03 C04
+FREYA-4|Math for Game Devs 2022 Part 4: Triangles and Trigonometry|Freya Holmér|2022|video|https://www.youtube.com/watch?v=KGgkycDmv4I|free|Barycentric and mathematical exercises, confirm exact chapter|C03 C09
+FREYA-5|Math for Game Devs 2022 Part 5: Trigonometry & Rotations|Freya Holmér|2022|video|https://www.youtube.com/watch?v=86MsWRvPjMw|free|Trigonometry and rotations|C03 C04
+FREYA-6|Math for Game Devs 2022 Part 6: Quaternion Rotations|Freya Holmér|2022|video|https://www.youtube.com/watch?v=o6HBZ5XkVg4|free|Quaternion rotation practice|C03 C06
+FREYA-7|Math for Game Devs 2022 Part 7: Interpolation & Point Physics|Freya Holmér|2022|video|https://www.youtube.com/watch?v=tjTRXzwdU6A|free|Interpolation and point physics|C03 C04 C06
+FREYA-8|Math for Game Devs 2022 Part 8: Trajectories & Derivatives|Freya Holmér|2022|video|https://www.youtube.com/watch?v=XkAuksIABHI|free|Trajectories and derivatives|C03 C06
+FREYA-9|Math for Game Devs 2022 Part 9: Solutions to the final assignments|Freya Holmér|2022|video|https://www.youtube.com/watch?v=sZKfaio97bc|free|View after attempting the assignments|C03
+FREYA-BEZIER|The Beauty of Bézier Curves|Freya Holmér|2021|video|https://www.youtube.com/watch?v=aVwxzDHniEw|free|De Casteljau, tangent continuity and uses|C03 C04 C09
+OG-CONSTANCE|Up-To-Date Editor Video Tutorials|Overgrowth contributor Constance||course|https://steamcommunity.com/sharedfiles/filedetails/?id=1506056148|free|Editor playlist and key controls|C01 C09
+OG-EDIT-WIKI|Overgrowth Map Editing|Wolfire Games Wiki||documentation|https://wiki.wolfire.com/Overgrowth_Map_Editing|free|Legacy map editor workflow|C01 C09
+OG-TOOL-LIST|Overgrowth tutorials|ModDB contributors||directory|https://www.moddb.com/games/overgrowth/tutorials|mixed|Historical community workflows|C01 C06
+OG-MEM|Overgrowth New Asset Management System|Wolfire Games||documentation|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/New%20Asset%20Management%20System.md|free|Asset lifetime and acquisition design history|C02 C12
+OG-CI|Overgrowth build workflow snapshot|Wolfire Games||source_file|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.github/workflows/build.yml|free|Build jobs and OS matrix at the pin|C02 C12
+OG-AUX|Overgrowth submodule Gitlinks declaration|Wolfire Games||source_file|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/.gitmodules|free|Auxiliary and Proprietary declarations|C02 C12
+OG-PROF|Overgrowth View OpenGL query data script|Wolfire Games||source_file|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Tools/view_gl_query_perf_data.py|free|Upstream frame investigation utility|C02 C12
+OG-THOUGHTS|Thoughts on How The AI Moves Around|Wolfire Games||documentation|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Thoughts%20on%20How%20The%20AI%20Moves%20Around.md|free|AI movement design record|C07
+OG-BLENDER|Overgrowth BlenderScript directory|Wolfire Games||repository|https://github.com/WolfireGames/overgrowth/tree/245fe4828631c84c0023d29d1525f5716ccb6106/Data/BlenderScript|free|Source of legacy import and export scripts|C06
+OG-CAMPAIGN|Overgrowth campaign scripts|Wolfire Games||repository|https://github.com/WolfireGames/overgrowth/tree/245fe4828631c84c0023d29d1525f5716ccb6106/Data/Scripts/campaign|free|Native campaign script implementations|C10
+AS-ARRAY|Script arrays|AngelScript project||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/doc_datatypes_arrays.html|free|Array handles, size and element access|C01 C02
+AS-TYPES|Registering application types|AngelScript project||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/doc_register_type.html|free|Value, reference and handle registrations|C02 C06
+AS-PRECOMP|Precompiled byte code|AngelScript project||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/doc_adv_precompile.html|free|Compiled modules and portability assumptions|C02 C12
+NY-UPDATE|Update Method|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/update-method.html|free|Sequential updates and update-order effects|C02 C05 C07
+NY-COMP|Component|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/component.html|free|Domain separation and minimal component contracts|C02 C06
+NY-DATA|Data Locality|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/data-locality.html|free|Cache lines, iterating contiguous data|C02 C12
+NY-DIRTY|Dirty Flag|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/dirty-flag.html|free|Dependent caches and invalidation|C02 C06 C09
+NY-POOL|Object Pool|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/object-pool.html|free|Lifetime and reuse trade-offs|C02 C09 C12
+DUNN-MATRIX|3D Math Primer: Matrices|Fletcher Dunn; Ian Parberry||chapter|https://gamemath.com/book/matrixintro.html|free|Matrix algebra, convention and multiplication|C03 C04
+DUNN-XFORM|3D Math Primer: Matrix Transforms|Fletcher Dunn; Ian Parberry||chapter|https://gamemath.com/book/matrixtransforms.html|free|Rotation, transformation order and scaling|C03 C04 C06
+DUNN-ROT|3D Math Primer: Orientations|Fletcher Dunn; Ian Parberry||chapter|https://gamemath.com/book/orient.html|free|Euler angles, quaternion representation and interpolation|C03 C04 C06
+DUNN-INTER|3D Math Primer: Geometric Tests|Fletcher Dunn; Ian Parberry||chapter|https://gamemath.com/book/geomtests.html|free|Ray, sphere and primitive intersections|C03 C04 C05 C07
+3B1B-VEC|Vectors|Grant Sanderson||chapter|https://www.3blue1brown.com/lessons/vectors|free|Basis, vectors and visual intuition|C03 C04
+3B1B-DOT|Dot products and duality|Grant Sanderson||chapter|https://www.3blue1brown.com/lessons/dot-products|free|Projection and geometric meaning|C03 C04 C07
+GL-FRUSTUM|LearnOpenGL: Frustum Culling|Joey de Vries; guest authors||chapter|https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling|free|Plane-based frustum testing|C04 C09 C12
+GL-FB|LearnOpenGL: Framebuffers|Joey de Vries||chapter|https://learnopengl.com/Advanced-OpenGL/Framebuffers|free|Render targets, color and depth attachments|C02 C09
+GL-NORMAL|LearnOpenGL: Normal Mapping|Joey de Vries||chapter|https://learnopengl.com/Advanced-Lighting/Normal-Mapping|free|Tangent space and normal-map channels|C06 C09
+GL-PBR|LearnOpenGL: PBR Theory|Joey de Vries||chapter|https://learnopengl.com/PBR/Theory|free|BRDF and linear-light assumptions|C09
+KHR-GLSL|OpenGL Shading Language specification|Khronos Group||standard|https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.pdf|free|Uniform variables, stages and built-in functions|C09
+REDBLOB-GRID|Grids and Graphs|Amit Patel||article|https://www.redblobgames.com/pathfinding/grids/graphs.html|free|Grid-to-graph abstraction|C07 C08
+REDBLOB-DIST|Distance Fields and Pathfinding|Amit Patel||article|https://www.redblobgames.com/pathfinding/distance-to-any/|free|Multi-source distance and influence maps|C07 C08
+COLO|Behavior Trees in Robotics and AI|Michele Colledanchise; Petter Ögren|2017|paper|https://arxiv.org/abs/1709.00084|free|Sequence, fallback and running semantics|C07
+BLEND-DEFORM|Armature Modifier: Blender 4.3|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/modeling/modifiers/deform/armature.html|free|Vertex groups, pose deformation and bind pose|C06
+BLEND-IK|IK constraint: Blender 4.3|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/animation/constraints/tracking/ik_solver.html|free|Targets, pole, chain length|C06
+BLEND-FBX|FBX: Blender 4.3|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/files/import_export/fbx.html|free|Axis conversion and export compatibility|C06
+GLTF|glTF 2.0 specification|Khronos Group||standard|https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html|free|Reference interchange skinning, materials and animation|C06 C09
+LEVEL-LIGHT|The Level Design Book: Lighting|Robert Yang; contributors||chapter|https://book.leveldesignbook.com/process/lighting|free|Spatial readability and mood|C09 C10
+LEVEL-TEST|The Level Design Book: Playtesting|Robert Yang; contributors||chapter|https://book.leveldesignbook.com/process/playtesting|free|Observation, interview and iterations|C09 C11 C12
+BOS-COLORS|The Book of Shaders: Colors|Patricio Gonzalez Vivo; Jen Lowe||chapter|https://thebookofshaders.com/06/|free|Color interpolation and color models|C09
+BOS-NOISE|The Book of Shaders: Noise|Patricio Gonzalez Vivo; Jen Lowe||chapter|https://thebookofshaders.com/11/|free|Value noise and texture variation|C09
+BOS-SHAPE|The Book of Shaders: Shaping Functions|Patricio Gonzalez Vivo; Jen Lowe||chapter|https://thebookofshaders.com/05/|free|Smoothstep, remapping and visual feedback|C09 C11
+SANDERSON-25|The Tools to Make Your Worlds Better|Brandon Sanderson|2025|video|https://www.youtube.com/watch?v=mGgGBZutVVg|free|Worldbuilding decisions and constraints|C10
+XAG-INPUT|Xbox Accessibility Guideline 107: Input|Microsoft||documentation|https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107|free|Remapping, simultaneity and hold duration|C04 C11
+XAG-CAPTIONS|Xbox Accessibility Guideline 104: Subtitles and captions|Microsoft||documentation|https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/104|free|Readability and captions for sound cues|C10 C11
+XAG-FLASH|Xbox Accessibility Guideline 118: Photosensitivity|Microsoft||documentation|https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/118|free|Avoid potentially triggering flashing patterns|C09 C11
+WCAG|WCAG 2.2: Contrast Minimum|W3C||standard|https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html|free|Contrast ratio reference for text in UI|C09 C11
+NNG-TEST|Usability Testing 101|Nielsen Norman Group||article|https://www.nngroup.com/articles/usability-testing-101/|free|Participants, tasks and facilitator cues|C11 C12
+OPENAL|OpenAL documentation|OpenAL contributors||documentation|https://www.openal.org/documentation/|free|Listeners, sources and attenuation|C02 C11
+SDL|SDL2 Wiki|SDL contributors||documentation|https://wiki.libsdl.org/SDL2/FrontPage|free|Input events, controller and timing reference|C02 C04 C11
+GH-WORK|GitHub Actions workflow syntax|GitHub||documentation|https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions|free|Triggers, permissions and runner labels|C12
+GH-RUNNERS|GitHub Actions self-hosted runners|GitHub||documentation|https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/about-self-hosted-runners|free|Runner scope and machine management|C12
+GIT-ATTR|gitattributes|Git contributors||documentation|https://git-scm.com/docs/gitattributes|free|Line endings and file treatment|C01 C12
+GIT-FSCK|git-fsck|Git contributors||documentation|https://git-scm.com/docs/git-fsck|free|Object integrity checks|C12
+PERCENTILE|NIST Engineering Statistics Handbook: Percentiles|NIST||documentation|https://www.itl.nist.gov/div898/handbook/prc/section2/prc252.htm|free|Percentile definitions and order statistics|C02 C11 C12
+MANIM-SCENE|Manim Scene API|Manim Community||documentation|https://docs.manim.community/en/stable/reference/manim.scene.scene.Scene.html|free|Construct, play and wait methods|C03 C12
+MANIM-AXES|Manim Axes API|Manim Community||documentation|https://docs.manim.community/en/stable/reference/manim.mobject.graphing.coordinate_systems.Axes.html|free|Plot, axes coordinates and c2p|C03 C09
+MANIM-CLI|Manim Configuration|Manim Community||documentation|https://docs.manim.community/en/stable/guides/configuration.html|free|Command line, quality and media directory|C03 C12
+PD-SIZING|Scrum Guide|Ken Schwaber; Jeff Sutherland|2020|standard|https://scrumguides.org/scrum-guide.html|free|Definition of Done and product backlog|C12
+OG-ENGINE-WIKI|Phoenix Engine|Wolfire Games Wiki||documentation|https://wiki.wolfire.com/wiki/Phoenix_Engine|free|Historical engine overview|C02
+MANUEL-PEAK|The Magical Number Seven, Plus or Minus Two|George A. Miller|1956|paper|https://doi.org/10.1037/h0043158|mixed|Capacity and chunking, with scope limitations|C08 C11|doi=10.1037/h0043158
+ROEDIGER|Test-Enhanced Learning|Henry L. Roediger III; Jeffrey D. Karpicke|2006|paper|https://doi.org/10.1111/j.1467-9280.2006.01693.x|mixed|Retrieval practice and retention|C01 C11 C12|doi=10.1111/j.1467-9280.2006.01693.x
+ISO-OBJ|Wavefront OBJ format|Library of Congress||standard|https://www.loc.gov/preservation/digital/formats/fdd/fdd000507.shtml|free|Geometry storage, indices and encoding|C06 C09
+PNG|Portable Network Graphics specification|W3C||standard|https://www.w3.org/TR/png-3/|free|Image data, color types and filtering|C06 C09
+PS-PATH|PowerShell Join-Path|Microsoft||documentation|https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/join-path|free|Provider-safe path construction|C01 C12
+STEAM-BUILD|Steamworks Uploading to Steam|Valve||documentation|https://partner.steamgames.com/doc/sdk/uploading|free|Builds, depots and branch separation, reference only|C12
+FREE-SOUND|Freesound license FAQ|Freesound||documentation|https://freesound.org/help/faq/#licenses|free|Asset-by-asset CC license classification|C11 C12
+FOLIO|Game Audio Learning|Game Audio Learning contributors||directory|https://www.gameaudiolearning.com/|free|Free learning roadmap for game audio|C11
+PHYS-CLOTH|Position Based Dynamics|Matthias Müller; Bruno Heidelberger; Marcus Hennix; John Ratcliff|2007|paper|https://doi.org/10.1016/j.jvcir.2007.01.005|mixed|Position projections and constraints|C03 C06|doi=10.1016/j.jvcir.2007.01.005
+ROSETTA|Quaternions and spatial rotation|Wikipedia contributors||secondary|https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation|free|Double cover and vector rotation derivation|C03 C04 C06
+RAY-TRACING|Ray Tracing in One Weekend|Peter Shirley; Trevor David Black; Steve Hollasch||book|https://raytracing.github.io/books/RayTracingInOneWeekend.html|free|Coordinate conventions, rays, spheres and normals|C03 C09
+GJK|A fast procedure for computing the distance between complex objects in three-dimensional space|Elmer Gilbert; Daniel Johnson; S. Sathiya Keerthi|1988|paper|https://doi.org/10.1109/56.2083|mixed|Support maps and convex distance algorithms|C03 C05|doi=10.1109/56.2083
+IMGUI|Dear ImGui wiki|Omar Cornut; Dear ImGui contributors||documentation|https://github.com/ocornut/imgui/wiki|free|Immediate mode debug tooling and examples|C02 C11
+CHEAT|SDL2 GameController API|SDL contributors||documentation|https://wiki.libsdl.org/SDL2/CategoryGameController|free|Controller normalization and mappings|C04
+BPO|Blender Python API: Operators|Blender Foundation||documentation|https://docs.blender.org/api/4.3/bpy.ops.html|free|Headless modeling and contextual operators|C06 C09
+EDITORKEYS|Basic Map Editing Controls|Wolfire Games|2010|article|https://www.wolfire.com/blog/2010/02/Basic-Map-Editing-Controls/|free|Legacy editor movement and control vocabulary|C01 C09
+HCI-NORMAN|Affordance, Conventions, and Design|Donald Norman|1999|paper|https://doi.org/10.1145/301153.301168|mixed|Perceived affordances and conventions|C09 C11|doi=10.1145/301153.301168

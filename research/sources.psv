@@ -1,0 +1,146 @@
+# id|title|author/publisher|year|type|URL|access|relevant section or reason|modules|optional ISBN/DOI/edition/license
+OG-REPO|Overgrowth source|Wolfire Games|2022|repository|https://github.com/WolfireGames/overgrowth|free|README Compiling and License|C01 C02 C12|license=Apache-2.0 except as noted
+OG-COMPILE|Overgrowth COMPILING.md|Wolfire Games||documentation|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/COMPILING.md|free|Windows dependencies and compilation|C01 C02 C12
+OG-WIKI|Introduction To Overgrowth Modding|Wolfire Games Wiki||documentation|https://wiki.wolfire.com/Introduction_To_Overgrowth_Modding|free|Scripting, assets and known historical limitations|C01 C06 C09
+OG-WIKI-HOME|Wolfire Games Wiki|Wolfire Games||website|https://wiki.wolfire.com/|free|Navigation to Overgrowth documentation|C01
+OG-LEVELS|Overgrowth Levels|Wolfire Games Wiki||documentation|https://wiki.wolfire.com/Overgrowth_Levels|free|Legacy community-level reference|C01 C09
+OG-MANIFEST|Mod Loading Design|Wolfire Games||documentation|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Mod%20Loading%20Design.md|free|Folder structure and early proposal, compare with parser|C01 C02
+OG-LEVEL-XML|Level Format|Wolfire Games||documentation|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Level%20Format.md|free|Level, ActorObjects, Script examples|C01 C02 C09
+OG-EDITOR|Asset Spawner and Editor|Wolfire Games||documentation|https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Docs/Markdown/Asset%20Spawner%20and%20Editor.md|free|Spawner and editor design, compare with runtime|C01 C09
+OG-YT|Wolfire Games developer videos|Wolfire Games||channel|https://www.youtube.com/@WolfireGames|free|Developer demonstrations with original engine context|C01 C05
+OG-WORKSHOP|Overgrowth Steam Workshop|Valve and mod authors||directory|https://steamcommunity.com/app/25000/workshop/|public_catalog|Examples and prerequisites, licenses vary by item|C01 C12
+OG-MODDB|Overgrowth mod and news hub|ModDB||directory|https://www.moddb.com/games/overgrowth|public_catalog|Community comparison and historical builds|C01 C05
+OG-DEEP|Overgrowth engine overview|DeepWiki||secondary|https://deepwiki.com/WolfireGames/overgrowth|free|Directory navigation and architecture cross-check|C02
+OG-FIGHT|Fighting Design — Second Draft|Wolfire Games|2009|article|https://www.wolfire.com/blog/2009/06/fighting-design-second-draft/|free|Design intent, historical status|C05
+OG-STO|Overgrowth store page|Wolfire Games; Valve||website|https://store.steampowered.com/app/25000/Overgrowth/|purchase|Licensed installation and listed requirements|C01 C12
+AS-MANUAL|AngelScript documentation|Andreas Jönsson||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/|free|Programmers manual and script language|C01 C02
+AS-FUNCTIONS|Script functions|Andreas Jönsson||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/doc_script_func.html|free|Function declarations and parameter passing|C01 C02
+AS-HANDLES|Object handles|Andreas Jönsson||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/doc_obj_handle.html|free|Handles and null checking|C02 C06
+AS-REGISTRATION|Registering global functions|Andreas Jönsson||documentation|https://www.angelcode.com/angelscript/sdk/docs/manual/doc_register_func.html|free|Calling conventions and declarations|C02
+MDA|MDA: A Formal Approach to Game Design and Game Research|Robin Hunicke; Marc LeBlanc; Robert Zubek|2004|paper|https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/|free|Mechanics, Dynamics, Aesthetics|C01 C05 C08 C09 C11
+SCHELL|The Art of Game Design: A Book of Lenses|Jesse Schell|2019|book|https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059|purchase|Experience, iteration, mechanics and playtesting|C01 C05 C09 C11 C12|isbn=9781138632059;edition=3
+SALEN|Rules of Play: Game Design Fundamentals|Katie Salen; Eric Zimmerman|2003|book|https://mitpress.mit.edu/9780262240451/rules-of-play/|purchase|Meaningful Play and Games as Systems|C01 C08 C11|isbn=9780262240451
+DORMANS|Game Mechanics: Advanced Game Design|Ernest Adams; Joris Dormans|2012|book|https://www.informit.com/store/game-mechanics-advanced-game-design-9780321820273|purchase|Resources, feedback and emergence|C05 C08|isbn=9780321820273
+KOSTER|A Theory of Fun for Game Design|Raph Koster|2013|book|https://www.oreilly.com/library/view/a-theory-of/9781449363178/|purchase|Learning patterns and game feedback|C01 C05 C11|isbn=9781449363178;edition=2
+TYNAN|Designing Games: A Guide to Engineering Experiences|Tynan Sylvester|2013|book|https://www.oreilly.com/library/view/designing-games/9781449338015/|purchase|Designing decisions and feedback|C05 C07 C08 C11|isbn=9781449338015
+MIT-LAB|MIT Game Lab|Massachusetts Institute of Technology||website|https://gamelab.mit.edu/|free|Research and games for comparing mechanics|C01 C08 C12
+CALARTS|Experimental Animation|California Institute of the Arts||website|https://calarts.edu/academics/programs-and-degrees/bfa-experimental-animation|institution|Animation education and portfolio comparison|C06 C09
+GMTK|Game Maker’s Toolkit|Mark Brown||channel|https://www.youtube.com/@GMTK|free|Case studies of levels, action games and tutorials|C05 C07 C09 C11
+GDC|GDC Vault|Game Developers Conference||directory|https://www.gdcvault.com/|mixed|Session listings and free talks|C02 C05 C06 C07 C09 C10 C11 C12
+MACH|Machinations documentation|Machinations||documentation|https://machinations.io/docs|free|Resource flows and feedback loops|C05 C08
+FREYA-C|Math for Game Devs 2022 course index|Freya Holmér; GamedevJelly|2022|course|https://gamedevjelly.com/courses/freya-math-for-game-devs/|free|2022 lecture index, source links and exercise discovery|C03 C04 C06 C07 C09
+FREYA-1|Math for Game Devs 2022 Part 1: Numbers, Vectors & Dot Product|Freya Holmér|2022|video|https://www.youtube.com/watch?v=fjOdtSu4Lm4|free|Dot product and vector intuition|C03 C04 C07
+FREYA-3|Math for Game Devs 2022 Part 3: Matrix4x4 & Cross Product|Freya Holmér|2022|video|https://www.youtube.com/watch?v=gVgN5SU6BrA|free|Matrix4x4 and cross product|C03 C04 C09
+FREYA-10|Math for Game Devs 2022 Part 10: Abstract Algebra, Procedural Animation & Splines|Freya Holmér|2022|video|https://www.youtube.com/watch?v=Pku6WAs1fF8|free|Procedural animation and splines|C03 C06 C09
+FREYA-QUAT|Visualizing quaternions|Ben Eater; Grant Sanderson||interactive|https://eater.net/quaternions|free|Interactive quaternion rotations|C03 C06
+3B1B|Essence of Linear Algebra|Grant Sanderson||course|https://www.3blue1brown.com/topics/linear-algebra|free|Vectors, transformations, dot and cross product|C03 C04
+NOC|The Nature of Code|Daniel Shiffman|2024|book|https://natureofcode.com/|free|Vectors, Forces, Oscillation, Autonomous Agents|C03 C07 C09|edition=2
+NOC-FORCE|The Nature of Code: Forces|Daniel Shiffman|2024|chapter|https://natureofcode.com/forces/|free|Applying Forces and friction|C03 C06
+NOC-AGENT|The Nature of Code: Autonomous Agents|Daniel Shiffman|2024|chapter|https://natureofcode.com/autonomous-agents/|free|Steering and arrival|C07 C08
+DUNN|3D Math Primer for Graphics and Game Development|Fletcher Dunn; Ian Parberry||book|https://gamemath.com/book/|free|Coordinate spaces, geometric primitives, matrices and orientations|C03 C04 C06 C09|edition=2
+LENGYEL|Foundations of Game Engine Development|Eric Lengyel||book|https://foundationsofgameenginedev.com/|purchase|Volume 1 Mathematics and Volume 2 Rendering|C02 C03 C09
+MILL-PHYS|Game Physics Engine Development|Ian Millington||book|https://www.routledge.com/Game-Physics-Engine-Development/Millington/p/book/9780123819765|purchase|Particle integration and contact constraints|C03 C06|isbn=9780123819765;edition=2
+RTCD|Real-Time Collision Detection|Christer Ericson|2005|book|https://www.routledge.com/Real-Time-Collision-Detection/Ericson/p/book/9781558607323|purchase|Bounding volumes, primitive tests and dynamic intersections|C03 C04 C05 C07|isbn=9781558607323;edition=1
+RTCD-HOME|Real-Time Collision Detection companion resources|Christer Ericson||website|https://realtimecollisiondetection.net/|free|Official author resources and errata|C03 C05
+GAFFER|Fix Your Timestep!|Glenn Fiedler|2004|article|https://gafferongames.com/post/fix_your_timestep/|free|Semi-fixed and fixed accumulator, spiral of death|C02 C03 C04 C05 C12
+GAFFER-EULER|Integration Basics|Glenn Fiedler||article|https://gafferongames.com/post/integration_basics/|free|Explicit and semi-implicit Euler integration|C03
+BULLET|Bullet Physics SDK|Bullet Physics contributors||repository|https://github.com/bulletphysics/bullet3|free|Rigid body and collision code, external version|C02 C03 C06
+RECAST|Recast Navigation|Recast Navigation contributors||repository|https://github.com/recastnavigation/recastnavigation|free|Recast navmesh generation and Detour queries|C01 C02 C07 C08
+GREGORY|Game Engine Architecture, Third Edition|Jason Gregory|2018|book|https://www.gameenginebook.com/|purchase|Engine support systems, game loop, resources and tools|C02 C12|edition=3
+NYSTROM|Game Programming Patterns|Robert Nystrom|2014|book|https://gameprogrammingpatterns.com/contents.html|free|Command, State, Game Loop, Update Method and Event Queue|C01 C02 C04 C05 C07 C10 C12
+NY-CMD|Command|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/command.html|free|Command interface, player control, replay|C04 C08
+NY-STATE|State|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/state.html|free|Finite state machines and transitions|C01 C05 C07 C10
+NY-LOOP|Game Loop|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/game-loop.html|free|Variable versus fixed time step|C02 C03
+NY-QUEUE|Event Queue|Robert Nystrom|2014|chapter|https://gameprogrammingpatterns.com/event-queue.html|free|Temporal decoupling and event queues|C05 C08 C10 C11
+SANG|Game Engine Black Book: DOOM|Fabien Sanglard|2018|book|https://fabiensanglard.net/gebbdoom/|mixed|Primary author notes and book|C02 C09 C12
+CHERNO|The Cherno|Yan Chernikov||channel|https://www.youtube.com/@TheCherno|free|C++ and engine practice, cross-check APIs|C02 C09
+HANDMADE|Handmade Hero|Casey Muratori||course|https://handmadehero.org/|mixed|Engine architecture and debugging recordings|C02 C12
+PIKUMA|Pikuma courses|Gustavo Pezzi||directory|https://pikuma.com/courses|mixed|Game programming and graphics course routes|C02 C03 C09
+LEARNCPP|Learn C++|LearnCpp.com||course|https://www.learncpp.com/|free|Object lifetime, RAII and scope|C02 C12
+LEARNGL|LearnOpenGL|Joey de Vries||course|https://learnopengl.com/|free|Coordinate spaces, lighting, framebuffers and instancing|C02 C03 C09
+GL-COORD|LearnOpenGL: Coordinate Systems|Joey de Vries||chapter|https://learnopengl.com/Getting-started/Coordinate-Systems|free|Local space, world, view, clip and screen|C03 C04 C09
+GL-INST|LearnOpenGL: Instancing|Joey de Vries||chapter|https://learnopengl.com/Advanced-OpenGL/Instancing|free|Instanced arrays and draw-call reduction|C09 C12
+CMAKE|CMake Tutorial|Kitware||documentation|https://cmake.org/cmake/help/latest/guide/tutorial/index.html|free|Configure, build and use libraries|C01 C02 C12
+RENDERDOC|RenderDoc documentation|Baldur Karlsson and contributors||documentation|https://renderdoc.org/docs/|free|Frame capture and event browser|C02 C09 C12
+TRACY|Tracy Profiler|Wolfgang Draxinger; Tracy contributors||repository|https://github.com/wolfpld/tracy|free|CPU/GPU timeline instrumentation|C02 C12
+PRESENTMON|PresentMon|Intel; PresentMon contributors||repository|https://github.com/GameTechDev/PresentMon|free|Frame presentation observations on Windows|C02 C11 C12
+GIT|Pro Git, 2nd ed.|Scott Chacon; Ben Straub|2014|book|https://git-scm.com/book/en/v2|free|Git Basics and Git Branching|C01 C12|edition=2;license=CC BY-NC-SA 3.0
+GIT-BUNDLE|git-bundle|Git contributors||documentation|https://git-scm.com/docs/git-bundle|free|Offline clone, verify and unbundle|C12
+PY-TEST|unittest — Unit testing framework|Python Software Foundation||documentation|https://docs.python.org/3/library/unittest.html|free|Discovery, test cases and assertions|C01 C12
+PS-IO|PowerShell Get-FileHash|Microsoft||documentation|https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash|free|Content integrity with SHA256|C01 C12
+FGC|The Fighting Game Glossary|Infil||glossary|https://glossary.infil.net/|free|Startup, Active, Recovery, Frame Advantage|C05
+FGC-FRAMES|The Fighting Game Glossary: Frame Data|Infil||article|https://glossary.infil.net/?t=Frame%20Data|free|Reading move timing conventions|C05
+SIFU|How Sifu’s kung fu combat works|Sloclap; PlayStation Blog|2021|article|https://blog.playstation.com/2021/11/18/how-sifus-kung-fu-combat-works/|free|Structure, defense, environmental positioning|C05
+ABSOLVER|Absolver|Sloclap; Devolver Digital|2017|game|https://www.absolver.com/|purchase|Stance and deck construction as comparative study|C05
+SEKIRO|Sekiro: Shadows Die Twice|FromSoftware; Activision|2019|game|https://www.sekirothegame.com/|purchase|Timing, posture, feedback as comparative study|C05
+DMC|Devil May Cry 5|Capcom|2019|game|https://www.devilmaycry5.com/|purchase|Expressive combo pacing and mastery|C05
+SAKURAI|Masahiro Sakurai on Creating Games|Masahiro Sakurai||channel|https://www.youtube.com/@sora_sakurai_en|free|Impact, clarity, production and accessibility talks|C05 C11 C12
+COREA|Core-A Gaming|Gerald Lee||channel|https://www.youtube.com/@CoreAGaming|free|Fighting game readability and outcomes|C05 C11
+BLENDER|Blender Manual|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/|free|Version-matched modeling, animation and import/export|C06 C09
+BLEND-ANIM|Animation & Rigging: Blender 4.3|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/animation/index.html|free|Armatures, constraints, actions and posing|C06
+BLEND-UV|UVs: Blender 4.3|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/modeling/meshes/uv/index.html|free|Unwrap, seams and islands|C06 C09
+BLEND-OBJ|Wavefront OBJ: Blender 4.3|Blender Foundation||documentation|https://docs.blender.org/manual/en/4.3/files/import_export/obj.html|free|Axes, scale, UVs and triangulation|C06 C09
+BLEND-STUDIO|Blender Studio training|Blender Studio||directory|https://studio.blender.org/training/|mixed|Rigging and modeling workflows|C06 C09
+GRANT|Grant Abbitt Blender tutorials|Grant Abbitt||channel|https://www.youtube.com/@grabbitt|free|Original character blockout and topology practice|C06
+DIKKO|Dikko Blender tutorials|Richard Shilling||channel|https://www.youtube.com/@Dikko|free|Topology, rigging and character workflow|C06
+PICAUT|Pierrick Picaut Blender animation tutorials|Pierrick Picaut||channel|https://www.youtube.com/@PierrickPicaut|free|Rigging and acting exercises|C06
+ANIM-MENTOR|Animation Mentor blog|Animation Mentor||website|https://www.animationmentor.com/blog/|free|Animation principles and critique|C06
+MIXAMO|Mixamo|Adobe||service|https://www.mixamo.com/|account|Auto-rig comparison, review rights and dependencies first|C06
+WILLIAMS|The Animator’s Survival Kit|Richard Williams||book|https://www.faber.co.uk/product/9780571238347-the-animators-survival-kit/|purchase|Timing, spacing and walks|C06|isbn=9780571238347
+ILLUSION|The Illusion of Life: Disney Animation|Frank Thomas; Ollie Johnston||book|https://search.worldcat.org/isbn/9780786860708|library_or_purchase|Principles, pose, anticipation and spacing|C06|isbn=9780786860708
+FORCE|FORCE: Dynamic Life Drawing for Animators|Michael D. Mattesi||book|https://www.drawingforce.com/|mixed|Gesture, rhythm and weight in a pose|C06
+ZARINS|Anatomy for Sculptors|Uldis Zarins||book|https://anatomy4sculptors.com/|mixed|Visual anatomy and proportional landmarks|C06
+MILL-AI|AI for Games, Third Edition|Ian Millington|2019|book|https://www.routledge.com/AI-for-Games/Millington/p/book/9781138483972|purchase|Movement, pathfinding and decision making|C07 C08|isbn=9781138483972;edition=3
+BUCKLAND|Programming Game AI by Example|Mat Buckland|2004|book|https://www.oreilly.com/library/view/programming-game-ai/9781556220784/|purchase|State-driven agents and steering|C07 C08|isbn=9781556220784
+GAMEAIPRO|Game AI Pro|Steve Rabin, editor; contributors||book_series|https://www.gameaipro.com/|free|Open chapters on behavior and architecture|C07 C08
+AIANDGAMES|AI and Games|Tommy Thompson||channel|https://www.youtube.com/@AIandGames|free|Case studies of stealth and game AI|C07
+REDBLOB|Introduction to A*|Amit Patel||interactive|https://www.redblobgames.com/pathfinding/a-star/introduction.html|free|Graphs, distance fields, heuristic search|C03 C07 C08
+REDBLOB-IMPL|Implementation of A*|Amit Patel||article|https://www.redblobgames.com/pathfinding/a-star/implementation.html|free|Frontier queue and path reconstruction|C07 C08
+REYNOLDS|Steering Behaviors For Autonomous Characters|Craig Reynolds|1999|paper|https://www.red3d.com/cwr/steer/gdc99/|free|Seek, arrival, separation, obstacle avoidance|C07 C08
+FLOCK|Flocks, Herds and Schools: A Distributed Behavioral Model|Craig Reynolds|1987|paper|https://www.red3d.com/cwr/papers/1987/boids.html|free|Local rules and collective motion|C07 C08|doi=10.1145/37402.37406
+HNR|A Formal Basis for the Heuristic Determination of Minimum Cost Paths|Peter Hart; Nils Nilsson; Bertram Raphael|1968|paper|https://doi.org/10.1109/TSSC.1968.300136|mixed|Admissibility and minimum cost|C07 C08|doi=10.1109/TSSC.1968.300136
+GOAP|Three States and a Plan: The AI of F.E.A.R.|Jeff Orkin|2006|paper|https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf|free|World state, actions and planner|C07 C08
+LEVELBOOK|The Level Design Book|Robert Yang; contributors||book|https://book.leveldesignbook.com/|free|Process, blockout, lighting and playtesting|C01 C09 C10 C12
+LEVEL-BLOCK|The Level Design Book: Blockout|Robert Yang; contributors||chapter|https://book.leveldesignbook.com/process/blockout|free|Metric and iterative geometry blockout|C01 C09
+WOLD|World of Level Design|Alex Galuzin||website|https://www.worldofleveldesign.com/|mixed|Level blockout and environment art workflows|C09
+80LEVEL|80 Level|80 Level contributors||website|https://80.lv/|mixed|Environment art production breakdowns|C06 C09
+FZD|FZD School of Design|Feng Zhu||website|https://fzdschool.com/|mixed|Composition, concept iteration and drawing|C06 C09
+BUCCI|Marco Bucci painting tutorials|Marco Bucci||channel|https://www.youtube.com/@marcobucci|free|Value grouping, color and atmosphere|C09
+POLYCOUNT|Polycount Wiki|Polycount contributors||website|https://wiki.polycount.com/wiki/Polycount|free|Game-art topology and texture vocabulary|C06 C09
+ARTTRICKS|Game Art Tricks|Simon Trümpler||website|https://simonschreibt.de/game-art-tricks/|free|Environment shader, art and visibility breakdowns|C09
+GURNEY|Color and Light|James Gurney|2010|book|https://jamesgurney.com/products/color-and-light-a-guide-for-the-realist-painter|purchase|Atmospheric perspective, color and value structure|C09|isbn=9780740797712
+FRAMEINK|Framed Ink|Marcos Mateu-Mestre|2010|book|https://designstudiopress.com/products/framed-ink-drawing-and-composition-for-visual-storytellers|purchase|Composition and staging|C09 C10|isbn=9781933492957
+TOTTEN|An Architectural Approach to Level Design|Christopher W. Totten||book|https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138082712|purchase|Space, affordances and narrative movement|C09 C10|isbn=9781138082712
+SHADERS|The Book of Shaders|Patricio Gonzalez Vivo; Jen Lowe||book|https://thebookofshaders.com/|free|Uniforms, shaping functions, patterns and noise|C09
+SCRATCHAPIXEL|Scratchapixel|Scratchapixel contributors||course|https://www.scratchapixel.com/|free|Projection, shading, optics and rays|C03 C04 C09
+IQ|Inigo Quilez articles|Inigo Quilez||website|https://iquilezles.org/articles/|free|Distance functions, fog, noise and modeling|C09
+SHADERTOY|Shadertoy|Inigo Quilez; Pol Jeremias; contributors||interactive|https://www.shadertoy.com/|public_catalog|Study shader concepts, verify individual licenses|C09
+CLOWARD|Ben Cloward real-time shader lessons|Ben Cloward||channel|https://www.youtube.com/@BenCloward|free|Lighting, procedural surfaces and shader experiments|C09
+WE|Writing Excuses|Writing Excuses contributors||podcast|https://writingexcuses.com/|free|Scene craft, character arcs and revision exercises|C10
+SANDERSON|Writing Advice|Brandon Sanderson||course|https://www.brandonsanderson.com/pages/writing-advice|free|Lecture series on plot, character and worldbuilding|C10
+INK|Writing with ink|inkle||documentation|https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md|free|Knots, diverts, choices and variables|C10
+TWINE|Twine Reference|Interactive Fiction Technology Foundation||documentation|https://twinery.org/reference/en/|free|Passages, story formats, testing|C10
+TRUBY|The Anatomy of Story|John Truby|2007|book|https://us.macmillan.com/books/9780865479937/theanatomyofstory/|purchase|Character desire, need and structure|C10|isbn=9780865479937
+MCKEE|Story|Robert McKee|1997|book|https://mckeestory.com/books/story/|purchase|Scene values, inciting incident, progression|C10
+TOOLBOX|The Game Narrative Toolbox|Tobias Heussner; Toiya Kristen Finley; Jennifer Brandes Hepler; Ann Lemay|2015|book|https://www.routledge.com/The-Game-Narrative-Toolbox/Heussner-Finley-Hepler-Lemay/p/book/9781138787082|purchase|Narrative documents, dialogue and production|C10|isbn=9781138787082
+ISVG|Interactive Storytelling for Video Games|Josiah Lebowitz; Chris Klug|2011|book|https://search.worldcat.org/isbn/9780240817170|library_or_purchase|Plot structure and interactive agency|C10|isbn=9780240817170
+SWINK|Game Feel: A Game Designer’s Guide to Virtual Sensation|Steve Swink|2008|book|https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282|purchase|Real-time control, space, polish and perception|C04 C05 C11|isbn=9780123743282
+GAMEUI|Game UI Database|Edd Coates and contributors||directory|https://www.gameuidatabase.com/|free|Reference screenshots for UI structure, individual rights apply|C08 C11
+IIG|Interface In Game|Interface In Game contributors||directory|https://interfaceingame.com/|free|Visual interaction reference taxonomy|C08 C11
+ACCESS|Game Accessibility Guidelines|Game accessibility contributors||documentation|https://gameaccessibilityguidelines.com/|free|Remapping, readable text and alternative cues|C01 C04 C11 C12
+XAG|Xbox Accessibility Guidelines|Microsoft||documentation|https://learn.microsoft.com/en-us/xbox/accessibility/guidelines|free|Input, UI navigation, subtitles and photosensitivity|C04 C09 C11 C12
+NNG|10 Usability Heuristics for User Interface Design|Jakob Nielsen; Nielsen Norman Group||article|https://www.nngroup.com/articles/ten-usability-heuristics/|free|Visibility, control, consistency and error recovery|C08 C11
+WWISE|Wwise Learn|Audiokinetic||course|https://www.audiokinetic.com/en/learn/|mixed|Sound events and interactive music concepts|C11
+FMOD|FMOD documentation|Firelight Technologies||documentation|https://www.fmod.com/docs/|free|Events, parameters and mixing concepts|C11
+SONNISS|Sonniss GDC Game Audio Bundle|Sonniss||directory|https://sonniss.com/gameaudiogdc/|mixed|Verify the exact bundle's EULA before using sounds|C11 C12
+SCHREIER|Blood, Sweat, and Pixels|Jason Schreier|2017|book|https://www.harpercollins.com/products/blood-sweat-and-pixels-jason-schreier|purchase|Production cases and project risk|C12|isbn=9780062651235
+KEITH|Agile Game Development: Build, Play, Repeat|Clinton Keith|2020|book|https://www.informit.com/store/agile-game-development-build-play-repeat-9780136204862|purchase|Iterative production, teams and planning|C12|edition=2;isbn=9780136204862
+CHANDLER|The Game Production Handbook|Heather Maxwell Chandler||book|https://search.worldcat.org/isbn/9781449688097|library_or_purchase|Pre-production, schedules, testing and release|C12|edition=3;isbn=9781449688097
+GHSKILLS|GitHub Skills|GitHub||course|https://skills.github.com/|free|Introduction to GitHub and automation|C01 C12
+GHACT|GitHub Actions billing and usage|GitHub||documentation|https://docs.github.com/en/actions/concepts/billing-and-usage|free|Private included usage and self-hosted runner billing|C12
+GDDEV|Game Developer|Game Developer contributors||website|https://www.gamedeveloper.com/|mixed|Postmortems and engineering retrospectives|C12
+IGDA|IGDA resources|International Game Developers Association||documentation|https://igda.org/resources/|mixed|Industry production and accessibility resources|C11 C12
+STEAMWORKS|Steamworks Documentation|Valve||documentation|https://partner.steamgames.com/doc/home|free|Build workflows and release requirements|C12
+MANIM|Manim Community Documentation|Manim Community||documentation|https://docs.manim.community/en/stable/|free|Scene, coordinates, renderer and CLI guides|C03 C09 C12
+JSONSCHEMA|JSON Schema specification|JSON Schema contributors||standard|https://json-schema.org/specification|free|Draft 2020-12 validation, ID and reference semantics|C02 C10 C12
+GRAPHML|GraphML Primer|GraphML working group||standard|http://graphml.graphdrawing.org/primer/graphml-primer.html|free|Nodes, directed edges, key/data attributes|C02 C08 C12
