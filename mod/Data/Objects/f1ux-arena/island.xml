@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Object>
+    <Model>Data/Models/f1ux-arena/island.obj</Model>
+    <ColorMap>Data/Textures/f1ux-arena/island.png</ColorMap>
+    <NormalMap>Data/Textures/f1ux-arena/normal.png</NormalMap>
+    <ShaderName>envobject</ShaderName>
+    <label>Island</label>
+</Object>

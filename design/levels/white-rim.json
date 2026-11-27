@@ -1,0 +1,45 @@
+{
+  "id": "white-rim",
+  "unit": "engine world unit",
+  "axis_up": "Y",
+  "course": {
+    "gate_radius": 2.75,
+    "rim_radius": 14,
+    "minimum_height": -5,
+    "gate_ids": [11,12]
+  },
+  "levels": {
+    "floating_arena": {
+      "title": "White Rim — Floating Arena",
+      "description": "Pilot the practice camera through both beacon gates. F7 interact, F8 reset, F10 diagnostics.",
+      "objects": [
+        [10,"island",0,-1,0,1,1,1],
+        [11,"beacon-a",-5,0.2,3,1,1,1],
+        [12,"beacon-b",5,0.2,-3,1,1,1],
+        [13,"stone",0,0.33,0,1.6,0.65,1.6],
+        [14,"stone",8,0.03,5,1.05,1.25,1],
+        [15,"stone",-8,0.03,-4,1.2,0.95,0.9],
+        [16,"island",31,-6,-29,0.5,0.65,0.45],
+        [17,"island",-33,-12,-46,0.6,0.8,0.52],
+        [18,"stone",11,-6,-44,4.2,3.5,4],
+        [19,"cloud",0,-9,0,2.2,0.8,2.3],
+        [20,"cloud",-34,-12,4,1.7,1.1,1.6],
+        [21,"cloud",41,-10,-9,2.5,0.6,1.6],
+        [22,"cloud",12,-11,-40,2.9,0.75,1.9],
+        [23,"cloud",-14,-10,32,2.1,0.75,2.4]
+      ]
+    },
+    "phoenix_workbench": {
+      "title": "White Rim — Phoenix Workbench",
+      "description": "Controlled fixture for object, camera, timing and character inspection. F10 diagnostics.",
+      "objects": [
+        [10,"island",0,-1,0,1,1,1],
+        [11,"beacon-a",-5,0.2,3,1,1,1],
+        [12,"beacon-b",5,0.2,-3,1,1,1],
+        [13,"stone",0,0.33,0,1,1,1],
+        [14,"stone",0,0.33,-6,0.5,0.5,0.5],
+        [15,"cloud",0,-9,0,2,0.6,2]
+      ]
+    }
+  }
+}

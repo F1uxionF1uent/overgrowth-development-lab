@@ -1,0 +1,63 @@
+# ID|path|literal anchor|summary
+OG-BOOT|Source/Main/main.cpp|int GameMain(int argc, char* argv[])|GameMain enters setup and owns process lifetime
+OG-LOOP|Source/Main/main.cpp|while (!engine->quitting_)|Outer loop calls Update and gated Draw
+OG-DISPOSE|Source/Main/main.cpp|engine->Dispose();|Engine disposal when outer loop ends
+OG-INIT|Source/Main/engine.cpp|void Engine::Initialize()|Native subsystem initialization
+OG-POLL|Source/Main/engine.cpp|void Engine::UpdateControls(|SDL input and engine mode flags
+OG-PLAY-TICK|Source/Main/engine.cpp|scenegraph_->Update(game_timer.timestep, game_timer.game_time);|Unpaused fixed simulation tick precedes level script update
+OG-PAUSED-TICK|Source/Main/engine.cpp|UpdateControls(ui_timer.timestep, false);|Paused branch drives UI clock and editor camera
+OG-LOAD|Source/Main/engine.cpp|void Engine::LoadLevel(Path queued_level)|Load orchestration and transition
+OG-LOAD-DATA|Source/Main/engine.cpp|void Engine::LoadLevelData(const Path& level_path)|Level data load and scene lifecycle
+OG-DRAW|Source/Main/engine.cpp|void Engine::Draw()|Frame rendering entry
+OG-SCENE-DRAW|Source/Main/scenegraph.cpp|void SceneGraph::Draw(SceneGraph::SceneDrawType scene_draw_type)|Scene drawing per draw type
+OG-SCENE-TICK|Source/Main/scenegraph.cpp|void SceneGraph::Update(|Scene update implementation
+OG-NAV|Source/Main/scenegraph.cpp|void SceneGraph::CreateNavMesh()|Navmesh collection and generation
+OG-MOD|Source/Internal/modloading.cpp|std::string modxmlpath = path + "/mod.xml";|Manifest metadata loader
+OG-MOD-ID|Source/Internal/modloading.cpp|static const char* id_regex_string|Lowercase alphanumeric plus hyphen mod identifier
+OG-MOD-DISCOVER|Source/Internal/modloading.cpp|void ModLoading::DetectMods()|Candidate folders and mod.xml probe
+OG-MOD-LEVEL|Source/Internal/modloading.cpp|void ModInstance::ParseLevel(|Registered level attributes, relative to Data/Levels
+OG-MOD-HOOK|Source/Internal/modloading.cpp|pElem = hRoot.FirstChild("LevelHookFile").Element();|Supported pinned per-mod level-context field
+OG-MOD-ACTIVE|Source/Internal/modloading.cpp|std::vector<std::string> ModLoading::ActiveLevelHooks()|Enumerates level hook files of active mods
+OG-MOD-CONFIG|Source/Internal/modloading.cpp|void ModLoading::SaveModConfig()|Persists active-mod configuration
+OG-RESOLVE|Source/Internal/filesystem.cpp|int FindFilePath(const char* path, char* buf, int buf_size|Search priority and path flags
+OG-WRITE|Source/Compat/Win/win_compat.cpp|int initWriteDir(char *writedir, int kPathBufferSize)|Windows Documents known-folder write root
+OG-LOG-PATH|Source/Internal/filesystem.cpp|"%slogfile.txt", GetWritePath(CoreGameModID).c_str()|Native log file in write root
+OG-LEVEL-XML|Source/Internal/levelxml.cpp|void ParseLevelXML(|Reads legacy root and wrapped Level children
+OG-LEVEL-DATA|Source/XML/level_loader.cpp|bool LevelLoader::LoadLevel(|Parses, creates objects, sky, camera and navmesh
+OG-EDITOR-CAMERA|Source/XML/level_loader.cpp|void AddCamera(SceneGraph& s)|Fallback EditorCameraObject
+OG-CAM-OBJ|Source/Objects/cameraobject.cpp|bool CameraObject::Initialize()|Editor camera script has its own context
+OG-HOOK|Source/Game/level.cpp|void Level::Initialize(SceneGraph* scenegraph, GUI* gui)|Core, level-specific and mod hook contexts
+OG-SCRIPT-PATH|Source/Game/level.cpp|Path Level::FindScript(|Resolve level control script location
+OG-LEVEL-UPDATE|Source/Game/level.cpp|void Level::Update(bool paused)|Update(int), then legacy fallback when running
+OG-MESSAGE|Source/Game/level.cpp|void Level::Message(const std::string& msg)|Dispatch textual messages to all contexts
+OG-LEVEL-DRAW|Source/Game/level.cpp|void Level::Draw()|Calls DrawGUI passes
+OG-AS-LEVEL-DOC|Source/Game/level.cpp|"%saslevel_docs.h"|Native level binding dump emitted in write root
+OG-AS-CHAR-DOC|Source/Objects/movementobject.cpp|"%saschar_docs.h"|Native character binding dump emitted in write root
+OG-AS-CTX|Source/Scripting/angelscript/ascontext.cpp|AttachTimer(this)|Shared context bindings include timers, logging and debug draw
+OG-AS-INPUT|Source/Scripting/angelscript/asfuncs.cpp|bool GetInputPressedFiltered(int controller_id|Per-context filtered input native binding
+OG-AS-CAMERA|Source/Scripting/angelscript/asfuncs.cpp|void AttachActiveCamera(|Level camera uses active camera
+OG-AS-DEBUG|Source/Scripting/angelscript/asfuncs.cpp|void DebugText(string key, string display_text, float lifetime)|Keyed diagnostic display
+OG-AS-CLOCK|Source/Scripting/angelscript/asfuncs.cpp|uint64 GetPerformanceCounter()|Wall-clock profiling counter
+OG-AS-OBJECTS|Source/Scripting/angelscript/asfuncs.cpp|array<int> @GetObjectIDs()|Snapshot of scene object identities
+OG-AS-CHARACTERS|Source/Scripting/angelscript/asfuncs.cpp|MovementObject@ ReadCharacter(int index)|Index-based character handle
+OG-AS-CHAR-ID|Source/Scripting/angelscript/asfuncs.cpp|MovementObject@ ReadCharacterID(int id)|Read by object ID
+OG-OBJECT|Source/Asset/Asset/objectfile.cpp|int ObjectFile::Load(|Object Model, ColorMap, NormalMap, ShaderName and material
+OG-ENV|Source/Objects/envobject.cpp|bool EnvObject::Initialize()|Environment static collision setup
+OG-ENV-LOAD|Source/Objects/envobject.cpp|bool EnvObject::Load(const std::string& type_file)|Loads ObjectFile, model, textures, material
+OG-ASSET|Source/Asset/assetmanager.cpp|void AssetManager::SetLoadWarningMode(|Per-context asset-loading diagnostics
+OG-ASSET-SYNC|Source/Asset/assetmanager.h|LoadSync(const std::string&|Synchronous typed asset reference API
+OG-ACTOR|Source/Asset/Asset/actorfile.cpp|int ActorFile::Load(|Actor descriptor loader
+OG-CHAR|Source/Asset/Asset/character.cpp|int Character::Load(|Character descriptor loader
+OG-ATTACK-XML|Source/Asset/Asset/attacks.cpp|int Attack::Load(|Attack descriptor parser
+OG-ANIM|Source/Asset/Asset/animation.cpp|bool Animation::LoadCache(|Animation cache and source formats
+OG-ANIM-LOAD|Source/Asset/Asset/animation.cpp|int Animation::Load(const string& rel_path|Native animation load
+OG-AS-CHAR|Data/Scripts/aschar.as|void Update(int num_frames)|Character script tick with explicit frame count
+OG-COMBAT|Data/Scripts/aschar.as|void UpdateGroundAttackControls(const Timestep &in ts)|Attack targeting and grounded action gate
+OG-CTRL|Data/Scripts/playercontrol.as|return GetInputPressed(this_mo.controller_id, "jump");|Player action binding consumed by character script
+OG-AI|Data/Scripts/enemycontrol.as|vec3 GetAttackMovement()|Enemy movement selection
+OG-CAM-MATH|Source/Graphics/camera.cpp|Camera::GetMouseRay(|Mouse ray projection support
+OG-IMUI|Source/Game/level.cpp|AttachIMUI(ctx);|IMUI is attached to level contexts
+OG-CAMPAIGN|Source/Main/engine.cpp|campaign->Initialize(campaign_path, campaign_id);|Campaign script initialized by native engine
+OG-AUDIO|Source/Main/engine.cpp|sound.Initialize(preferred_audio_device.c_str());|Audio initialized by engine
+OG-PHYSICS|Source/Main/scenegraph.cpp|bullet_world_->Update(|SceneGraph advances physics world
+OG-BUILD|Projects/CMakeLists.txt|SET(AUX_DATA "" CACHE PATH|Separate installed data reference

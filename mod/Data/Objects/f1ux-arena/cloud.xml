@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Object>
+    <Model>Data/Models/f1ux-arena/cloud.obj</Model>
+    <ColorMap>Data/Textures/f1ux-arena/cloud.png</ColorMap>
+    <NormalMap>Data/Textures/f1ux-arena/normal.png</NormalMap>
+    <ShaderName>envobject</ShaderName>
+    <label>Cloud</label>
+    <flags no_collision="true" />
+</Object>

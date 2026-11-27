@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Mod>
+    <Id>f1ux-white-rim-lab</Id>
+    <Name>White Rim — Floating Arena</Name>
+    <Category>Levels</Category>
+    <Author>F1uxion F1uent</Author>
+    <Description>Original floating practice island, fly-camera gate drill and native diagnostic workbench.</Description>
+    <Version>0.1.0</Version>
+    <Thumbnail>Images/f1ux-arena/thumbnail.png</Thumbnail>
+    <NeedsRestart>true</NeedsRestart>
+    <SupportsOnline>false</SupportsOnline>
+    <Level id="f1ux-white-rim" title="White Rim — Floating Arena"
+           path="f1ux-arena/floating_arena.xml" thumbnail="Images/f1ux-arena/thumbnail.png" />
+    <Level id="f1ux-workbench" title="White Rim — Phoenix Workbench"
+           path="f1ux-arena/phoenix_workbench.xml" thumbnail="Images/f1ux-arena/thumbnail.png" />
+</Mod>

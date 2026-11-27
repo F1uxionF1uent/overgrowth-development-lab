@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Level>
+    <Type>saved</Type>
+    <Name>White Rim — Phoenix Workbench</Name>
+    <Description>Controlled fixture for object, camera, timing and character inspection. F10 diagnostics.</Description>
+    <Shader>post</Shader>
+    <Shadows>true</Shadows>
+    <Script>f1ux-arena/arena.as</Script>
+    <Sky>
+        <DomeTexture>Data/Textures/f1ux-arena/sky.png</DomeTexture>
+        <SunAngularRad>0.12</SunAngularRad>
+        <SunColorAngle>52</SunColorAngle>
+        <RayToSun r0="0.35" r1="0.87" r2="-0.35" />
+        <SkyRotation>0</SkyRotation>
+    </Sky>
+    <OutOfDate NavMesh="true" />
+    <ActorObjects>
+        <EnvObject id="10" type_file="Data/Objects/f1ux-arena/island.xml" t0="0" t1="-1" t2="0" s0="1" s1="1" s2="1" r0="1" r1="0" r2="0" r3="0" r4="0" r5="1" r6="0" r7="0" r8="0" r9="0" r10="1" r11="0" r12="0" r13="0" r14="0" r15="1">
+            <parameters />
+        </EnvObject>
+        <EnvObject id="11" type_file="Data/Objects/f1ux-arena/beacon-a.xml" t0="-5" t1="0.2" t2="3" s0="1" s1="1" s2="1" r0="1" r1="0" r2="0" r3="0" r4="0" r5="1" r6="0" r7="0" r8="0" r9="0" r10="1" r11="0" r12="0" r13="0" r14="0" r15="1">
+            <parameters />
+        </EnvObject>
+        <EnvObject id="12" type_file="Data/Objects/f1ux-arena/beacon-b.xml" t0="5" t1="0.2" t2="-3" s0="1" s1="1" s2="1" r0="1" r1="0" r2="0" r3="0" r4="0" r5="1" r6="0" r7="0" r8="0" r9="0" r10="1" r11="0" r12="0" r13="0" r14="0" r15="1">
+            <parameters />
+        </EnvObject>
+        <EnvObject id="13" type_file="Data/Objects/f1ux-arena/stone.xml" t0="0" t1="0.33" t2="0" s0="1" s1="1" s2="1" r0="1" r1="0" r2="0" r3="0" r4="0" r5="1" r6="0" r7="0" r8="0" r9="0" r10="1" r11="0" r12="0" r13="0" r14="0" r15="1">
+            <parameters />
+        </EnvObject>
+        <EnvObject id="14" type_file="Data/Objects/f1ux-arena/stone.xml" t0="0" t1="0.33" t2="-6" s0="0.5" s1="0.5" s2="0.5" r0="1" r1="0" r2="0" r3="0" r4="0" r5="1" r6="0" r7="0" r8="0" r9="0" r10="1" r11="0" r12="0" r13="0" r14="0" r15="1">
+            <parameters />
+        </EnvObject>
+        <EnvObject id="15" type_file="Data/Objects/f1ux-arena/cloud.xml" t0="0" t1="-9" t2="0" s0="2" s1="0.6" s2="2" r0="1" r1="0" r2="0" r3="0" r4="0" r5="1" r6="0" r7="0" r8="0" r9="0" r10="1" r11="0" r12="0" r13="0" r14="0" r15="1">
+            <parameters />
+        </EnvObject>
+    </ActorObjects>
+</Level>
