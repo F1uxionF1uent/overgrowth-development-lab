@@ -1,0 +1,14 @@
+/upstream/overgrowth/
+/upstream/.overgrowth-*
+/build/
+/dist/
+/.venv/
+/visualizations/renders/
+/reports/local/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.blend1
+*.user

@@ -1,0 +1,14 @@
+{
+  "url": "https://github.com/WolfireGames/overgrowth.git",
+  "branch_observed": "main",
+  "commit": "245fe4828631c84c0023d29d1525f5716ccb6106",
+  "commit_date": "2025-03-20",
+  "license": "Apache-2.0 unless otherwise noted",
+  "checkout": "upstream/overgrowth",
+  "submodule_gitlinks": {
+    "Auxiliary": "25b0f79f18ce398a013749ec9da2e0ddaaae0f9b",
+    "Proprietary": "10ad009d6aad8181c48d27e64ec7ac343caf2600"
+  },
+  "release_tags_observed": [],
+  "api_releases_observed": []
+}
