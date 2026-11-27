@@ -219,6 +219,190 @@
     {
       "id": "C06.09",
       "title": "Original Playable Character Capstone"
+    },
+    {
+      "id": "C07.01",
+      "title": "NPC State Machines and Memory"
+    },
+    {
+      "id": "C07.02",
+      "title": "Behavior Trees"
+    },
+    {
+      "id": "C07.03",
+      "title": "Utility AI and Decision Hysteresis"
+    },
+    {
+      "id": "C07.04",
+      "title": "Steering: Seek, Arrive and Avoid"
+    },
+    {
+      "id": "C07.05",
+      "title": "Navigation, Navmesh and A*"
+    },
+    {
+      "id": "C07.06",
+      "title": "Field of View, Range and Occlusion"
+    },
+    {
+      "id": "C07.07",
+      "title": "Hearing, Suspicion and Investigation"
+    },
+    {
+      "id": "C07.08",
+      "title": "NPC Framework Capstone"
+    },
+    {
+      "id": "C08.01",
+      "title": "Unit Selection and Tactical Projection"
+    },
+    {
+      "id": "C08.02",
+      "title": "Command Queues and Ownership"
+    },
+    {
+      "id": "C08.03",
+      "title": "Formations and Assignment"
+    },
+    {
+      "id": "C08.04",
+      "title": "Chokepoints and Group Flow"
+    },
+    {
+      "id": "C08.05",
+      "title": "Strategic Resource Feedback"
+    },
+    {
+      "id": "C08.06",
+      "title": "Multi-Agent Allocation and Tactical UI"
+    },
+    {
+      "id": "C08.07",
+      "title": "Tactical Command Mode Capstone"
+    },
+    {
+      "id": "C09.01",
+      "title": "Levels, Metrics and Encounters"
+    },
+    {
+      "id": "C09.02",
+      "title": "Composition, Color and Value"
+    },
+    {
+      "id": "C09.03",
+      "title": "Terrain, Island Meshes and Collision"
+    },
+    {
+      "id": "C09.04",
+      "title": "Materials, Normal Maps and GLSL"
+    },
+    {
+      "id": "C09.05",
+      "title": "Sky, Clouds and Exponential Fog"
+    },
+    {
+      "id": "C09.06",
+      "title": "VFX, Texture Footprints and Materials"
+    },
+    {
+      "id": "C09.07",
+      "title": "View Frustum and Conservative Culling"
+    },
+    {
+      "id": "C09.08",
+      "title": "LOD and Hysteresis"
+    },
+    {
+      "id": "C09.09",
+      "title": "Instancing, Draw Calls and Scene Budgets"
+    },
+    {
+      "id": "C09.10",
+      "title": "Floating Island Environment Capstone"
+    },
+    {
+      "id": "C10.01",
+      "title": "Agency and Interactive Narrative"
+    },
+    {
+      "id": "C10.02",
+      "title": "Worldbuilding, Factions and Stakes"
+    },
+    {
+      "id": "C10.03",
+      "title": "Dialogue, Branching and Scene Beats"
+    },
+    {
+      "id": "C10.04",
+      "title": "Quests, Idempotency and Save State"
+    },
+    {
+      "id": "C10.05",
+      "title": "Environmental Storytelling and Staging"
+    },
+    {
+      "id": "C10.06",
+      "title": "Progression and Campaign Scripting"
+    },
+    {
+      "id": "C10.07",
+      "title": "First Story Mission Capstone"
+    },
+    {
+      "id": "C11.01",
+      "title": "Game Feel and End-to-End Responsiveness"
+    },
+    {
+      "id": "C11.02",
+      "title": "Hit-Stop, Shake and Reduced Motion"
+    },
+    {
+      "id": "C11.03",
+      "title": "HUD, Accessibility and Contrast"
+    },
+    {
+      "id": "C11.04",
+      "title": "Menus, Focus and Remapping"
+    },
+    {
+      "id": "C11.05",
+      "title": "Interactive Audio, Attenuation and Captions"
+    },
+    {
+      "id": "C11.06",
+      "title": "Usability Tests and Evidence"
+    },
+    {
+      "id": "C11.07",
+      "title": "Integrated Experience Layer Capstone"
+    },
+    {
+      "id": "C12.01",
+      "title": "Production, Scope and Vertical Slices"
+    },
+    {
+      "id": "C12.02",
+      "title": "Backlog, Risks and Definition of Done"
+    },
+    {
+      "id": "C12.03",
+      "title": "Git, Build Engineering and Safe Packaging"
+    },
+    {
+      "id": "C12.04",
+      "title": "Continuous Validation and Regression Triage"
+    },
+    {
+      "id": "C12.05",
+      "title": "CPU, GPU, Memory and Benchmark Discipline"
+    },
+    {
+      "id": "C12.06",
+      "title": "QA, Licensing and Distribution Boundaries"
+    },
+    {
+      "id": "C12.07",
+      "title": "Tested Packaged Vertical Slice Capstone"
     }
   ],
   "edges": [
@@ -500,6 +684,276 @@
     {
       "source": "C06.08",
       "target": "C06.09",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.10",
+      "target": "C07.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.10",
+      "target": "C07.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.01",
+      "target": "C07.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.02",
+      "target": "C07.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.03",
+      "target": "C07.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.04",
+      "target": "C07.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.05",
+      "target": "C07.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.06",
+      "target": "C07.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.07",
+      "target": "C07.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C04.08",
+      "target": "C08.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C07.08",
+      "target": "C08.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.01",
+      "target": "C08.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.02",
+      "target": "C08.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.03",
+      "target": "C08.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.04",
+      "target": "C08.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.05",
+      "target": "C08.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.06",
+      "target": "C08.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C03.10",
+      "target": "C09.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C06.09",
+      "target": "C09.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.01",
+      "target": "C09.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.02",
+      "target": "C09.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.03",
+      "target": "C09.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.04",
+      "target": "C09.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.05",
+      "target": "C09.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.06",
+      "target": "C09.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.07",
+      "target": "C09.08",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.08",
+      "target": "C09.09",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.09",
+      "target": "C09.10",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C01.08",
+      "target": "C10.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C08.07",
+      "target": "C10.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.10",
+      "target": "C10.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.01",
+      "target": "C10.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.02",
+      "target": "C10.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.03",
+      "target": "C10.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.04",
+      "target": "C10.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.05",
+      "target": "C10.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.06",
+      "target": "C10.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C05.10",
+      "target": "C11.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C09.10",
+      "target": "C11.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C10.07",
+      "target": "C11.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.01",
+      "target": "C11.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.02",
+      "target": "C11.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.03",
+      "target": "C11.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.04",
+      "target": "C11.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.05",
+      "target": "C11.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.06",
+      "target": "C11.07",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C02.10",
+      "target": "C12.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C11.07",
+      "target": "C12.01",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C12.01",
+      "target": "C12.02",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C12.02",
+      "target": "C12.03",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C12.03",
+      "target": "C12.04",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C12.04",
+      "target": "C12.05",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C12.05",
+      "target": "C12.06",
+      "relation": "PREREQUISITE_OF"
+    },
+    {
+      "source": "C12.06",
+      "target": "C12.07",
       "relation": "PREREQUISITE_OF"
     }
   ]

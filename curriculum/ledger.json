@@ -1772,5 +1772,1477 @@
     "artifact": "مدل/rig/clip، گزارش حد مفصل و چک‌لیست native",
     "capstone": true,
     "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.01",
+    "module": "C07",
+    "title": "NPC State Machines and Memory",
+    "title_fa": "ماشین حالت نگهبان و حافظهٔ رویداد",
+    "path": "curriculum/modules/C07/C07.01.md",
+    "solution": "curriculum/solutions/C07.01.md",
+    "study_min": 75,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C03.10",
+      "C05.10"
+    ],
+    "sources": [
+      "NY-STATE",
+      "MILL-AI",
+      "OG-THOUGHTS"
+    ],
+    "anchors": [
+      "OG-AI",
+      "OG-AS-CHAR",
+      "OG-MESSAGE"
+    ],
+    "concepts": [
+      "npc-policy",
+      "last-known-position"
+    ],
+    "lab": "drill",
+    "artifact": "ماشین حالت نگهبان و دو trace منفی",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.02",
+    "module": "C07",
+    "title": "Behavior Trees",
+    "title_fa": "درخت رفتار و قرارداد RUNNING",
+    "path": "curriculum/modules/C07/C07.02.md",
+    "solution": "curriculum/solutions/C07.02.md",
+    "study_min": 75,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.01"
+    ],
+    "sources": [
+      "COLO",
+      "GAMEAIPRO",
+      "NY-UPDATE"
+    ],
+    "anchors": [
+      "OG-AI"
+    ],
+    "concepts": [
+      "behaviour-tree",
+      "sequence-node",
+      "selector-node"
+    ],
+    "lab": "behaviour",
+    "artifact": "درخت سه‌حالته و trace abort",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.03",
+    "module": "C07",
+    "title": "Utility AI and Decision Hysteresis",
+    "title_fa": "Utility و پایدارسازی تصمیم",
+    "path": "curriculum/modules/C07/C07.03.md",
+    "solution": "curriculum/solutions/C07.03.md",
+    "study_min": 75,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.02"
+    ],
+    "sources": [
+      "MILL-AI",
+      "GAMEAIPRO",
+      "GOAP"
+    ],
+    "anchors": [
+      "OG-AI"
+    ],
+    "concepts": [
+      "utility-score",
+      "decision-margin"
+    ],
+    "lab": "utility",
+    "artifact": "تابع utility و log سهم features",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.04",
+    "module": "C07",
+    "title": "Steering: Seek, Arrive and Avoid",
+    "title_fa": "steering، رسیدن کنترل‌شده و اجتناب",
+    "path": "curriculum/modules/C07/C07.04.md",
+    "solution": "curriculum/solutions/C07.04.md",
+    "study_min": 75,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.03"
+    ],
+    "sources": [
+      "REYNOLDS",
+      "NOC-AGENT",
+      "BUCKLAND"
+    ],
+    "anchors": [
+      "OG-AI",
+      "OG-NAV"
+    ],
+    "concepts": [
+      "steering",
+      "arrive",
+      "max-acceleration"
+    ],
+    "lab": "steering",
+    "artifact": "جدول arrival و دو آزمون زمان",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.05",
+    "module": "C07",
+    "title": "Navigation, Navmesh and A*",
+    "title_fa": "ناوبری، navmesh و A*",
+    "path": "curriculum/modules/C07/C07.05.md",
+    "solution": "curriculum/solutions/C07.05.md",
+    "study_min": 74,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.04"
+    ],
+    "sources": [
+      "REDBLOB",
+      "REDBLOB-IMPL",
+      "HNR",
+      "RECAST"
+    ],
+    "anchors": [
+      "OG-NAV",
+      "OG-LEVEL-DATA"
+    ],
+    "concepts": [
+      "astar",
+      "heuristic",
+      "navmesh"
+    ],
+    "lab": "astar",
+    "artifact": "grid و replay با راه و بی‌راه",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.06",
+    "module": "C07",
+    "title": "Field of View, Range and Occlusion",
+    "title_fa": "FOV، برد و خط دید",
+    "path": "curriculum/modules/C07/C07.06.md",
+    "solution": "curriculum/solutions/C07.06.md",
+    "study_min": 74,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.05"
+    ],
+    "sources": [
+      "DUNN-INTER",
+      "GAMEAIPRO",
+      "RTCD"
+    ],
+    "anchors": [
+      "OG-AS-CAMERA",
+      "OG-PHYSICS",
+      "OG-AI"
+    ],
+    "concepts": [
+      "fov",
+      "occluder",
+      "raycast"
+    ],
+    "lab": "vision",
+    "artifact": "سه کیس ray/FOV و log رد",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.07",
+    "module": "C07",
+    "title": "Hearing, Suspicion and Investigation",
+    "title_fa": "شنیدن، awareness و hysteresis",
+    "path": "curriculum/modules/C07/C07.07.md",
+    "solution": "curriculum/solutions/C07.07.md",
+    "study_min": 74,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.06"
+    ],
+    "sources": [
+      "GAMEAIPRO",
+      "AIANDGAMES",
+      "REYNOLDS"
+    ],
+    "anchors": [
+      "OG-AI",
+      "OG-AUDIO"
+    ],
+    "concepts": [
+      "awareness",
+      "decay",
+      "hysteresis"
+    ],
+    "lab": "awareness",
+    "artifact": "نمودار شواهد و trace صدای تنها",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C07.08",
+    "module": "C07",
+    "title": "NPC Framework Capstone",
+    "title_fa": "نگهبان آزمایشی، همکاری و مسیر شکست",
+    "path": "curriculum/modules/C07/C07.08.md",
+    "solution": "curriculum/solutions/C07.08.md",
+    "study_min": 74,
+    "implementation_min": 113,
+    "prerequisites": [
+      "C07.07"
+    ],
+    "sources": [
+      "MILL-AI",
+      "GAMEAIPRO",
+      "REDBLOB",
+      "COLO"
+    ],
+    "anchors": [
+      "OG-AI",
+      "OG-NAV",
+      "OG-AS-CHARACTERS"
+    ],
+    "concepts": [
+      "blackboard",
+      "coordination-slot",
+      "fallback-path"
+    ],
+    "lab": "vision",
+    "artifact": "سه replay با دلیل و نمونهٔ هماهنگی",
+    "capstone": true,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.01",
+    "module": "C08",
+    "title": "Unit Selection and Tactical Projection",
+    "title_fa": "انتخاب واحد و فیلتر مالکیت",
+    "path": "curriculum/modules/C08/C08.01.md",
+    "solution": "curriculum/solutions/C08.01.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C04.08",
+      "C07.08"
+    ],
+    "sources": [
+      "GL-COORD",
+      "GAMEUI",
+      "XAG-INPUT"
+    ],
+    "anchors": [
+      "OG-AS-OBJECTS",
+      "OG-CAM-MATH"
+    ],
+    "concepts": [
+      "selection-rectangle",
+      "team-filter",
+      "projection"
+    ],
+    "lab": "selection",
+    "artifact": "چهار تست انتخاب و رابط ساده",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.02",
+    "module": "C08",
+    "title": "Command Queues and Ownership",
+    "title_fa": "صف order، append و جایگزینی",
+    "path": "curriculum/modules/C08/C08.02.md",
+    "solution": "curriculum/solutions/C08.02.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C08.01"
+    ],
+    "sources": [
+      "NY-CMD",
+      "NY-QUEUE"
+    ],
+    "anchors": [
+      "OG-AS-INPUT",
+      "OG-MESSAGE"
+    ],
+    "concepts": [
+      "order",
+      "order-queue",
+      "command-revision"
+    ],
+    "lab": "orders",
+    "artifact": "trace صف و تست completion دیررس",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.03",
+    "module": "C08",
+    "title": "Formations and Assignment",
+    "title_fa": "formation، slot و تبدیل local-world",
+    "path": "curriculum/modules/C08/C08.03.md",
+    "solution": "curriculum/solutions/C08.03.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C08.02"
+    ],
+    "sources": [
+      "FLOCK",
+      "REYNOLDS",
+      "REDBLOB-DIST"
+    ],
+    "anchors": [
+      "OG-LEVEL-DATA",
+      "OG-NAV"
+    ],
+    "concepts": [
+      "formation",
+      "slot-offset",
+      "assignment"
+    ],
+    "lab": "formation",
+    "artifact": "طرح formation و یک تست uniqueness",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.04",
+    "module": "C08",
+    "title": "Chokepoints and Group Flow",
+    "title_fa": "گلوگاه، حرکت گروه و influence",
+    "path": "curriculum/modules/C08/C08.04.md",
+    "solution": "curriculum/solutions/C08.04.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C08.03"
+    ],
+    "sources": [
+      "RECAST",
+      "REDBLOB-DIST",
+      "FLOCK"
+    ],
+    "anchors": [
+      "OG-NAV",
+      "OG-AI"
+    ],
+    "concepts": [
+      "chokepoint",
+      "influence-map",
+      "separation"
+    ],
+    "lab": "astar",
+    "artifact": "نقشهٔ عبور و جدول زمان‌بندی گروه",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.05",
+    "module": "C08",
+    "title": "Strategic Resource Feedback",
+    "title_fa": "منابع، هزینهٔ نگه‌داری و بازخورد",
+    "path": "curriculum/modules/C08/C08.05.md",
+    "solution": "curriculum/solutions/C08.05.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C08.04"
+    ],
+    "sources": [
+      "DORMANS",
+      "MACH",
+      "MDA"
+    ],
+    "anchors": [
+      "OG-CAMPAIGN"
+    ],
+    "concepts": [
+      "resource-stock",
+      "upkeep",
+      "feedback-loop"
+    ],
+    "lab": "economy",
+    "artifact": "نمودار منابع و test خرید ناموفق",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.06",
+    "module": "C08",
+    "title": "Multi-Agent Allocation and Tactical UI",
+    "title_fa": "تخصیص چند عامل و UI تاکتیکی",
+    "path": "curriculum/modules/C08/C08.06.md",
+    "solution": "curriculum/solutions/C08.06.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C08.05"
+    ],
+    "sources": [
+      "FLOCK",
+      "GAMEAIPRO",
+      "IIG",
+      "NNG"
+    ],
+    "anchors": [
+      "OG-AS-OBJECTS",
+      "OG-IMUI",
+      "OG-AI"
+    ],
+    "concepts": [
+      "assignment-bid",
+      "command-preview",
+      "feedback-cue"
+    ],
+    "lab": "utility",
+    "artifact": "mock رابط و log تخصیص",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C08.07",
+    "module": "C08",
+    "title": "Tactical Command Mode Capstone",
+    "title_fa": "تحویل mode فرمان تاکتیکی",
+    "path": "curriculum/modules/C08/C08.07.md",
+    "solution": "curriculum/solutions/C08.07.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C08.06"
+    ],
+    "sources": [
+      "NY-CMD",
+      "RECAST",
+      "XAG-INPUT",
+      "NNG"
+    ],
+    "anchors": [
+      "OG-AS-INPUT",
+      "OG-AS-CAMERA",
+      "OG-IMUI",
+      "OG-NAV"
+    ],
+    "concepts": [
+      "tactical-mode",
+      "confirmation-boundary",
+      "mode-integrity"
+    ],
+    "lab": "orders",
+    "artifact": "replay سه واحد و snapshot mode",
+    "capstone": true,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.01",
+    "module": "C09",
+    "title": "Levels, Metrics and Encounters",
+    "title_fa": "مقیاس فضا، graybox و encounter",
+    "path": "curriculum/modules/C09/C09.01.md",
+    "solution": "curriculum/solutions/C09.01.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C03.10",
+      "C06.09"
+    ],
+    "sources": [
+      "LEVELBOOK",
+      "LEVEL-BLOCK",
+      "TOTTEN",
+      "HCI-NORMAN"
+    ],
+    "anchors": [
+      "OG-LEVEL-XML",
+      "OG-LEVEL-DATA",
+      "OG-NAV"
+    ],
+    "concepts": [
+      "level-metrics",
+      "encounter",
+      "affordance"
+    ],
+    "lab": "asset-graph",
+    "artifact": "graybox و croquis مسیرهای اصلی",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.02",
+    "module": "C09",
+    "title": "Composition, Color and Value",
+    "title_fa": "ترکیب‌بندی، value و landmark",
+    "path": "curriculum/modules/C09/C09.02.md",
+    "solution": "curriculum/solutions/C09.02.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.01"
+    ],
+    "sources": [
+      "GURNEY",
+      "FRAMEINK",
+      "BUCCI",
+      "LEVEL-LIGHT",
+      "WCAG"
+    ],
+    "anchors": [
+      "OG-SCENE-DRAW"
+    ],
+    "concepts": [
+      "value-grouping",
+      "landmark",
+      "contrast"
+    ],
+    "lab": "contrast",
+    "artifact": "سه thumbnail و جدول رنگ/شکل",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.03",
+    "module": "C09",
+    "title": "Terrain, Island Meshes and Collision",
+    "title_fa": "ساخت جزیرهٔ شناور، هندسه و collision",
+    "path": "curriculum/modules/C09/C09.03.md",
+    "solution": "curriculum/solutions/C09.03.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.02"
+    ],
+    "sources": [
+      "LEVEL-BLOCK",
+      "BLEND-OBJ",
+      "ISO-OBJ"
+    ],
+    "anchors": [
+      "OG-LEVEL-DATA",
+      "OG-OBJECT",
+      "OG-ENV"
+    ],
+    "concepts": [
+      "terrain",
+      "env-object",
+      "collision-mesh"
+    ],
+    "lab": "transform",
+    "artifact": "مدل اصیل یگانه و سه تست transform",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.04",
+    "module": "C09",
+    "title": "Materials, Normal Maps and GLSL",
+    "title_fa": "نور پخشی، normal map و GLSL",
+    "path": "curriculum/modules/C09/C09.04.md",
+    "solution": "curriculum/solutions/C09.04.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.03"
+    ],
+    "sources": [
+      "KHR-GLSL",
+      "GL-NORMAL",
+      "GL-PBR",
+      "SHADERS"
+    ],
+    "anchors": [
+      "OG-DRAW",
+      "OG-ENV-LOAD",
+      "OG-OBJECT"
+    ],
+    "concepts": [
+      "lambert",
+      "normal-map",
+      "shader-stage"
+    ],
+    "lab": "lambert",
+    "artifact": "آزمایش نور با ۳ زاویه و shader note",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.05",
+    "module": "C09",
+    "title": "Sky, Clouds and Exponential Fog",
+    "title_fa": "آسمان، ابر و عمق جوی",
+    "path": "curriculum/modules/C09/C09.05.md",
+    "solution": "curriculum/solutions/C09.05.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.04"
+    ],
+    "sources": [
+      "IQ",
+      "SCRATCHAPIXEL",
+      "GURNEY",
+      "BOS-NOISE"
+    ],
+    "anchors": [
+      "OG-LEVEL-DATA",
+      "OG-SCENE-DRAW"
+    ],
+    "concepts": [
+      "transmittance",
+      "fog-density",
+      "sky-dome"
+    ],
+    "lab": "fog",
+    "artifact": "رنگ سه فاصله و چک seam",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.06",
+    "module": "C09",
+    "title": "VFX, Texture Footprints and Materials",
+    "title_fa": "افکت، چرخهٔ lifetime و مصرف حافظه",
+    "path": "curriculum/modules/C09/C09.06.md",
+    "solution": "curriculum/solutions/C09.06.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.05"
+    ],
+    "sources": [
+      "BOS-SHAPE",
+      "NY-POOL",
+      "XAG-FLASH",
+      "PNG"
+    ],
+    "anchors": [
+      "OG-DRAW",
+      "OG-ASSET-SYNC"
+    ],
+    "concepts": [
+      "particle-lifetime",
+      "effect-budget",
+      "texture-footprint"
+    ],
+    "lab": "assets-memory",
+    "artifact": "برگهٔ VFX و بودجهٔ memory",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.07",
+    "module": "C09",
+    "title": "View Frustum and Conservative Culling",
+    "title_fa": "frustum و حذف محافظه‌کارانه",
+    "path": "curriculum/modules/C09/C09.07.md",
+    "solution": "curriculum/solutions/C09.07.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.06"
+    ],
+    "sources": [
+      "GL-FRUSTUM",
+      "RTCD",
+      "GL-COORD"
+    ],
+    "anchors": [
+      "OG-SCENE-DRAW",
+      "OG-CAM-MATH"
+    ],
+    "concepts": [
+      "frustum",
+      "bounding-sphere",
+      "culling"
+    ],
+    "lab": "visibility",
+    "artifact": "سه تست culling و نمودار bounds",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.08",
+    "module": "C09",
+    "title": "LOD and Hysteresis",
+    "title_fa": "LOD، فاصله و جلوگیری از popping",
+    "path": "curriculum/modules/C09/C09.08.md",
+    "solution": "curriculum/solutions/C09.08.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.07"
+    ],
+    "sources": [
+      "GL-FRUSTUM",
+      "LEVELBOOK",
+      "PRESENTMON"
+    ],
+    "anchors": [
+      "OG-SCENE-DRAW",
+      "OG-ASSET"
+    ],
+    "concepts": [
+      "lod",
+      "hysteresis",
+      "screen-error"
+    ],
+    "lab": "lod",
+    "artifact": "سه mesh/سطح و trace hysteresis",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.09",
+    "module": "C09",
+    "title": "Instancing, Draw Calls and Scene Budgets",
+    "title_fa": "instancing، هزینهٔ pass و بودجهٔ سطح",
+    "path": "curriculum/modules/C09/C09.09.md",
+    "solution": "curriculum/solutions/C09.09.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.08"
+    ],
+    "sources": [
+      "GL-INST",
+      "RENDERDOC",
+      "TRACY",
+      "PRESENTMON"
+    ],
+    "anchors": [
+      "OG-DRAW",
+      "OG-SCENE-DRAW"
+    ],
+    "concepts": [
+      "instancing",
+      "draw-call",
+      "frame-budget"
+    ],
+    "lab": "frame-budget",
+    "artifact": "برگهٔ بودجه و آزمون پایدارترین دوربین",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C09.10",
+    "module": "C09",
+    "title": "Floating Island Environment Capstone",
+    "title_fa": "تحویل جزیره، ابر، سکو و خوانایی",
+    "path": "curriculum/modules/C09/C09.10.md",
+    "solution": "curriculum/solutions/C09.10.md",
+    "study_min": 72,
+    "implementation_min": 108,
+    "prerequisites": [
+      "C09.09"
+    ],
+    "sources": [
+      "LEVELBOOK",
+      "LEVEL-TEST",
+      "BLEND-OBJ",
+      "GL-FRUSTUM"
+    ],
+    "anchors": [
+      "OG-LEVEL-XML",
+      "OG-LEVEL-DATA",
+      "OG-ENV-LOAD"
+    ],
+    "concepts": [
+      "asset-budget",
+      "procedural-art",
+      "environment-slice"
+    ],
+    "lab": "asset-graph",
+    "artifact": "بستهٔ world و ماتریس شواهد",
+    "capstone": true,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.01",
+    "module": "C10",
+    "title": "Agency and Interactive Narrative",
+    "title_fa": "agency، انتخاب و پیامد داستان",
+    "path": "curriculum/modules/C10/C10.01.md",
+    "solution": "curriculum/solutions/C10.01.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C01.08",
+      "C08.07",
+      "C09.10"
+    ],
+    "sources": [
+      "INK",
+      "SCHELL",
+      "ISVG"
+    ],
+    "anchors": [
+      "OG-CAMPAIGN",
+      "OG-MESSAGE"
+    ],
+    "concepts": [
+      "agency",
+      "choice-consequence",
+      "terminal-node"
+    ],
+    "lab": "story-graph",
+    "artifact": "گراف دو پایان و یک تست dead end",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.02",
+    "module": "C10",
+    "title": "Worldbuilding, Factions and Stakes",
+    "title_fa": "جهان، دو جناح و هزینهٔ انتخاب",
+    "path": "curriculum/modules/C10/C10.02.md",
+    "solution": "curriculum/solutions/C10.02.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C10.01"
+    ],
+    "sources": [
+      "SANDERSON",
+      "SANDERSON-25",
+      "TRUBY"
+    ],
+    "anchors": [
+      "OG-CAMPAIGN"
+    ],
+    "concepts": [
+      "faction",
+      "stakes",
+      "world-rule"
+    ],
+    "lab": "mission",
+    "artifact": "جدول جناح/منبع/انتخاب و دو نامه",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.03",
+    "module": "C10",
+    "title": "Dialogue, Branching and Scene Beats",
+    "title_fa": "شاخهٔ گفتگو، beat و بن‌بست",
+    "path": "curriculum/modules/C10/C10.03.md",
+    "solution": "curriculum/solutions/C10.03.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C10.02"
+    ],
+    "sources": [
+      "INK",
+      "TWINE",
+      "MCKEE",
+      "TOOLBOX"
+    ],
+    "anchors": [
+      "OG-IMUI",
+      "OG-MESSAGE",
+      "OG-CAMPAIGN"
+    ],
+    "concepts": [
+      "dialogue-node",
+      "beat",
+      "merge-node"
+    ],
+    "lab": "story-graph",
+    "artifact": "دیالوگ، گراف و مسیر رفع leave",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.04",
+    "module": "C10",
+    "title": "Quests, Idempotency and Save State",
+    "title_fa": "مأموریت، رویداد تکراری و ذخیره",
+    "path": "curriculum/modules/C10/C10.04.md",
+    "solution": "curriculum/solutions/C10.04.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C10.03"
+    ],
+    "sources": [
+      "NY-QUEUE",
+      "INK",
+      "JSONSCHEMA"
+    ],
+    "anchors": [
+      "OG-CAMPAIGN",
+      "OG-MESSAGE",
+      "OG-HOOK"
+    ],
+    "concepts": [
+      "quest-flag",
+      "idempotency",
+      "save-schema"
+    ],
+    "lab": "mission",
+    "artifact": "سه snapshot، replay و قرارداد idempotency",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.05",
+    "module": "C10",
+    "title": "Environmental Storytelling and Staging",
+    "title_fa": "روایت محیطی، نشانه و قاب",
+    "path": "curriculum/modules/C10/C10.05.md",
+    "solution": "curriculum/solutions/C10.05.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C10.04"
+    ],
+    "sources": [
+      "FRAMEINK",
+      "LEVEL-LIGHT",
+      "TOTTEN"
+    ],
+    "anchors": [
+      "OG-CAM-MATH",
+      "OG-LEVEL-DATA"
+    ],
+    "concepts": [
+      "environmental-story",
+      "staging",
+      "diegetic-cue"
+    ],
+    "lab": "vision",
+    "artifact": "staging map و حدس مشاهده‌شده",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.06",
+    "module": "C10",
+    "title": "Progression and Campaign Scripting",
+    "title_fa": "پیشرفت، پرچم و مجوز فصل بعد",
+    "path": "curriculum/modules/C10/C10.06.md",
+    "solution": "curriculum/solutions/C10.06.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C10.05"
+    ],
+    "sources": [
+      "OG-CAMPAIGN",
+      "INK",
+      "NY-STATE"
+    ],
+    "anchors": [
+      "OG-CAMPAIGN",
+      "OG-MOD-LEVEL",
+      "OG-HOOK"
+    ],
+    "concepts": [
+      "progression",
+      "checkpoint",
+      "soft-lock"
+    ],
+    "lab": "mission",
+    "artifact": "state progression و دو آزمون save",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C10.07",
+    "module": "C10",
+    "title": "First Story Mission Capstone",
+    "title_fa": "تحویل مأموریت اول White Rim",
+    "path": "curriculum/modules/C10/C10.07.md",
+    "solution": "curriculum/solutions/C10.07.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C10.06"
+    ],
+    "sources": [
+      "INK",
+      "TOOLBOX",
+      "LEVEL-TEST"
+    ],
+    "anchors": [
+      "OG-HOOK",
+      "OG-CAMPAIGN",
+      "OG-MESSAGE"
+    ],
+    "concepts": [
+      "mission-contract",
+      "branch-coverage",
+      "repeatable-save"
+    ],
+    "lab": "mission",
+    "artifact": "گراف مأموریت، دو playthrough و پاسخ test",
+    "capstone": true,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.01",
+    "module": "C11",
+    "title": "Game Feel and End-to-End Responsiveness",
+    "title_fa": "حس بازی و زمان از ورودی تا cue",
+    "path": "curriculum/modules/C11/C11.01.md",
+    "solution": "curriculum/solutions/C11.01.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C05.10",
+      "C09.10",
+      "C10.07"
+    ],
+    "sources": [
+      "SWINK",
+      "PRESENTMON",
+      "SAKURAI"
+    ],
+    "anchors": [
+      "OG-POLL",
+      "OG-PLAY-TICK",
+      "OG-DRAW"
+    ],
+    "concepts": [
+      "response-latency",
+      "feedback-cue",
+      "input-to-photon"
+    ],
+    "lab": "feedback",
+    "artifact": "دو trace بازخورد و تعریف latency",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.02",
+    "module": "C11",
+    "title": "Hit-Stop, Shake and Reduced Motion",
+    "title_fa": "hitstop، camera shake و حالت motion کم",
+    "path": "curriculum/modules/C11/C11.02.md",
+    "solution": "curriculum/solutions/C11.02.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C11.01"
+    ],
+    "sources": [
+      "SWINK",
+      "SAKURAI",
+      "XAG-FLASH"
+    ],
+    "anchors": [
+      "OG-PAUSED-TICK",
+      "OG-AS-CLOCK",
+      "OG-LEVEL-UPDATE"
+    ],
+    "concepts": [
+      "hitstop",
+      "camera-shake",
+      "reduced-motion"
+    ],
+    "lab": "frames",
+    "artifact": "جدول تنظیمات motion و replay cue",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.03",
+    "module": "C11",
+    "title": "HUD, Accessibility and Contrast",
+    "title_fa": "HUD، خوانایی و کنتراست دسترس‌پذیر",
+    "path": "curriculum/modules/C11/C11.03.md",
+    "solution": "curriculum/solutions/C11.03.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C11.02"
+    ],
+    "sources": [
+      "ACCESS",
+      "WCAG",
+      "GAMEUI",
+      "NNG"
+    ],
+    "anchors": [
+      "OG-IMUI",
+      "OG-AS-DEBUG",
+      "OG-LEVEL-DRAW"
+    ],
+    "concepts": [
+      "hud",
+      "relative-luminance",
+      "redundant-cue"
+    ],
+    "lab": "contrast",
+    "artifact": "ماتریس cue رنگ/شکل/متن و دو تم",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.04",
+    "module": "C11",
+    "title": "Menus, Focus and Remapping",
+    "title_fa": "منو، focus و remap ورودی",
+    "path": "curriculum/modules/C11/C11.04.md",
+    "solution": "curriculum/solutions/C11.04.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C11.03"
+    ],
+    "sources": [
+      "XAG-INPUT",
+      "ACCESS",
+      "NNG"
+    ],
+    "anchors": [
+      "OG-AS-INPUT",
+      "OG-IMUI",
+      "OG-LEVEL-DRAW"
+    ],
+    "concepts": [
+      "focus",
+      "remapping",
+      "focus-trap"
+    ],
+    "lab": "commands",
+    "artifact": "دو navigation flow و تست return focus",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.05",
+    "module": "C11",
+    "title": "Interactive Audio, Attenuation and Captions",
+    "title_fa": "صدای تعاملی، تضعیف و caption",
+    "path": "curriculum/modules/C11/C11.05.md",
+    "solution": "curriculum/solutions/C11.05.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C11.04"
+    ],
+    "sources": [
+      "OPENAL",
+      "WWISE",
+      "FMOD",
+      "XAG-CAPTIONS",
+      "SONNISS"
+    ],
+    "anchors": [
+      "OG-AUDIO",
+      "OG-MESSAGE"
+    ],
+    "concepts": [
+      "attenuation",
+      "ducking",
+      "caption"
+    ],
+    "lab": "audio",
+    "artifact": "جدول cue و نمونهٔ صوت/متن",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.06",
+    "module": "C11",
+    "title": "Usability Tests and Evidence",
+    "title_fa": "مشاهدهٔ بازیکن، موفقیت و خطای task",
+    "path": "curriculum/modules/C11/C11.06.md",
+    "solution": "curriculum/solutions/C11.06.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C11.05"
+    ],
+    "sources": [
+      "NNG-TEST",
+      "LEVEL-TEST",
+      "ROEDIGER"
+    ],
+    "anchors": [
+      "OG-LOG-PATH"
+    ],
+    "concepts": [
+      "playtest",
+      "task-success",
+      "research-bias"
+    ],
+    "lab": "playtest",
+    "artifact": "پروتکل جلسه، raw fixture و برآورد",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C11.07",
+    "module": "C11",
+    "title": "Integrated Experience Layer Capstone",
+    "title_fa": "تحویل لایهٔ تجربه و بازخورد",
+    "path": "curriculum/modules/C11/C11.07.md",
+    "solution": "curriculum/solutions/C11.07.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C11.06"
+    ],
+    "sources": [
+      "ACCESS",
+      "SWINK",
+      "XAG-CAPTIONS",
+      "LEVEL-TEST"
+    ],
+    "anchors": [
+      "OG-IMUI",
+      "OG-AUDIO",
+      "OG-LEVEL-DRAW",
+      "OG-AS-DEBUG"
+    ],
+    "concepts": [
+      "experience-layer",
+      "accessibility-matrix",
+      "cue-contract"
+    ],
+    "lab": "acceptance",
+    "artifact": "بستهٔ UX، دو تنظیم دسترسی و capture",
+    "capstone": true,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.01",
+    "module": "C12",
+    "title": "Production, Scope and Vertical Slices",
+    "title_fa": "تولید، scope و مسیر بحرانی",
+    "path": "curriculum/modules/C12/C12.01.md",
+    "solution": "curriculum/solutions/C12.01.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C02.10",
+      "C11.07"
+    ],
+    "sources": [
+      "KEITH",
+      "CHANDLER",
+      "SCHREIER",
+      "PD-SIZING"
+    ],
+    "anchors": [
+      "OG-BUILD",
+      "OG-LEVEL-DATA"
+    ],
+    "concepts": [
+      "scope",
+      "critical-path",
+      "milestone"
+    ],
+    "lab": "work-estimate",
+    "artifact": "برآورد و دو سناریوی مسیر بحرانی",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.02",
+    "module": "C12",
+    "title": "Backlog, Risks and Definition of Done",
+    "title_fa": "backlog، وابستگی و تعریف done",
+    "path": "curriculum/modules/C12/C12.02.md",
+    "solution": "curriculum/solutions/C12.02.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C12.01"
+    ],
+    "sources": [
+      "KEITH",
+      "PD-SIZING",
+      "GDDEV"
+    ],
+    "anchors": [
+      "OG-AS-LEVEL-DOC",
+      "OG-MOD-DISCOVER"
+    ],
+    "concepts": [
+      "backlog",
+      "risk-register",
+      "definition-of-done"
+    ],
+    "lab": "acceptance",
+    "artifact": "سه کارت backlog و risk matrix",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.03",
+    "module": "C12",
+    "title": "Git, Build Engineering and Safe Packaging",
+    "title_fa": "Git، مسیرهای ساخت و بسته‌بندی امن",
+    "path": "curriculum/modules/C12/C12.03.md",
+    "solution": "curriculum/solutions/C12.03.md",
+    "study_min": 68,
+    "implementation_min": 104,
+    "prerequisites": [
+      "C12.02"
+    ],
+    "sources": [
+      "GIT",
+      "GIT-BUNDLE",
+      "PS-IO",
+      "OG-COMPILE"
+    ],
+    "anchors": [
+      "OG-WRITE",
+      "OG-BUILD",
+      "OG-MOD-DISCOVER"
+    ],
+    "concepts": [
+      "reproducible-build",
+      "bundle",
+      "checksum"
+    ],
+    "lab": "package-path",
+    "artifact": "manifest hash و گزارش unpack",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.04",
+    "module": "C12",
+    "title": "Continuous Validation and Regression Triage",
+    "title_fa": "CI، schema و مدیریت شکست",
+    "path": "curriculum/modules/C12/C12.04.md",
+    "solution": "curriculum/solutions/C12.04.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C12.03"
+    ],
+    "sources": [
+      "GHACT",
+      "GH-WORK",
+      "JSONSCHEMA",
+      "PY-TEST"
+    ],
+    "anchors": [
+      "OG-BUILD",
+      "OG-LEVEL-XML",
+      "OG-AS-LEVEL-DOC"
+    ],
+    "concepts": [
+      "ci",
+      "schema",
+      "regression-triage"
+    ],
+    "lab": "assertions",
+    "artifact": "report CI و مورد cycle کنترل‌شده",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.05",
+    "module": "C12",
+    "title": "CPU, GPU, Memory and Benchmark Discipline",
+    "title_fa": "بودجهٔ CPU/GPU، حافظه و روش benchmark",
+    "path": "curriculum/modules/C12/C12.05.md",
+    "solution": "curriculum/solutions/C12.05.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C12.04"
+    ],
+    "sources": [
+      "RENDERDOC",
+      "TRACY",
+      "PRESENTMON",
+      "PERCENTILE"
+    ],
+    "anchors": [
+      "OG-DRAW",
+      "OG-AS-CLOCK",
+      "OG-ASSET"
+    ],
+    "concepts": [
+      "bottleneck",
+      "present-time",
+      "p95"
+    ],
+    "lab": "frame-budget",
+    "artifact": "پروتکل اندازه‌گیری و baseline جدول",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.06",
+    "module": "C12",
+    "title": "QA, Licensing and Distribution Boundaries",
+    "title_fa": "QA، حقوق دارایی و محدودهٔ توزیع",
+    "path": "curriculum/modules/C12/C12.06.md",
+    "solution": "curriculum/solutions/C12.06.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C12.05"
+    ],
+    "sources": [
+      "OG-REPO",
+      "STEAMWORKS",
+      "SONNISS",
+      "FREE-SOUND"
+    ],
+    "anchors": [
+      "OG-MOD-DISCOVER",
+      "OG-BUILD"
+    ],
+    "concepts": [
+      "license-provenance",
+      "release-blocker",
+      "distribution-scope"
+    ],
+    "lab": "acceptance",
+    "artifact": "دفتر asset provenance و QA matrix",
+    "capstone": false,
+    "verification": "offline_fixture_and_static_evidence"
+  },
+  {
+    "id": "C12.07",
+    "module": "C12",
+    "title": "Tested Packaged Vertical Slice Capstone",
+    "title_fa": "تحویل vertical slice بسته‌بندی‌شده و تست‌شده",
+    "path": "curriculum/modules/C12/C12.07.md",
+    "solution": "curriculum/solutions/C12.07.md",
+    "study_min": 68,
+    "implementation_min": 103,
+    "prerequisites": [
+      "C12.06"
+    ],
+    "sources": [
+      "GIT-FSCK",
+      "GIT-BUNDLE",
+      "LEVEL-TEST",
+      "GHACT"
+    ],
+    "anchors": [
+      "OG-BUILD",
+      "OG-MOD-LEVEL",
+      "OG-LEVEL-UPDATE"
+    ],
+    "concepts": [
+      "handover",
+      "validation-scope",
+      "release-candidate"
+    ],
+    "lab": "acceptance",
+    "artifact": "بستهٔ خصوصی و پروندهٔ validation سرتاسری",
+    "capstone": true,
+    "verification": "offline_fixture_and_static_evidence"
   }
 ]

@@ -331,6 +331,282 @@
       "completed_at": null,
       "evidence": [],
       "next_review": null
+    },
+    "C07.01": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.02": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.03": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.04": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.05": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.06": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.07": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C07.08": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.01": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.02": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.03": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.04": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.05": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.06": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C08.07": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.01": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.02": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.03": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.04": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.05": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.06": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.07": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.08": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.09": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C09.10": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.01": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.02": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.03": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.04": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.05": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.06": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C10.07": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.01": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.02": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.03": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.04": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.05": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.06": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C11.07": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.01": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.02": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.03": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.04": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.05": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.06": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
+    },
+    "C12.07": {
+      "mastery": null,
+      "completed_at": null,
+      "evidence": [],
+      "next_review": null
     }
   }
 }

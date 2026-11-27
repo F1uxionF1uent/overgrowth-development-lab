@@ -1626,5 +1626,1470 @@
       ],
       "clamped": true
     }
+  },
+  "C07.01": {
+    "lab": "drill",
+    "input": {
+      "events": [
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    "expect": {
+      "trace": [
+        "a",
+        "lost",
+        "lost",
+        "ready"
+      ],
+      "terminal": "ready"
+    }
+  },
+  "C07.02": {
+    "lab": "behaviour",
+    "input": {
+      "mode": "sequence",
+      "children": [
+        [
+          "heard",
+          "success"
+        ],
+        [
+          "path",
+          "running"
+        ],
+        [
+          "inspect",
+          "success"
+        ]
+      ]
+    },
+    "expect": {
+      "result": "running",
+      "visited": [
+        "heard",
+        "path"
+      ]
+    }
+  },
+  "C07.03": {
+    "lab": "utility",
+    "input": {
+      "weights": [
+        0.6,
+        0.4
+      ],
+      "options": {
+        "investigate": [
+          1,
+          0
+        ],
+        "wait": [
+          0.7,
+          0.3
+        ]
+      },
+      "previous": "wait",
+      "margin": 0.1
+    },
+    "expect": {
+      "scores": {
+        "investigate": 0.6,
+        "wait": 0.54
+      },
+      "action": "wait"
+    }
+  },
+  "C07.04": {
+    "lab": "steering",
+    "input": {
+      "position": [
+        0,
+        0
+      ],
+      "velocity": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "max_speed": 4,
+      "slow_radius": 2,
+      "acceleration": 2,
+      "dt": 0.5
+    },
+    "expect": {
+      "velocity": [
+        1.0,
+        0.0
+      ],
+      "position": [
+        0.5,
+        0.0
+      ]
+    }
+  },
+  "C07.05": {
+    "lab": "astar",
+    "input": {
+      "size": [
+        4,
+        3
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "blocked": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "expect": {
+      "cost": 5
+    }
+  },
+  "C07.06": {
+    "lab": "vision",
+    "input": {
+      "observer": [
+        0,
+        0
+      ],
+      "facing": [
+        1,
+        0
+      ],
+      "target": [
+        2,
+        3
+      ],
+      "fov": 90,
+      "radius": 6,
+      "occluders": []
+    },
+    "expect": {
+      "visible": false,
+      "reason": "angle"
+    }
+  },
+  "C07.07": {
+    "lab": "awareness",
+    "input": {
+      "samples": [
+        [
+          0.5,
+          1,
+          0
+        ],
+        [
+          0.5,
+          0,
+          0.75
+        ],
+        [
+          0.5,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0,
+          0
+        ]
+      ],
+      "rise": 0.8,
+      "fall": 0.4,
+      "on": 0.6,
+      "off": 0.3
+    },
+    "expect": {
+      "trace": [
+        [
+          0.4,
+          "observe"
+        ],
+        [
+          0.65,
+          "alert"
+        ],
+        [
+          0.45,
+          "alert"
+        ],
+        [
+          0.25,
+          "observe"
+        ]
+      ]
+    }
+  },
+  "C07.08": {
+    "lab": "vision",
+    "input": {
+      "observer": [
+        1,
+        1
+      ],
+      "facing": [
+        1,
+        0
+      ],
+      "target": [
+        4,
+        2
+      ],
+      "fov": 90,
+      "radius": 5,
+      "occluders": []
+    },
+    "expect": {
+      "visible": true,
+      "reason": "line-of-sight"
+    }
+  },
+  "C08.01": {
+    "lab": "selection",
+    "input": {
+      "entities": [
+        [
+          "a",
+          1,
+          3,
+          "us"
+        ],
+        [
+          "b",
+          3,
+          1,
+          "us"
+        ],
+        [
+          "c",
+          2,
+          2,
+          "other"
+        ],
+        [
+          "d",
+          4,
+          4,
+          "us"
+        ]
+      ],
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        3,
+        3
+      ],
+      "team": "us"
+    },
+    "expect": {
+      "selected": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  "C08.02": {
+    "lab": "orders",
+    "input": {
+      "initial": [
+        "hold"
+      ],
+      "incoming": [
+        [
+          "walk:A",
+          true
+        ],
+        [
+          "guard:B",
+          false
+        ],
+        [
+          "walk:C",
+          true
+        ]
+      ]
+    },
+    "expect": {
+      "queue": [
+        "guard:B",
+        "walk:C"
+      ],
+      "next": "guard:B"
+    }
+  },
+  "C08.03": {
+    "lab": "formation",
+    "input": {
+      "centre": [
+        10,
+        4
+      ],
+      "heading": 90,
+      "local": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "expect": {
+      "slots": [
+        [
+          10.0,
+          3.0
+        ],
+        [
+          10.0,
+          4.0
+        ],
+        [
+          10.0,
+          5.0
+        ]
+      ]
+    }
+  },
+  "C08.04": {
+    "lab": "astar",
+    "input": {
+      "size": [
+        5,
+        3
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "blocked": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "expect": {
+      "cost": 4
+    }
+  },
+  "C08.05": {
+    "lab": "economy",
+    "input": {
+      "resources": 5,
+      "turns": [
+        [
+          6,
+          1,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          3,
+          0,
+          6
+        ]
+      ],
+      "cap": 8
+    },
+    "expect": {
+      "trace": [
+        5,
+        4,
+        1,
+        4
+      ],
+      "purchased": [
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  "C08.06": {
+    "lab": "utility",
+    "input": {
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "options": {
+        "cover": [
+          0.9,
+          0.7
+        ],
+        "advance": [
+          0.6,
+          0.4
+        ]
+      },
+      "previous": null,
+      "margin": 0
+    },
+    "expect": {
+      "scores": {
+        "cover": 0.8,
+        "advance": 0.5
+      },
+      "action": "cover"
+    }
+  },
+  "C08.07": {
+    "lab": "orders",
+    "input": {
+      "initial": [],
+      "incoming": [
+        [
+          "formation:C",
+          true
+        ],
+        [
+          "hold",
+          true
+        ],
+        [
+          "retreat:B",
+          false
+        ]
+      ]
+    },
+    "expect": {
+      "queue": [
+        "retreat:B"
+      ],
+      "next": "retreat:B"
+    }
+  },
+  "C09.01": {
+    "lab": "asset-graph",
+    "input": {
+      "root": "spawn",
+      "edges": [
+        [
+          "spawn",
+          "route"
+        ],
+        [
+          "route",
+          "gate"
+        ],
+        [
+          "route",
+          "recovery"
+        ]
+      ],
+      "available": [
+        "spawn",
+        "route",
+        "gate"
+      ]
+    },
+    "expect": {
+      "missing": [
+        "recovery"
+      ]
+    }
+  },
+  "C09.02": {
+    "lab": "contrast",
+    "input": {
+      "first": [
+        240,
+        240,
+        240
+      ],
+      "second": [
+        24,
+        30,
+        42
+      ]
+    },
+    "expect": {
+      "passes_4_5": true
+    }
+  },
+  "C09.03": {
+    "lab": "transform",
+    "input": {
+      "point": [
+        2,
+        1,
+        0
+      ],
+      "scale": [
+        0.5,
+        2,
+        1
+      ],
+      "radians": 0,
+      "offset": [
+        10,
+        -1,
+        3
+      ]
+    },
+    "expect": {
+      "point": [
+        11.0,
+        1.0,
+        3.0
+      ]
+    }
+  },
+  "C09.04": {
+    "lab": "lambert",
+    "input": {
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "light": [
+        0,
+        0.6,
+        0.8
+      ],
+      "albedo": [
+        0.7,
+        0.5,
+        0.3
+      ],
+      "ambient": 0.1
+    },
+    "expect": {
+      "lambert": 0.6,
+      "color": [
+        0.49,
+        0.35,
+        0.21
+      ]
+    }
+  },
+  "C09.05": {
+    "lab": "fog",
+    "input": {
+      "color": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "haze": [
+        0.6,
+        0.7,
+        0.8
+      ],
+      "density": 0.06931471805599453,
+      "distance": 10
+    },
+    "expect": {
+      "transmittance": 0.5,
+      "color": [
+        0.4,
+        0.55,
+        0.7
+      ]
+    }
+  },
+  "C09.06": {
+    "lab": "assets-memory",
+    "input": {
+      "images": [
+        [
+          64,
+          64,
+          4,
+          true
+        ],
+        [
+          8,
+          8,
+          4,
+          false
+        ]
+      ]
+    },
+    "expect": {
+      "bytes": 22100
+    }
+  },
+  "C09.07": {
+    "lab": "visibility",
+    "input": {
+      "planes": [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "centre": [
+        -3,
+        0,
+        0
+      ],
+      "radius": 1
+    },
+    "expect": {
+      "rejected_by": [
+        0
+      ],
+      "visible": false
+    }
+  },
+  "C09.08": {
+    "lab": "lod",
+    "input": {
+      "distances": [
+        5,
+        11,
+        13,
+        9,
+        7,
+        42,
+        29,
+        27,
+        10
+      ],
+      "near_limit": 10,
+      "far_limit": 30,
+      "margin": 2
+    },
+    "expect": {
+      "levels": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  "C09.09": {
+    "lab": "frame-budget",
+    "input": {
+      "samples": [
+        12,
+        13,
+        16,
+        18,
+        11,
+        11,
+        14,
+        12
+      ],
+      "budget": 16.67
+    },
+    "expect": {
+      "p50_ms": 12.5,
+      "p95_ms": 18,
+      "outliers": 1,
+      "pass": false
+    }
+  },
+  "C09.10": {
+    "lab": "asset-graph",
+    "input": {
+      "root": "island",
+      "edges": [
+        [
+          "island",
+          "mesh"
+        ],
+        [
+          "island",
+          "sky"
+        ],
+        [
+          "mesh",
+          "albedo"
+        ],
+        [
+          "mesh",
+          "normal"
+        ]
+      ],
+      "available": [
+        "island",
+        "mesh",
+        "sky",
+        "albedo",
+        "normal"
+      ]
+    },
+    "expect": {
+      "closure": [
+        "albedo",
+        "island",
+        "mesh",
+        "normal",
+        "sky"
+      ],
+      "missing": []
+    }
+  },
+  "C10.01": {
+    "lab": "story-graph",
+    "input": {
+      "start": "brief",
+      "links": {
+        "brief": [
+          "gate"
+        ],
+        "gate": [
+          "deliver",
+          "reroute"
+        ],
+        "lost-scene": [
+          "reroute"
+        ]
+      },
+      "terminals": [
+        "deliver",
+        "reroute"
+      ]
+    },
+    "expect": {
+      "unreachable": [
+        "lost-scene"
+      ],
+      "dead_ends": [],
+      "endings": [
+        "deliver",
+        "reroute"
+      ]
+    }
+  },
+  "C10.02": {
+    "lab": "mission",
+    "input": {
+      "events": [
+        [
+          "pledge-guard",
+          [
+            "briefed"
+          ],
+          [
+            "guard"
+          ],
+          [
+            "guild"
+          ]
+        ],
+        [
+          "pledge-guild",
+          [
+            "briefed"
+          ],
+          [
+            "guild"
+          ],
+          [
+            "guard"
+          ]
+        ]
+      ],
+      "flags": [
+        "briefed"
+      ]
+    },
+    "expect": {
+      "flags": [
+        "briefed",
+        "guild"
+      ],
+      "accepted": [
+        "pledge-guard",
+        "pledge-guild"
+      ]
+    }
+  },
+  "C10.03": {
+    "lab": "story-graph",
+    "input": {
+      "start": "hello",
+      "links": {
+        "hello": [
+          "ask",
+          "accept",
+          "leave"
+        ],
+        "ask": [
+          "hello"
+        ],
+        "accept": [
+          "handoff"
+        ]
+      },
+      "terminals": [
+        "handoff"
+      ]
+    },
+    "expect": {
+      "dead_ends": [
+        "leave"
+      ],
+      "endings": [
+        "handoff"
+      ]
+    }
+  },
+  "C10.04": {
+    "lab": "mission",
+    "input": {
+      "events": [
+        [
+          "drop",
+          [
+            "token"
+          ],
+          [
+            "delivered"
+          ],
+          [
+            "token"
+          ]
+        ],
+        [
+          "pickup",
+          [],
+          [
+            "token"
+          ],
+          []
+        ],
+        [
+          "drop",
+          [
+            "token"
+          ],
+          [
+            "delivered"
+          ],
+          [
+            "token"
+          ]
+        ],
+        [
+          "drop",
+          [
+            "token"
+          ],
+          [
+            "delivered"
+          ],
+          [
+            "token"
+          ]
+        ]
+      ]
+    },
+    "expect": {
+      "flags": [
+        "delivered"
+      ],
+      "accepted": [
+        "pickup",
+        "drop"
+      ]
+    }
+  },
+  "C10.05": {
+    "lab": "vision",
+    "input": {
+      "observer": [
+        0,
+        0
+      ],
+      "facing": [
+        1,
+        0
+      ],
+      "target": [
+        4,
+        1
+      ],
+      "fov": 90,
+      "radius": 6,
+      "occluders": []
+    },
+    "expect": {
+      "visible": true,
+      "reason": "line-of-sight"
+    }
+  },
+  "C10.06": {
+    "lab": "mission",
+    "input": {
+      "events": [
+        [
+          "read",
+          [],
+          [
+            "briefed"
+          ],
+          []
+        ],
+        [
+          "unlock",
+          [
+            "drill",
+            "briefed"
+          ],
+          [
+            "mission2"
+          ],
+          []
+        ],
+        [
+          "pass",
+          [
+            "briefed"
+          ],
+          [
+            "drill"
+          ],
+          []
+        ],
+        [
+          "unlock",
+          [
+            "drill",
+            "briefed"
+          ],
+          [
+            "mission2"
+          ],
+          []
+        ]
+      ]
+    },
+    "expect": {
+      "flags": [
+        "briefed",
+        "drill",
+        "mission2"
+      ],
+      "accepted": [
+        "read",
+        "pass",
+        "unlock"
+      ]
+    }
+  },
+  "C10.07": {
+    "lab": "mission",
+    "input": {
+      "events": [
+        [
+          "brief",
+          [],
+          [
+            "brief"
+          ],
+          []
+        ],
+        [
+          "scan",
+          [
+            "brief"
+          ],
+          [
+            "scanned"
+          ],
+          []
+        ],
+        [
+          "reroute",
+          [
+            "scanned"
+          ],
+          [
+            "guild-favor",
+            "ending"
+          ],
+          []
+        ],
+        [
+          "deliver",
+          [
+            "scanned",
+            "token"
+          ],
+          [
+            "guard-favor",
+            "ending"
+          ],
+          []
+        ]
+      ]
+    },
+    "expect": {
+      "flags": [
+        "brief",
+        "ending",
+        "guild-favor",
+        "scanned"
+      ],
+      "accepted": [
+        "brief",
+        "scan",
+        "reroute"
+      ]
+    }
+  },
+  "C11.01": {
+    "lab": "feedback",
+    "input": {
+      "input_frame": 100,
+      "render_frames": [
+        104
+      ],
+      "audio_frames": [
+        102
+      ],
+      "budget": 3
+    },
+    "expect": {
+      "first_latency": 2,
+      "meets_budget": true
+    }
+  },
+  "C11.02": {
+    "lab": "frames",
+    "input": {
+      "startup": 2,
+      "active": 1,
+      "recovery": 3,
+      "tick": 3,
+      "hits": [
+        [
+          2,
+          "N1"
+        ]
+      ]
+    },
+    "expect": {
+      "phase": "recovery",
+      "unique_hits": [
+        "N1"
+      ],
+      "total": 6
+    }
+  },
+  "C11.03": {
+    "lab": "contrast",
+    "input": {
+      "first": [
+        255,
+        255,
+        255
+      ],
+      "second": [
+        128,
+        128,
+        128
+      ]
+    },
+    "expect": {
+      "ratio": 3.94944,
+      "passes_4_5": false
+    }
+  },
+  "C11.04": {
+    "lab": "commands",
+    "input": {
+      "events": [
+        [
+          0,
+          "mode",
+          "menu"
+        ],
+        [
+          1,
+          "confirm",
+          true
+        ],
+        [
+          2,
+          "confirm",
+          true
+        ],
+        [
+          3,
+          "confirm",
+          false
+        ],
+        [
+          4,
+          "mode",
+          "walk"
+        ]
+      ],
+      "deadzone": 0.2
+    },
+    "expect": {
+      "commands": [
+        [
+          0,
+          "mode:menu"
+        ],
+        [
+          1,
+          "menu:confirm"
+        ],
+        [
+          4,
+          "mode:walk"
+        ]
+      ]
+    }
+  },
+  "C11.05": {
+    "lab": "audio",
+    "input": {
+      "distance": 2,
+      "baseline": 1,
+      "duck_db": 0
+    },
+    "expect": {
+      "gain_db": -6.0206,
+      "amplitude": 0.5
+    }
+  },
+  "C11.06": {
+    "lab": "playtest",
+    "input": {
+      "sessions": [
+        [
+          "A",
+          true,
+          10
+        ],
+        [
+          "B",
+          true,
+          14
+        ],
+        [
+          "C",
+          false,
+          30
+        ],
+        [
+          "D",
+          true,
+          18
+        ]
+      ]
+    },
+    "expect": {
+      "n": 4,
+      "completion_rate": 0.75,
+      "median_seconds": 14
+    }
+  },
+  "C11.07": {
+    "lab": "acceptance",
+    "input": {
+      "checks": [
+        [
+          "visual",
+          "pass"
+        ],
+        [
+          "reduced_motion",
+          "pass"
+        ],
+        [
+          "native_audio",
+          "blocked"
+        ],
+        [
+          "menu_focus",
+          "pass"
+        ]
+      ]
+    },
+    "expect": {
+      "ready": false,
+      "blocked": [
+        "native_audio"
+      ],
+      "failures": []
+    }
+  },
+  "C12.01": {
+    "lab": "work-estimate",
+    "input": {
+      "tasks": [
+        [
+          "pin",
+          5,
+          []
+        ],
+        [
+          "lesson",
+          3,
+          [
+            "pin"
+          ]
+        ],
+        [
+          "native",
+          4,
+          [
+            "pin"
+          ]
+        ],
+        [
+          "release",
+          2,
+          [
+            "lesson",
+            "native"
+          ]
+        ]
+      ]
+    },
+    "expect": {
+      "finish_hours": {
+        "pin": 5,
+        "lesson": 8,
+        "native": 9,
+        "release": 11
+      },
+      "critical_hours": 11
+    }
+  },
+  "C12.02": {
+    "lab": "acceptance",
+    "input": {
+      "checks": [
+        [
+          "static",
+          "pass"
+        ],
+        [
+          "native",
+          "blocked"
+        ],
+        [
+          "shape_readability",
+          "fail"
+        ]
+      ]
+    },
+    "expect": {
+      "ready": false,
+      "blocked": [
+        "native"
+      ],
+      "failures": [
+        "shape_readability"
+      ]
+    }
+  },
+  "C12.03": {
+    "lab": "package-path",
+    "input": {
+      "paths": [
+        "Data/Levels/A.xml",
+        "Data/Textures/White Rim/a.png",
+        "Data//A.as",
+        "Data/../save.txt",
+        "Data/Textures/C:drive.png"
+      ]
+    },
+    "expect": {
+      "accepted": [
+        "Data/Levels/A.xml",
+        "Data/Textures/White Rim/a.png"
+      ],
+      "rejected": [
+        "Data//A.as",
+        "Data/../save.txt",
+        "Data/Textures/C:drive.png"
+      ]
+    }
+  },
+  "C12.04": {
+    "lab": "assertions",
+    "input": {
+      "cases": [
+        [
+          "xml",
+          "ok",
+          "ok"
+        ],
+        [
+          "prerequisites",
+          "cycle",
+          "DAG"
+        ],
+        [
+          "fixtures",
+          101,
+          101
+        ]
+      ]
+    },
+    "expect": {
+      "count": 3,
+      "failed": [
+        "prerequisites"
+      ],
+      "pass": 2
+    }
+  },
+  "C12.05": {
+    "lab": "frame-budget",
+    "input": {
+      "samples": [
+        11,
+        12,
+        12,
+        14,
+        12,
+        11,
+        15,
+        19,
+        14,
+        17
+      ],
+      "budget": 16.67
+    },
+    "expect": {
+      "p50_ms": 13.0,
+      "p95_ms": 19,
+      "outliers": 2,
+      "pass": false
+    }
+  },
+  "C12.06": {
+    "lab": "acceptance",
+    "input": {
+      "checks": [
+        [
+          "author_assets",
+          "pass"
+        ],
+        [
+          "unknown_audio_rights",
+          "blocked"
+        ],
+        [
+          "archive_content",
+          "pass"
+        ]
+      ]
+    },
+    "expect": {
+      "ready": false,
+      "blocked": [
+        "unknown_audio_rights"
+      ],
+      "failures": []
+    }
+  },
+  "C12.07": {
+    "lab": "acceptance",
+    "input": {
+      "checks": [
+        [
+          "fixtures",
+          "pass"
+        ],
+        [
+          "graph",
+          "pass"
+        ],
+        [
+          "archive",
+          "pass"
+        ]
+      ]
+    },
+    "expect": {
+      "ready": true,
+      "blocked": [],
+      "failures": []
+    }
   }
 }
