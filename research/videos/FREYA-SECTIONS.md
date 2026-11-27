@@ -14,3 +14,6 @@
 | [10](https://www.youtube.com/watch?v=Pku6WAs1fF8) | Abstract Algebra, Procedural Animation & Splines | Spline and constraint extensions |
 
 Part 2, 4 and 6 are assignment review sessions; titles were checked against the author's YouTube metadata. Selected lectures and assignment-solutions cover the 2022 set indexed here. Use the original video description for creator-hosted exercise links and verified chapter markers. The project exercises and answers live under [C03](../../curriculum/modules/C03/README.md).
+\n
+
+[Durations and verified official chapter timestamps](../verified-sections.json).

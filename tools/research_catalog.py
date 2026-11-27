@@ -42,6 +42,8 @@ class Page(HTMLParser):
             self.title += data
 
 def load_sources():
+    evidence_file = HERE / "verified-sections.json"
+    sections = json.loads(evidence_file.read_text(encoding="utf-8")) if evidence_file.exists() else {}
     found = []
     used_ids, used_urls = set(), set()
     for file in (HERE / "sources.psv", HERE / "additional-sources.psv"):
@@ -57,6 +59,7 @@ def load_sources():
             used_ids.add(key)
             used_urls.add(url.rstrip("/"))
             meta = dict(item.split("=", 1) for item in extra[0].split(";") if item) if extra else {}
+            verified = sections.get(key, {})
             isbn = meta.get("isbn")
             free = DEFAULT_FREE[modules[0]] if access != "free" else None
             found.append(dict(id=key, title=title, authors=[item.strip() for item in author.split(";")],
@@ -66,8 +69,9 @@ def load_sources():
                               library_url="https://search.worldcat.org/search?q=" + quote(isbn or title + " " + author.split(";")[0])
                               if kind == "book" and access != "free" else None,
                               doi=meta.get("doi"), isbn=isbn, license=meta.get("license"),
-                              access_status=access, language=meta.get("language", "en"), duration=meta.get("duration"),
-                              relevant_sections=[section], module_ids=modules,
+                              access_status=access, language=meta.get("language", "en"), duration=verified.get("duration", meta.get("duration")),
+                              relevant_sections=[section], verified_sections=verified.get("sections",[]),
+                              section_evidence=verified.get("evidence"), module_ids=modules,
                               lesson_ids=[], concept_ids=[], free_alternative_id=free,
                               source_quality=("secondary" if kind in {"secondary", "directory"} else
                                               "reference_material" if kind in {"article", "website", "channel", "interactive"} else "first_party_or_publisher"),

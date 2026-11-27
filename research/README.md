@@ -1,6 +1,6 @@
 # منابع دوره و توسعه
 
-[فهرست خواندنی](source-catalog.md) · [CSV](source-catalog.csv) · [JSONL](source-catalog.jsonl) · [روش بررسی](method.md)
+[فهرست خواندنی](source-catalog.md) · [CSV](source-catalog.csv) · [JSONL](source-catalog.jsonl) · [روش بررسی](method.md) · [ویدئوها و فصل‌ها](videos/FREYA-SECTIONS.md)
 
 فهرست میان مرجع بالادست، متن نویسنده، مقاله، دوره، وب‌سایت و مطالعهٔ موردی تفاوت عملی قائل می‌شود. از نسخهٔ ناشر یا ISBN برای خرید و جست‌وجوی نسخهٔ امانی استفاده کن. برای هر مسیر خرید، راه رایگان در رکورد آمده است.
 

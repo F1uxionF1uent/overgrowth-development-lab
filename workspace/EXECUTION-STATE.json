@@ -2,7 +2,7 @@
   "project": "overgrowth-development-lab",
   "repository": "https://github.com/F1uxionF1uent/overgrowth-development-lab",
   "upstream": "245fe4828631c84c0023d29d1525f5716ccb6106",
-  "checkpoint": "H local validation",
+  "checkpoint": "H verified lab baseline",
   "task_file": "workspace/TASKS.json",
   "runtime_evidence": "No licensed game binary exercised",
   "phases": {
@@ -13,7 +13,7 @@
     "E": "statically verified",
     "F": "fixture runtime verified; Manim render requires approval",
     "G": "fixture runtime verified; Windows runtime blocked",
-    "H": "local validation passed; hosted workflow pending"
+    "H": "local harness, fresh clone and hosted static workflow passed"
   },
   "counts": {
     "lessons": 101,
@@ -26,7 +26,16 @@
     "lab_types": 59,
     "manim_scenes": 32,
     "native_levels": 2,
-    "original_sound_cues": 4
+    "original_sound_cues": 4,
+    "graph_nodes": 1005,
+    "graph_edges": 3298,
+    "requirements": 16,
+    "web_sources_reachable": 198
   },
-  "next_actions": "workspace/NEXT-ACTIONS.md"
+  "next_actions": "workspace/NEXT-ACTIONS.md",
+  "ci": {
+    "status": "passed",
+    "validated_code_commit": "3cbc37242c2d352ce55b78241e611dcbb01dacf9",
+    "run": "https://github.com/F1uxionF1uent/overgrowth-development-lab/actions/runs/46080553588"
+  }
 }

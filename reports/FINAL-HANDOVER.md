@@ -12,7 +12,7 @@ The source engine is `245fe4828631c84c0023d29d1525f5716ccb6106`. [Pin](../upstre
 | Native mod and workbench | [Manifest](../mod/mod.xml) · [bindings](../engineering/api-catalog/EXTENSIONS.md) |
 | Blender prototype | [Editable Nila](../assets/characters/Nila.blend) · [preview](../assets/characters/Nila-preview.png) |
 | Visualizations | [Manim scene sources, reference diagrams](../visualizations/README.md) |
-| Test and continuation | [Validation](VALIDATION.md) · [Native smoke](NATIVE-SMOKE.md) · [Codex prompt](../workspace/CODEX-BOOTSTRAP.md) |
+| Test and continuation | [Validation](VALIDATION.md) · [Hosted Actions](GITHUB-ACTIONS.md) · [Native smoke](NATIVE-SMOKE.md) · [Codex prompt](../workspace/CODEX-BOOTSTRAP.md) |
 
 First lesson is [C01.01](../curriculum/modules/C01/C01.01.md). Start development with one original marker shape or one corrected asset reference, backed by the exact fixture and Windows view you intend to verify. Continue against [task and requirement IDs](../workspace/TASKS.json).
 

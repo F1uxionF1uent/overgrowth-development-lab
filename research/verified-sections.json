@@ -1,0 +1,29 @@
+{
+  "FREYA-1": {
+    "duration": "03:57:35",
+    "evidence": "Author's video description and channel list, checked 2026-11-28",
+    "sections": [
+      {"label":"Vector magnitude", "seconds":5354},
+      {"label":"Dot product applications", "seconds":8228},
+      {"label":"Projection onto a vector", "seconds":10500}
+    ]
+  },
+  "FREYA-2": {"duration":"02:58:07","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-3": {"duration":"03:06:44","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-4": {"duration":"03:11:17","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-5": {"duration":"03:36:25","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-6": {"duration":"03:20:44","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-7": {"duration":"03:39:20","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-8": {"duration":"03:12:20","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-9": {"duration":"03:16:01","evidence":"Author's channel list, checked 2026-11-28","sections":[]},
+  "FREYA-10": {
+    "duration":"03:47:20",
+    "evidence":"Author's video description and channel list, checked 2026-11-28",
+    "sections":[
+      {"label":"Smoothing and easing", "seconds":1104},
+      {"label":"Hermite interpolation derivation", "seconds":3240},
+      {"label":"Splines", "seconds":4800},
+      {"label":"Quaternion applications in games", "seconds":7843}
+    ]
+  }
+}

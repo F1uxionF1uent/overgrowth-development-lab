@@ -9,4 +9,4 @@
 | E | Graph exports and requirement-to-evidence checks |
 | F | 59 lab models, reference charts, 32 Manim sources and separate keys |
 | G | Two native levels, original sound/visual assets, safe setup and harness pass |
-| H | Local validation and private ZIP hash pass; hosted verification recorded separately |
+| H | Fresh clone, local harness, private ZIP integrity and hosted static/Python checks pass |

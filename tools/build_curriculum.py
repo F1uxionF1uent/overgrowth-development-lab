@@ -166,6 +166,12 @@ def lesson(item, info, mod, anchors, refs):
     for sid in item["sources"]:
         ref = refs[sid]
         front.append(f"- [{sid} · {ref['title']}]({ref['canonical_url'].replace(' ','%20')}) — {ref['relevant_sections'][0]}.")
+        for chapter in ref["verified_sections"]:
+            stamp = chapter["seconds"]
+            hours, remainder = divmod(stamp, 3600)
+            minutes, seconds = divmod(remainder, 60)
+            topic = chapter["label"]
+            front.append(f"  - [{hours:02}:{minutes:02}:{seconds:02} · {topic}]({ref['canonical_url']}&t={stamp}s)")
     if not any(refs[sid]["resource_type"] == "paper" for sid in item["sources"]):
         front.append("- مقاله برای این تمرین الزامی نیست. از سند اولیه و مسیر مطالعهٔ فوق استفاده کن.")
     if not any(refs[sid]["resource_type"] == "video" for sid in item["sources"]):
