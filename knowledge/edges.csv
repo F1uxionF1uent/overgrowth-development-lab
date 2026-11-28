@@ -383,7 +383,7 @@ e:c351bdd89c8cc2e00cb9,C09,ref:BUCCI,REFERENCES,"{""path"": ""curriculum/ledger.
 e:9e4bb90badfa7f598308,C06,ref:POLYCOUNT,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,unconfirmed
 e:9b95634a771e924812d6,C09,ref:POLYCOUNT,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,unconfirmed
 e:9f9a515ca5e58e90067a,C09,ref:ARTTRICKS,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,reachable
-e:70d2f464688191cc6334,C09,ref:GURNEY,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,unconfirmed
+e:70d2f464688191cc6334,C09,ref:GURNEY,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,reachable
 e:30913ff5e8393fefb459,C09,ref:FRAMEINK,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,reachable
 e:67042fc0dba400da5393,C10,ref:FRAMEINK,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,reachable
 e:bc7a4a72a20d7fcaf863,C09,ref:TOTTEN,REFERENCES,"{""path"": ""curriculum/ledger.json"", ""origin"": ""authored curriculum""}",0.85,unconfirmed

@@ -2,10 +2,13 @@
 from collections import defaultdict
 import argparse
 import json
+import sys
 from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 COURSE = ROOT / "curriculum"
 RUNTIME = {
     "C01":"سطح بومی و manifest نیازمند آزمون Windows‌اند. مدل/بررسی فایل و harness میزبان مستقل را می‌شود در Work اجرا کرد.",
@@ -63,6 +66,8 @@ def curriculum():
     from tools.research_catalog import load_sources
     references = {r["id"]:r for r in load_sources()}
     flat, all_cases, terms = [], {}, {}
+    from tools.transfer import transfers
+    transfer = transfers()
     for mid, rows in grouped.items():
         if not rows:
             raise ValueError(f"Empty module {mid}")
@@ -88,8 +93,8 @@ def curriculum():
                         verification="offline_fixture_and_static_evidence")
             flat.append(info)
             all_cases[ident] = {"lab":item["lab"],"input":item["input"],"expect":item["expect"]}
-            put(ROOT / info["path"], lesson(item, info, mod, anchors, references))
-            put(ROOT / info["solution"], solution(item, info, mod))
+            put(ROOT / info["path"], lesson(item, info, mod, anchors, references, transfer[item["lab"]]))
+            put(ROOT / info["solution"], solution(item, info, mod, transfer[item["lab"]]))
             links.append(f"| [{ident}]({ident}.md) | {item['fa']} | {duration} | `{item['lab']}` |")
         put(COURSE / "modules" / mid / "README.md",
             "\n".join([f"# {mid} · {mod['fa']}", "", f"{mod['title']} · {mod['hours']} ساعت", "",
@@ -134,7 +139,7 @@ def curriculum():
     put(COURSE / "learning-path.md", "\n".join(path))
     print(f"{len(grouped)} modules, {len(flat)} lessons, {start} authored lesson minutes")
 
-def lesson(item, info, mod, anchors, refs):
+def lesson(item, info, mod, anchors, refs, boundary):
     front = ["---"]
     for key in ("id","title","module","study_min","implementation_min","prerequisites","lab","verification"):
         front.append(f"{key}: {json.dumps(info[key],ensure_ascii=False)}")
@@ -181,15 +186,20 @@ def lesson(item, info, mod, anchors, refs):
     front.extend(["", RUNTIME[info["module"]], ""])
     if info["capstone"]:
         front.extend(["## تحویل پروژهٔ ماژول", "", mod["goal"], "", mod["artifact"]+"."])
+    front += ["", "## آزمایش انتقال و خواندن سورس", "", boundary["reason"], "", "تغییرهای زیر را روی ورودی مثال اعمال کن و پیش از اجرا خروجی را بنویس.", "", "```json", json_text(boundary["changes"]), "```", "", f"`python -m tools.transfer {info['id']}`"]
+    if item["engine"]:
+        anchor = anchors[item["engine"][0]]
+        front += ["", f"در [تعریف ثابت]({quote(anchor['url'],safe=':/#%')}) عبارت `{anchor['symbol_or_literal']}` را پیدا کن. ورودی یا مالک state را در یک خط ثبت کن و مشخص کن کدام نتیجهٔ fixture از آن خط قابل استنتاج است."]
     return "\n".join(front)
 
-def solution(item, info, mod):
+def solution(item, info, mod, boundary):
     lines = [f"# پاسخ {item['id']} · {item['fa']}", "", "## حل مثال", "", words(item["solution"]), "",
              "خروجی‌های داوری در fixture مرجع", "", "```json", json_text(item["expect"]), "```", "",
              "برای بررسی اختلاف، ابتدا ورودی و واحد آن را با پروندهٔ درس تطبیق بده و خطا را با fixture کوچک‌تر بازتولید کن.",
              "", "## نمره‌دهی تحویل", "", f"نمونهٔ قابل بررسی: {item['artifact']}.",
              "۳ نمره برای بازتولید، ۳ برای آزمون مرزی، ۲ برای استدلال و ۲ برای ثبت دامنهٔ نتیجه.",
              "", f"[بازگشت به درس](../modules/{info['module']}/{item['id']}.md)"]
+    lines += ["", "## کلید انتقال", "", boundary["reason"], "", "```json", json_text(boundary["expect"]), "```"]
     return "\n".join(lines)
 
 if __name__ == "__main__":

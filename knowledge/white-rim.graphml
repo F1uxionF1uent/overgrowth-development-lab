@@ -2663,7 +2663,7 @@
     <node id="ref:GURNEY">
       <data key="label">Color and Light</data>
       <data key="type">book</data>
-      <data key="verification">unconfirmed</data>
+      <data key="verification">reachable</data>
     </node>
     <node id="ref:FRAMEINK">
       <data key="label">Framed Ink</data>
@@ -6568,7 +6568,7 @@
     </edge>
     <edge id="e:70d2f464688191cc6334" source="C09" target="ref:GURNEY">
       <data key="relation">REFERENCES</data>
-      <data key="verification">unconfirmed</data>
+      <data key="verification">reachable</data>
     </edge>
     <edge id="e:30913ff5e8393fefb459" source="C09" target="ref:FRAMEINK">
       <data key="relation">REFERENCES</data>

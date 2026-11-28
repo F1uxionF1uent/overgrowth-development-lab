@@ -35,12 +35,13 @@
   "next_actions": "workspace/NEXT-ACTIONS.md",
   "ci": {
     "status": "passed",
-    "validated_code_commit": "3cbc37242c2d352ce55b78241e611dcbb01dacf9",
-    "run": "https://github.com/F1uxionF1uent/overgrowth-development-lab/actions/runs/46080553588"
+    "validated_code_commit": "667e3f2d98c94eff3b07661c634ad8536b3a8f97",
+    "run": "https://github.com/F1uxionF1uent/overgrowth-development-lab/actions/runs/46080909889"
   },
   "phase_ii": {
     "milestones": [
-      "A • independent baseline reproduced on a detached checkout"
+      "A • independent baseline reproduced on a detached checkout",
+      "B • applied audience, generator, numeric pole and source access repair"
     ],
     "evidence": "audit/baseline/snapshot.json"
   }

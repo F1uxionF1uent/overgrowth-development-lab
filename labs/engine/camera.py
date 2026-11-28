@@ -6,8 +6,10 @@ from labs.physics import sweep
 from labs.registry import lab
 
 @lab("move-basis")
-def move_basis(forward, axes, speed):
+def move_basis(forward, axes, speed, last_forward=(0, 0, -1)):
     x, _, z = forward
+    if x*x + z*z < 1e-12:
+        x, _, z = last_forward
     flat = v.unit((x, 0, z))
     right = v.cross(flat, (0, 1, 0))
     raw = v.add(v.scale(right, axes[0]), v.scale(flat, axes[1]))

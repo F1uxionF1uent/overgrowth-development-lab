@@ -113,7 +113,7 @@ Read the module’s free route first. Access results and content claims have sep
 | BUCCI | [Marco Bucci painting tutorials](https://www.youtube.com/@marcobucci) | free | C09 | Value grouping, color and atmosphere | reachable |
 | POLYCOUNT | [Polycount Wiki](https://wiki.polycount.com/wiki/Polycount) | free | C06, C09 | Game-art topology and texture vocabulary | http_error |
 | ARTTRICKS | [Game Art Tricks](https://simonschreibt.de/game-art-tricks/) | free | C09 | Environment shader, art and visibility breakdowns | title_matched |
-| GURNEY | [Color and Light](https://publishing.andrewsmcmeel.com/book/color-and-light/) | purchase · free: LEVELBOOK | C09 | Atmospheric perspective, color and value structure | not_found |
+| GURNEY | [Color and Light](https://www.simonandschuster.com/books/Color-and-Light/James-Gurney/James-Gurney-Art/9780740797712) | purchase · free: LEVELBOOK | C09 | Atmospheric perspective, color and value structure | title_matched |
 | FRAMEINK | [Framed Ink](https://ingramacademic.com/products/framed-ink-9781933492957) | purchase · free: LEVELBOOK | C09, C10 | Composition and staging | title_matched |
 | TOTTEN | [An Architectural Approach to Level Design](https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138082712) | purchase · free: LEVELBOOK | C09, C10 | Space, affordances and narrative movement | restricted |
 | SHADERS | [The Book of Shaders](https://thebookofshaders.com/) | free | C09 | Uniforms, shaping functions, patterns and noise | title_matched |

@@ -1,0 +1,60 @@
+# experiment|input overrides for reference sample|independent expected fields|reasoning
+resolve|{"mods":{},"core":[]}|{"collision":false}|وقتی هیچ منبعی فایل را عرضه نمی‌کند، انتخاب مسیر و تشخیص تداخل باید جدا ثبت شوند.
+package-path|{"paths":["Data/../escape","Data/Levels/new.xml"]}|{"accepted":["Data/Levels/new.xml"]}|بالارفتن از پوشه، هویت نسبی بسته را می‌شکند. مسیر دوم در محدوده می‌ماند.
+asset-graph|{"root":"a","edges":[["a","b"],["b","a"]],"available":["a"]}|{"closure":["a","b"],"missing":["b"]}|حلقه فقط دو گره دارد. مجموعهٔ بازدید از تکرار جلوگیری می‌کند و b هنوز مفقود است.
+camera-lens|{"point":[0,0,1],"ortho_height":2}|{"visible":false}|مرکز هندسی تصویر شرط عمق را برآورده نمی‌کند. علامت z را جدا از x و y بسنج.
+drill|{"events":[]}|{"terminal":"ready"}|بدون تعامل، حالت شروع باید پایدار بماند و هیچ پیروزی تولید نشود.
+assertions|{"cases":[["same",0,0],["off",1,2]]}|{"failed":["off"],"pass":1}|شمارش موفق‌ها نمی‌تواند نام مورد شکست‌خورده را برای بازپخش جایگزین کند.
+source-audit|{"ids":["OG-BOOT","NOT-A-SOURCE"]}|{"unknown":["NOT-A-SOURCE"]}|شباهت اسمی یک شاهد نیست. تنها شناسهٔ دارای anchor را می‌توان دنبال کرد.
+fixed-step|{"frame_ms":[0,10,35],"step_ms":10,"max_steps":1}|{"ticks":2,"dropped_ticks":2,"remainder_ms":5}|قاب صفر tick نمی‌سازد. در قاب آخر یک tick اجرا، دو tick حذف و پنج میلی‌ثانیه حفظ می‌شود.
+ownership|{"operations":[["create",2,0],["delete",2,1]]}|{"live":0}|حذف شیء زنده شمار اشیای صحنه را صفر می‌کند. برگرداندن همان عدد شناسه، عمر قبلی را برنمی‌گرداند.
+move-basis|{"forward":[0,1,0],"axes":[0,1],"speed":2,"last_forward":[1,0,0]}|{"velocity":[2,0,0]}|در نگاه عمودی projection صفر است. آخرین yaw معتبر، حرکت دو واحد در محور X می‌دهد.
+contact|{"attack":[[0,1],[0,1]],"hurt":[["A",[[1,2],[1,2]]]],"already":["A"]}|{"hits":[]}|حتی در تماس مرزی گوشه‌ها، دفتر هدف‌های قبلی باید رویداد تکراری را مهار کند.
+assets-memory|{"images":[[1,1,4,true]]}|{"bytes":4}|بافت یک‌پیکسلی آخرین mip است. چهار بایت فقط یک بار حساب می‌شود.
+frame-budget|{"samples":[10,10,10],"budget":10}|{"p95_ms":10,"outliers":0}|بودجهٔ مساوی نقض نیست. روی زمان‌های ثابت، میانه و صدک باید یکسان باشند.
+vector|{"a":[1,0,0],"b":[0,1,0]}|{"dot":0,"cross":[0,0,1]}|عمود بودن dot را صفر می‌کند و ترتیب راست‌دست جهت Z مثبت می‌دهد.
+transform|{"point":[0,0,0],"offset":[3,-2,1]}|{"point":[3,-2,1]}|مبدأ مدل با دوران و scale جابه‌جا نمی‌شود. انتقال آخر مختصات نهایی است.
+projection|{"point":[0,2,0],"axis":[2,0,0]}|{"parallel":[0,0,0],"perpendicular":[0,2,0]}|مولفهٔ مشترک روی x صفر است. همهٔ بردار در باقی‌مانده می‌ماند.
+quaternion|{"q":[0,0,0,1],"r":[0,0,0,-1],"point":[1,2,3],"t":0.5}|{"point":[1,2,3]}|دو نمایش با علامت متفاوت یک دوران‌اند. مسیر کوتاه هیچ چرخشی نمی‌سازد.
+bezier|{"points":[[0,3],[9,2],[1,4]],"t":1}|{"point":[1,4]}|در هر مرحله lerp در t=1 نقطهٔ راست را برمی‌گزیند تا فقط endpoint نهایی بماند.
+ballistic|{"origin":[1,2,3],"t":0}|{"point":[1,2,3]}|هر دو جملهٔ زمانی در مبدأ زمان صفرند. نقطهٔ اولیه مستقل از شتاب است.
+integrate|{"position":0,"velocity":3,"acceleration":0,"dt":0.5,"steps":2}|{"explicit":3,"semi_implicit":3,"analytic":3}|سرعت ثابت است. هر دو انتگرال‌گیر دو بار یک و نیم واحد حرکت می‌کنند.
+sweep|{"start":[0,2],"delta":[8,0],"lower":[3,-1],"upper":[4,1]}|{"hit":false}|پرتو روی محور y موازی slab و بیرون آن است. اشتراک زمانی تهی است.
+impulse|{"u":1,"w":-1,"m":1,"n":1,"restitution":0}|{"after":[0,0],"momentum":0}|برخورد کاملاً غیرکشسان با جرم‌های برابر سرعت مشترک صفر می‌دهد.
+constraint|{"a":[0,0],"b":[2,0],"rest":2,"inv_a":0,"inv_b":1}|{"error":0,"b":[2,0]}|فاصله دقیقاً طول مرجع است. جابه‌جایی تصحیحی صفر می‌شود.
+commands|{"events":[[0,"move",0],[1,"interact",true],[2,"interact",true]],"deadzone":0.2}|{"commands":[[1,"walk:interact"]]}|نگه داشتن دکمه یک لبه دارد. نمونهٔ دوم نباید فرمان دیگری بسازد.
+camera-boom|{"anchor":[0,0,0],"desired":[0,0,-2],"obstacle_min":[9,9,9],"obstacle_max":[10,10,10],"clearance":0.5}|{"blocked":false,"camera":[0,0,-2]}|وقتی segment به مانع نمی‌رسد فاصلهٔ امن نباید boom را کوتاه کند.
+vision|{"observer":[0,0],"facing":[1,0],"target":[1,0],"radius":2,"fov":90,"occluders":[]}|{"visible":true}|در محور مرکزی، درون برد و بدون مانع، هر سه شرط دید برقرارند.
+camera-switch|{"x":3,"target":8,"rate":1,"frame_seconds":[0,0]}|{"samples":[3,3]}|نمای زمانی exp در dt صفر برابر یک است؛ خطای موقعیت بدون گذر زمان ثابت می‌ماند.
+combat-tradeoff|{"options":[["steady",1,2,8],["luck",0,9,1]]}|{"best":"steady"}|گزینهٔ اول سود قطعی دو دارد. امید گزینهٔ دوم منفی یک است.
+frames|{"startup":2,"active":1,"recovery":2,"tick":3,"hits":[[3,"A"]]}|{"phase":"recovery","unique_hits":[]}|فریم سوم در بازهٔ نیمه‌باز active نیست. برخورد تا این فریم مجاز نیست.
+buffer|{"events":[[5,"tap"]],"open_frame":4,"close_frame":5,"lifetime":3}|{"action":null}|فرمان دقیقاً در کران بازِ انتهای پنجره می‌رسد. عمر بیشتر، پنجره را بلندتر نمی‌کند.
+defence|{"hit_frame":10,"guard_frame":10,"parry_ticks":1,"dodge_start":20,"dodge_end":21,"guard":4,"cost":2}|{"outcome":"parry"}|فریم شروع داخل پنجرهٔ یک‌تیکی است. نتیجه را پیش از تغییر منبع داوری کن.
+resources|{"start":1,"cap":2,"changes":[4,-3]}|{"levels":[1,2,2]}|افزایش در سقف اشباع می‌شود؛ هزینهٔ سه با موجودی دو پرداخت نمی‌شود.
+engagement|{"queue":[["B",1],["A",1]],"slots":1}|{"granted":["A"]}|اولویت برابر است. شناسه ترتیب پایدار می‌دهد تا بازپخش به ترتیب ورود وابسته نباشد.
+acceptance|{"checks":[["load","pass"],["gpu","blocked"]]}|{"ready":false,"blocked":["gpu"]}|بررسی انجام‌نشده را با موفقیت حساب نکن؛ شاهد GPU هنوز باز است.
+contrast|{"first":[120,120,120],"second":[120,120,120]}|{"ratio":1,"passes_4_5":false}|دو روشنایی یکسان نسبت یک دارند. تغییر برچسب رنگ در نسبت اثری ندارد.
+skin|{"point":[1,2,3],"offsets":[[8,0,0],[0,6,0]],"weights":[0,3]}|{"point":[1,8,3]}|پس از نرمال‌سازی فقط استخوان دوم وزن یک دارد. مختصات y شش واحد زیاد می‌شود.
+uv-footprint|{"islands":[[1,1,4,4]],"size":8,"margin":1}|{"out_of_bounds":[],"overlap_pairs":[]}|حاشیهٔ دقیقاً یک texel معتبر است و یک جزیره با خودش overlap ندارد.
+clip-events|{"old":0,"new":1,"duration":1,"markers":[[0,"step"]]}|{"events":["step"],"phase":0}|کران چپ حذف و کران راست پذیرفته می‌شود. نشانگر آغاز دور دوم فقط یک‌بار پخش می‌شود.
+blend|{"a":[2,4],"b":[8,10],"mix":1,"mask":[0,1]}|{"pose":[2,10]}|ماسک صفر لایهٔ پایه را نگه می‌دارد و ماسک یک در mix کامل لایهٔ دوم را می‌گیرد.
+inverse-kinematics|{"upper":2,"lower":2,"target":[5,0],"bend":1}|{"clamped":true,"tip":[4,0]}|مجموع طول دو قطعه چهار است. هدف پنج‌واحدی فراتر از دسترس است.
+behaviour|{"mode":"sequence","children":[["gate","failure"],["walk","success"]]}|{"result":"failure","visited":["gate"]}|در sequence اولین failure ادامهٔ بازدید را متوقف می‌کند.
+utility|{"weights":[1],"options":{"stay":[0.5],"go":[0.55]},"previous":"stay","margin":0.1}|{"action":"stay"}|بهبود ۰٫۰۵ از حاشیهٔ ۰٫۱ کمتر است. انتخاب قبلی پایدار می‌ماند.
+steering|{"position":[0,0],"velocity":[0,0],"target":[1,0],"max_speed":2,"slow_radius":2,"acceleration":1,"dt":0}|{"position":[0,0],"velocity":[0,0]}|بدون گذشت زمان شتاب فرصت تغییر سرعت یا موقعیت ندارد.
+astar|{"size":[2,2],"start":[0,0],"goal":[0,0],"blocked":[]}|{"cost":0}|گره شروع خودش هدف است. مسیر به هیچ یالی نیاز ندارد.
+awareness|{"samples":[[1,0,0]],"rise":1,"fall":1,"on":0.6,"off":0.3}|{"trace":[[0,"observe"]]}|افت شواهد از کف صفر پایین‌تر نمی‌رود. حالت عادی حفظ می‌شود.
+selection|{"entities":[["m",2,1,"us"],["x",2,1,"other"]],"lower":[2,1],"upper":[2,1],"team":"us"}|{"selected":["m"]}|حتی ناحیهٔ نقطه‌ای روی مرز می‌تواند عضو تیم خودی را انتخاب کند.
+orders|{"initial":["old"],"incoming":[["new",false]]}|{"queue":["new"],"next":"new"}|فرمان جایگزین صف قبلی را پاک می‌کند و تنها مقصد تازه می‌ماند.
+formation|{"centre":[3,4],"heading":0,"local":[[0,0],[1,0]]}|{"slots":[[3,4],[4,4]]}|در زاویهٔ صفر تنها انتقال مرکز روی دو offset عمل می‌کند.
+economy|{"resources":2,"turns":[[0,0,2]],"cap":4}|{"trace":[2,0],"purchased":[true]}|برابری موجودی و هزینه کافی است. خرید معتبر موجودی را صفر می‌کند.
+lambert|{"normal":[0,1,0],"light":[0,-1,0],"albedo":[1,1,1],"ambient":0}|{"lambert":0,"color":[0,0,0]}|تابش از پشت است. clamp سهم مستقیم را به صفر می‌برد.
+fog|{"color":[1,0,0],"haze":[0,0,1],"density":1,"distance":0}|{"transmittance":1,"color":[1,0,0]}|طول مسیر صفر است. هیچ بخشی از رنگ سطح با مه مخلوط نمی‌شود.
+visibility|{"planes":[[[1,0,0],0]],"centre":[-1,0,0],"radius":1}|{"visible":true}|کره با صفحه مماس است. حذف محافظه‌کارانه نمونهٔ مماس را حفظ می‌کند.
+lod|{"distances":[0,8,9],"near_limit":10,"far_limit":30,"margin":2}|{"levels":[0,0,0]}|هیچ نمونه‌ای از کران خروج نگذشته است؛ مدل نزدیک حفظ می‌شود.
+story-graph|{"start":"a","links":{"a":["b"]},"terminals":["b"]}|{"endings":["b"],"dead_ends":[]}|گره بدون خروج در صورتی بن‌بست است که پایان ثبت‌شده نباشد.
+mission|{"flags":[],"events":[["open",["key"],["won"],[]]]}|{"flags":[],"accepted":[]}|پیش‌شرط key حاضر نیست. تغییر حالت یا ثبت رویداد هر دو نامعتبرند.
+feedback|{"input_frame":10,"render_frames":[12],"audio_frames":[9],"budget":2}|{"first_latency":2,"meets_budget":true}|صدای پیش از ورودی پاسخ آن نیست. تصویر دو فریم بعد دقیقاً بودجه را پر می‌کند.
+audio|{"distance":1,"baseline":1,"duck_db":0}|{"gain_db":0,"amplitude":1}|در فاصلهٔ مرجع نسبت دامنه یک است و لگاریتم آن صفر می‌شود.
+playtest|{"sessions":[["A",true,4],["B",false,40]]}|{"completion_rate":0.5,"median_seconds":4}|نرخ تکمیل هر دو نفر را می‌بیند. میانهٔ زمان تکمیل فقط مشاهدهٔ موفق را می‌بیند.
+work-estimate|{"tasks":[["a",2,[]],["b",3,[]],["join",1,["a","b"]]]}|{"critical_hours":4}|هم‌زمانی دو شاخه با max حساب می‌شود. سه به‌علاوهٔ یک برابر چهار است.

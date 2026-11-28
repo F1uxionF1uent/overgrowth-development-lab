@@ -1,0 +1,53 @@
+{
+  "method": "Discrete evidence gates; counts are observations, not an academic or security rating.",
+  "baseline_commit": "667e3f2d98c94eff3b07661c634ad8536b3a8f97",
+  "checks": {
+    "correctness": {
+      "reference_cases_passed": 101,
+      "native_fixture": "pass",
+      "commercial_runtime": "pending"
+    },
+    "completeness": {
+      "applied_lessons": 101,
+      "solutions": 101,
+      "universal_domains_before": 0
+    },
+    "reproducibility": {
+      "static_and_native_suite": "pass",
+      "direct_isolated_generator_before": "fail",
+      "direct_isolated_generator_after": "pass"
+    },
+    "licensing": {
+      "original_package_members_compared": 26,
+      "public_release_permission": false
+    },
+    "maintainability": {
+      "canonical_lesson_sources": 12,
+      "generated_drift_gate_before": false
+    },
+    "education": {
+      "lesson_bodies_inspected": 101,
+      "keys_inspected": 101,
+      "old_experiment_types": 59,
+      "human_mastery_trials": 0
+    },
+    "usability": {
+      "browser_portal_before": false
+    },
+    "security": {
+      "observed_publication": false,
+      "bootstrap_separate_from_installed_game": true
+    },
+    "architecture": {
+      "curated_source_anchors_checked": 63,
+      "hardware_benchmark": false
+    },
+    "research": {
+      "total": 229,
+      "reachable_at_baseline": 198,
+      "restricted": 24,
+      "other_http_failures": 6,
+      "missing": 1
+    }
+  }
+}

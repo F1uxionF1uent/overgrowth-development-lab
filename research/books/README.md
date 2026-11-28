@@ -24,7 +24,7 @@
 - **BUCKLAND** · Programming Game AI by Example. State-driven agents and steering · [Library search](https://search.worldcat.org/search?q=9781556220784) · Free option REDBLOB. [Source](https://www.oreilly.com/library/view/programming-game-ai/9781556220784/)
 - **GAMEAIPRO** · Game AI Pro. Open chapters on behavior and architecture. [Source](https://www.gameaipro.com/)
 - **LEVELBOOK** · The Level Design Book. Process, blockout, lighting and playtesting. [Source](https://book.leveldesignbook.com/)
-- **GURNEY** · Color and Light. Atmospheric perspective, color and value structure · [Library search](https://search.worldcat.org/search?q=9780740797712) · Free option LEVELBOOK. [Source](https://publishing.andrewsmcmeel.com/book/color-and-light/)
+- **GURNEY** · Color and Light. Atmospheric perspective, color and value structure · [Library search](https://search.worldcat.org/search?q=9780740797712) · Free option LEVELBOOK. [Source](https://www.simonandschuster.com/books/Color-and-Light/James-Gurney/James-Gurney-Art/9780740797712)
 - **FRAMEINK** · Framed Ink. Composition and staging · [Library search](https://search.worldcat.org/search?q=9781933492957) · Free option LEVELBOOK. [Source](https://ingramacademic.com/products/framed-ink-9781933492957)
 - **TOTTEN** · An Architectural Approach to Level Design. Space, affordances and narrative movement · [Library search](https://search.worldcat.org/search?q=9781138082712) · Free option LEVELBOOK. [Source](https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138082712)
 - **SHADERS** · The Book of Shaders. Uniforms, shaping functions, patterns and noise. [Source](https://thebookofshaders.com/)
