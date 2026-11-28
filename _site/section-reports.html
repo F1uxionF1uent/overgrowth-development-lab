@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>گزارش‌ها و وضعیت پروژه — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="active">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+        <main class="container">
+          <div class="section-head">
+            <h2>گزارش‌ها و وضعیت پروژه</h2>
+            <span dir="ltr">Reports &amp; Ops · 10 pages</span>
+          </div>
+          <p style="color:var(--muted);margin-top:0;">گزارش پیشرفت، تست‌های بومی و وضعیت کارها</p>
+          <div class="card" style="margin-bottom:1.25rem;" data-progress-group="reports" data-progress-ids="reports/FINAL-HANDOVER.md,reports/GITHUB-ACTIONS.md,reports/NATIVE-SMOKE.md,reports/PROGRESS.md,reports/VALIDATION.md,workspace/BLOCKERS.md,workspace/CODEX-BOOTSTRAP.md,workspace/DECISIONS.md,workspace/NEXT-ACTIONS.md,workspace/RISKS.md">
+            <strong>پیشرفت مطالعه این بخش</strong>
+            <div class="progress-text" style="font-size:0.86rem;color:var(--muted);"></div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+          </div>
+          <div class="card-grid"><a class="card" href="pages/reports/FINAL-HANDOVER.html"><span class="card-tag" dir="ltr">reports</span><h3>White Rim development lab</h3><p>White Rim development lab Private Git project for the original native Phoenix total conversion and Persian development course. Repo htt...</p></a><a class="card" href="pages/reports/GITHUB-ACTIONS.html"><span class="card-tag" dir="ltr">reports</span><h3>Hosted validation evidence</h3><p>Hosted validation evidence Run 2 · success https://github.com/F1uxionF1uent/overgrowth-development-lab/actions/runs/46080553588 ran at ...</p></a><a class="card" href="pages/reports/NATIVE-SMOKE.html"><span class="card-tag" dir="ltr">reports</span><h3>Windows runtime smoke sheet</h3><p>Windows runtime smoke sheet Record executable path, Steam build ID or channel, wheel/driver version where relevant, build string from l...</p></a><a class="card" href="pages/reports/PROGRESS.html"><span class="card-tag" dir="ltr">reports</span><h3>Progress</h3><p>Progress Milestone Evidence --- --- A Private repo, main history and engine SHA verified B 229 curated materials and network-access obs...</p></a><a class="card" href="pages/reports/VALIDATION.html"><span class="card-tag" dir="ltr">reports</span><h3>Validation record</h3><p>Validation record The reproducible entry point is python scripts/run ci.py --native after the upstream bootstrap with an existing C++ c...</p></a><a class="card" href="pages/workspace/BLOCKERS.html"><span class="card-tag" dir="ltr">workspace</span><h3>Open verification</h3><p>Open verification - G4 Windows runtime needs a licensed local Overgrowth executable, its game data and the target laptop. Live renderin...</p></a><a class="card" href="pages/workspace/CODEX-BOOTSTRAP.html"><span class="card-tag" dir="ltr">workspace</span><h3>Continue in Work or Codex</h3><p>Continue in Work or Codex Clone the private repo and follow AGENTS.md . Rebuild the pinned reference on demand. Review EXECUTION-STATE....</p></a><a class="card" href="pages/workspace/DECISIONS.html"><span class="card-tag" dir="ltr">workspace</span><h3>Decisions</h3><p>Decisions - D01 Pin public Wolfire source by full commit and use an on-demand sparse checkout. A playable binary and its installed data...</p></a><a class="card" href="pages/workspace/NEXT-ACTIONS.html"><span class="card-tag" dir="ltr">workspace</span><h3>Next milestone</h3><p>Next milestone 1. G4 — Walk N1 through N9 on the Windows laptop. Record mod IDs, resource checks, F7/F8/F9/F10, installed API docs and ...</p></a><a class="card" href="pages/workspace/RISKS.html"><span class="card-tag" dir="ltr">workspace</span><h3>Risks</h3><p>Risks Risk Trigger Effect Mitigation --- --- --- --- Source/binary drift Steam build declaration differs from pinned context Initial lo...</p></a></div>
+        </main>
+        
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

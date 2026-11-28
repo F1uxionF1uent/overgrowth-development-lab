@@ -1,0 +1,50 @@
+{
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "colorGroups": [
+    {
+      "query": "path:curriculum/universal",
+      "color": {
+        "a": 1,
+        "rgb": 1154468
+      }
+    },
+    {
+      "query": "path:curriculum/modules",
+      "color": {
+        "a": 1,
+        "rgb": 14257183
+      }
+    },
+    {
+      "query": "path:knowledge",
+      "color": {
+        "a": 1,
+        "rgb": 4748093
+      }
+    },
+    {
+      "query": "path:design",
+      "color": {
+        "a": 1,
+        "rgb": 9857489
+      }
+    },
+    {
+      "query": "path:engineering",
+      "color": {
+        "a": 1,
+        "rgb": 2918288
+      }
+    },
+    {
+      "query": "path:audit",
+      "color": {
+        "a": 1,
+        "rgb": 12597547
+      }
+    }
+  ]
+}

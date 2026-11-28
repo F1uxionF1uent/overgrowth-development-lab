@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معماری Phoenix در pin پروژه — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../../index.html" class="active">خانه</a><a href="../../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../../graph.html" class="">گراف دانش</a><a href="../../../resources.html" class="">کتابخانه منابع</a><a href="../../../status.html" class="">ممیزی و وضعیت</a><a href="../../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>معماری و مهندسی موتور</h4>
+                  <ul><li><a class="" href="../api-catalog/EXTENSIONS.html">Native extension contracts</a></li><li><a class="current" href="PHOENIX.html">معماری Phoenix در pin پروژه</a></li><li><a class="" href="../asset-pipelines/README.html">Asset and path pipeline</a></li><li><a class="" href="../benchmarks/GTX-1650.html">Benchmark protocol</a></li><li><a class="" href="../decisions/0001-script-first.html">0001 · Native, script-first</a></li><li><a class="" href="../decisions/0002-private-portal.html">ADR 0002 · Private offline knowledge portal</a></li><li><a class="" href="../source-analysis/README.html">Pinned source inventory</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../../index.html">خانه</a> <span>/</span>
+                    <a href="../../../section-engineering.html">معماری و مهندسی موتور</a> <span>/</span>
+                    <span dir="ltr">engineering/architecture/PHOENIX.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="engineering/architecture/PHOENIX.md"
+                        onchange="setPageProgress('engineering/architecture/PHOENIX.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/architecture/PHOENIX.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="معماری-phoenix-در-pin-پروژه">معماری Phoenix در pin پروژه</h1>
+<p>مرجع به <code dir="ltr">245fe4828631c84c0023d29d1525f5716ccb6106</code>، شاخهٔ عمومی <code dir="ltr">main</code> و تاریخ commit <strong>2025-03-20</strong> متصل است. رکورد <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/source-analysis/anchors.json" target="_blank" rel="noopener noreferrer">anchorها</a> برای هر اشاره، path، خط، symbol و لینک immutable دارد. وضعیت <a href="../api-catalog/EXTENSIONS.html">قابلیت‌ها</a> و <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/source-analysis/coverage.json" target="_blank" rel="noopener noreferrer">پوشش scan</a> جدا ثبت شده‌اند.</p>
+<h2 id="ایجاد،-tick-و-پایان">ایجاد، tick و پایان</h2>
+<div class="mermaid" dir="ltr">flowchart TD
+    A[&quot;GameMain&quot;] --&gt; B[&quot;Engine Initialize&quot;]
+    B --&gt; C[&quot;SDL, Input, Assets, Mods&quot;]
+    B --&gt; D[&quot;Sound and Graphics&quot;]
+    C --&gt; E[&quot;Outer frame&quot;]
+    D --&gt; E
+    E --&gt;|unpaused| F[&quot;SceneGraph tick&quot;]
+    E --&gt;|paused| G[&quot;UI clock and editor camera&quot;]
+    F --&gt; H[&quot;Level callbacks&quot;]
+    G --&gt; H
+    H --&gt; I[&quot;Gated Engine Draw&quot;]
+    I --&gt;|next frame| E
+    E --&gt;|quit| J[&quot;Engine Dispose&quot;]</div>
+<ul>
+<li><code dir="ltr">OG-BOOT</code>، <code dir="ltr">OG-INIT</code> و <code dir="ltr">OG-DISPOSE</code> سه نقطهٔ lifecycle‌اند. initialize شامل asset manager، ورودی، mod discovery، صدا و renderer است.</li>
+<li><code dir="ltr">OG-PLAY-TICK</code> ورودی، فیزیک/صحنه و level را در شاخهٔ فعال نشان می‌دهد. <code dir="ltr">OG-PAUSED-TICK</code> از ساعت UI و camera editor استفاده می‌کند و callback سطح را هم با مقدار pause می‌خواند.</li>
+<li>SceneGraph مخزن entity و پیمایش draw است. objectهای گذرا را با ID و resolve همان نمونه inspect کن. index شخصیت و ID entity برای هدف‌های متفاوت‌اند.</li>
+<li>draw بسته به شرایط loop frame و mode است. postprocess، depth و scene passها هدف‌های جدا دارند. <code dir="ltr">OG-DRAW</code> و <code dir="ltr">OG-SCENE-DRAW</code> ابتدا برای tracing استفاده شوند.</li>
+</ul>
+<h2 id="بارگذاری-سطح-و-script-context">بارگذاری سطح و script context</h2>
+<div class="mermaid" dir="ltr">sequenceDiagram
+    participant E as Engine
+    participant L as LevelLoader
+    participant S as SceneGraph
+    participant A as Level contexts
+    E-&gt;&gt;L: Load level data
+    L-&gt;&gt;S: Parse XML and add entities
+    L-&gt;&gt;S: Configure sky, camera and navmesh
+    E-&gt;&gt;A: Initialize level
+    A-&gt;&gt;A: Core, level-specific, active mod hooks
+    A-&gt;&gt;A: Attach bindings and call Init
+    loop Simulation or paused UI step
+      E-&gt;&gt;A: Update with pause flag
+    end</div>
+<p><code dir="ltr">OG-LOAD</code> مسیر orchestration را ثبت می‌کند. <code dir="ltr">OG-LEVEL-DATA</code> از <code dir="ltr">ParseLevelXML</code>، سازندهٔ entity و sky/camera/navmesh استفاده می‌کند. مستند تاریخی Level Format گاهی با serializer تک‌ریشه متفاوت است. <code dir="ltr">OG-LEVEL-XML</code> خواندن هر دو شکل را نشان می‌دهد.</p>
+<p>در <code dir="ltr">OG-HOOK</code>، core <code dir="ltr">level.as</code>، script سطح و <code dir="ltr">LevelHookFile</code>های فعال هرکدام ASContext مستقل دارند. arena با script سطح و scope خودش در engine می‌آید. <code dir="ltr">OG-LEVEL-UPDATE</code> امضای فعلی و fallback legacy، <code dir="ltr">OG-MESSAGE</code> dispatch و <code dir="ltr">OG-LEVEL-DRAW</code> گذرهای GUI را نشان می‌دهند. MovementObject context و update period مجزا دارد.</p>
+<h2 id="فیزیک،-انیمیشن-و-قابلیت-توسعه">فیزیک، انیمیشن و قابلیت توسعه</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>موضوع</th>
+<th>مسیر قابل پیگیری</th>
+<th>آزمون بعدی</th>
+</tr></thead><tbody>
+<tr>
+<td>Input و Camera</td>
+<td><code dir="ltr">OG-POLL</code> → <code dir="ltr">OG-AS-INPUT</code> و <code dir="ltr">OG-CTRL</code> · <code dir="ltr">OG-CAM-OBJ</code> برای دوربین editor</td>
+<td>edge واقعی و focus در حالت‌های مختلف</td>
+</tr>
+<tr>
+<td>Collision و navmesh</td>
+<td><code dir="ltr">OG-PHYSICS</code> · <code dir="ltr">OG-ENV</code> · <code dir="ltr">OG-NAV</code></td>
+<td>تماس روی cap و مرز خطر، سپس خروجی mesh</td>
+</tr>
+<tr>
+<td>Combat و animation</td>
+<td><code dir="ltr">OG-AS-CHAR</code> · <code dir="ltr">OG-COMBAT</code> · <code dir="ltr">OG-ATTACK-XML</code> · <code dir="ltr">OG-ANIM-LOAD</code></td>
+<td>actor اصیل با rig تبدیل‌شده و marker</td>
+</tr>
+<tr>
+<td>Asset lifetime</td>
+<td><code dir="ltr">OG-ASSET-SYNC</code> · <code dir="ltr">OG-ASSET</code> · <code dir="ltr">OG-ENV-LOAD</code></td>
+<td>invalid reference، cache و warmup</td>
+</tr>
+<tr>
+<td>Rendering و صدا</td>
+<td><code dir="ltr">OG-DRAW</code> · <code dir="ltr">OG-SCENE-DRAW</code> · <code dir="ltr">OG-AUDIO</code></td>
+<td>frame capture و A/B هزینهٔ overlay</td>
+</tr>
+<tr>
+<td>Campaign</td>
+<td><code dir="ltr">OG-CAMPAIGN</code> · <code dir="ltr">OG-MOD-LEVEL</code> · <code dir="ltr">OG-MESSAGE</code></td>
+<td>save/reload هر پایان با binary مشخص</td>
+</tr>
+</tbody></table></div>
+<h2 id="build-و-خط-مرزی">Build و خط مرزی</h2>
+<p>CMake entry زیر <code dir="ltr">Projects/CMakeLists.txt</code> است. <code dir="ltr">AUX_DATA</code> به نصب دارای مجوز اشاره می‌کند. scriptهای ویندوز و لینوکس زیر <code dir="ltr">Tools/</code> و build/analyze/format/Steam زیر <code dir="ltr">.github/workflows/</code> بالادست ثبت شده‌اند. <code dir="ltr">Auxiliary</code> و <code dir="ltr">Proprietary</code> gitlinkهای مخصوص مخازن Wolfire هستند. upstream دستور می‌دهد کاربران عمومی آن‌ها را راه‌اندازی نکنند.</p>
+<p>harness به SDK 2.32.0 و TinyXML پین‌شده build می‌کند و callback واقعی اجرا می‌شود. استفاده از fixture به معنای عبور بارگذاری مدل، shader، ورودی، audio یا runtime engine نیست. <code dir="ltr">aslevel_docs.h</code> و <code dir="ltr">aschar_docs.h</code> در نقاط <code dir="ltr">OG-AS-LEVEL-DOC</code> و <code dir="ltr">OG-AS-CHAR-DOC</code> به write root صادر می‌شوند. بازی نصب‌شده برای تولید و مقایسهٔ واقعی آن‌ها لازم است.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="../api-catalog/EXTENSIONS.html"><small>← صفحه قبلی</small><strong>Native extension contracts</strong></a><a class="pn-link" href="../asset-pipelines/README.html"><small>صفحه بعدی →</small><strong>Asset and path pipeline</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li class=""><a href="#ایجاد،-tick-و-پایان">ایجاد، tick و پایان</a></li><li class=""><a href="#بارگذاری-سطح-و-script-context">بارگذاری سطح و script context</a></li><li class=""><a href="#فیزیک،-انیمیشن-و-قابلیت-توسعه">فیزیک، انیمیشن و قابلیت توسعه</a></li><li class=""><a href="#build-و-خط-مرزی">Build و خط مرزی</a></li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

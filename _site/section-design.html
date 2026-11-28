@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>طراحی بازی و جهان‌سازی — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="active">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+        <main class="container">
+          <div class="section-head">
+            <h2>طراحی بازی و جهان‌سازی</h2>
+            <span dir="ltr">Design Bibles · 7 pages</span>
+          </div>
+          <p style="color:var(--muted);margin-top:0;">GDD، TDD، جهان، روایت، شخصیت‌ها و سیستم مبارزه</p>
+          <div class="card" style="margin-bottom:1.25rem;" data-progress-group="design" data-progress-ids="design/ART-BIBLE.md,design/COMBAT-BIBLE.md,design/GDD.md,design/NARRATIVE-BIBLE.md,design/TDD.md,design/WORLD-BIBLE.md,design/characters/NILA.md">
+            <strong>پیشرفت مطالعه این بخش</strong>
+            <div class="progress-text" style="font-size:0.86rem;color:var(--muted);"></div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+          </div>
+          <div class="card-grid"><a class="card" href="pages/design/ART-BIBLE.html"><span class="card-tag" dir="ltr">design</span><h3>Art Bible</h3><p>Art Bible The floating island uses angular slate, desaturated grass, blue-grey shadow and diffuse cloud layers. Give the central play a...</p></a><a class="card" href="pages/design/COMBAT-BIBLE.html"><span class="card-tag" dir="ltr">design</span><h3>Combat Bible</h3><p>Combat Bible Treat each move as fictional simulation data with one owner for resolution. The offline reference runs at 60 Hz. Startup i...</p></a><a class="card" href="pages/design/GDD.html"><span class="card-tag" dir="ltr">design</span><h3>White Rim — Game Design Document</h3><p>White Rim — Game Design Document Core loop . Orient on the floating island, read two signals, plan a route, observe a response, recover...</p></a><a class="card" href="pages/design/NARRATIVE-BIBLE.html"><span class="card-tag" dir="ltr">design</span><h3>Narrative Bible</h3><p>Narrative Bible The Fallen Signal . Nila runs the practice sequence. The second signal lights but its reply never returns. A worn spool...</p></a><a class="card" href="pages/design/TDD.html"><span class="card-tag" dir="ltr">design</span><h3>Technical Design Document</h3><p>Technical Design Document Native package and boundaries Package identity f1ux-white-rim-lab , version 0.1.0 . Source pin in upstream/pi...</p></a><a class="card" href="pages/design/WORLD-BIBLE.html"><span class="card-tag" dir="ltr">design</span><h3>World Bible</h3><p>World Bible White Rim is a repair station on a chain of floating islands. The surface is grass over layered slate. Swells of air below ...</p></a><a class="card" href="pages/design/characters/NILA.html"><span class="card-tag" dir="ltr">design/characters</span><h3>Nila — apprentice route inspector</h3><p>Nila — apprentice route inspector Nila is an original human with a slate-blue work suit, square-collared wind layer, pale bronze field ...</p></a></div>
+        </main>
+        
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

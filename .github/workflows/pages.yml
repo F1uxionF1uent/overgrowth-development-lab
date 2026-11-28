@@ -1,4 +1,4 @@
-name: Deploy Knowledge Portal to GitHub Pages
+name: Deploy Astro Starlight Knowledge Portal to GitHub Pages
 
 on:
   push:
@@ -28,14 +28,33 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Build and validate Knowledge Portal
+      - name: Run Persian Writing orthography polish & audit
         run: |
-          python3 tools/build_portal.py --root . --out _site --validate
+          python3 tools/persian_polish.py --root . --apply --report reports/persian-writing-audit.json
+
+      - name: Generate Obsidian Vault config & MOCs
+        run: |
+          python3 tools/build_obsidian_vault.py --root .
+
+      - name: Sync canonical Markdown to Astro Starlight
+        run: |
+          python3 tools/sync_to_astro.py --root . --out portal-astro/src/content/docs
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install & Build Astro Starlight site
+        working-directory: portal-astro
+        run: |
+          npm install
+          npm run build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: portal-astro/dist
 
   deploy:
     environment:

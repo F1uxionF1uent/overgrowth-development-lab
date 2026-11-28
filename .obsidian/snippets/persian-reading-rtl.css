@@ -1,0 +1,23 @@
+/* Persian Human-Reading RTL Snippet for Obsidian */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.85;
+  letter-spacing: 0 !important;
+}
+.markdown-preview-sizer,
+.cm-contentContainer {
+  max-width: 72ch !important;
+  margin-inline: auto;
+}
+.markdown-preview-view pre,
+.markdown-preview-view code,
+.cm-line.HyperMD-codeblock {
+  direction: ltr !important;
+  text-align: left !important;
+  font-family: "JetBrains Mono", Consolas, monospace;
+}
+.math-block, .math-inline {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}

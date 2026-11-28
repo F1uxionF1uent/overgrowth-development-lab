@@ -1,0 +1,13 @@
+{
+  "html_page_count": 495,
+  "broken_internal_links_count": 0,
+  "broken_internal_links_sample": [],
+  "missing_rtl_count": 0,
+  "json_artifacts_valid": {
+    "search-index.json": true,
+    "graph-data.json": true,
+    "resources-data.json": true,
+    "portal-manifest.json": true
+  },
+  "passed": true
+}

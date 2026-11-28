@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Validation record — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../index.html" class="active">خانه</a><a href="../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../graph.html" class="">گراف دانش</a><a href="../../resources.html" class="">کتابخانه منابع</a><a href="../../status.html" class="">ممیزی و وضعیت</a><a href="../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>گزارش‌ها و وضعیت پروژه</h4>
+                  <ul><li><a class="" href="FINAL-HANDOVER.html">White Rim development lab</a></li><li><a class="" href="GITHUB-ACTIONS.html">Hosted validation evidence</a></li><li><a class="" href="NATIVE-SMOKE.html">Windows runtime smoke sheet</a></li><li><a class="" href="PROGRESS.html">Progress</a></li><li><a class="current" href="VALIDATION.html">Validation record</a></li><li><a class="" href="../workspace/BLOCKERS.html">Open verification</a></li><li><a class="" href="../workspace/CODEX-BOOTSTRAP.html">Continue in Work or Codex</a></li><li><a class="" href="../workspace/DECISIONS.html">Decisions</a></li><li><a class="" href="../workspace/NEXT-ACTIONS.html">Next milestone</a></li><li><a class="" href="../workspace/RISKS.html">Risks</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../index.html">خانه</a> <span>/</span>
+                    <a href="../../section-reports.html">گزارش‌ها و وضعیت پروژه</a> <span>/</span>
+                    <span dir="ltr">reports/VALIDATION.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="reports/VALIDATION.md"
+                        onchange="setPageProgress('reports/VALIDATION.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/reports/VALIDATION.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="validation-record">Validation record</h1>
+<p>The reproducible entry point is <code dir="ltr">python scripts/run_ci.py --native</code> after the upstream bootstrap with an existing C++ compiler. <code dir="ltr">python scripts/run_ci.py</code> checks the complete repository, the course, graph, catalog, original mod and release ZIP, and the automated Python suite.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Area</th>
+<th>Stage</th>
+</tr></thead><tbody>
+<tr>
+<td>Upstream</td>
+<td>Pin verified by git clone and checked source paths</td>
+</tr>
+<tr>
+<td>Course</td>
+<td>101 hand-authored case expectations and 12 capstones</td>
+</tr>
+<tr>
+<td>Native code</td>
+<td>AngelScript 2.32.0 and TinyXML harness, host API supplied by fixtures</td>
+</tr>
+<tr>
+<td>Art</td>
+<td>Blender asset and original source art, separate from render in Phoenix</td>
+</tr>
+<tr>
+<td>Manim</td>
+<td>32 named Python scenes and their lesson references</td>
+</tr>
+<tr>
+<td>Game in Windows</td>
+<td>Requires N1–N9 on the installed, licensed build</td>
+</tr>
+<tr>
+<td>GitHub Actions</td>
+<td>Hosted static and Python validation passed in <a href="GITHUB-ACTIONS.html">run 2</a></td>
+</tr>
+<tr>
+<td>Fresh clone</td>
+<td>Sparse reference recreated and 101 fixtures, four Python tests and the C++ harness passed</td>
+</tr>
+</tbody></table></div>
+<p>On Windows measure discovery, source API dumps, camera, rendering, collision and frame time as specified in <a href="NATIVE-SMOKE.html">NATIVE-SMOKE.md</a>. See <a href="FINAL-HANDOVER.html">final handover</a>.</p>
+<p><a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/reports/validation-log.txt" target="_blank" rel="noopener noreferrer">Local test log</a> · <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/releases/White-Rim-v0.1.0.sha256" target="_blank" rel="noopener noreferrer">Package SHA-256</a>. The fixture mesh and Nila renders were checked visually in Work using the labeled Blender previews. Native deployment on Windows and target GPU measurements remain open.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="PROGRESS.html"><small>← صفحه قبلی</small><strong>Progress</strong></a><a class="pn-link" href="../workspace/BLOCKERS.html"><small>صفحه بعدی →</small><strong>Open verification</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

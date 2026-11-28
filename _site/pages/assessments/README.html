@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سنجش، تمرین و کلیدها — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../index.html" class="active">خانه</a><a href="../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../graph.html" class="">گراف دانش</a><a href="../../resources.html" class="">کتابخانه منابع</a><a href="../../status.html" class="">ممیزی و وضعیت</a><a href="../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>آزمایشگاه‌ها و Manim</h4>
+                  <ul><li><a class="" href="KEYS.html">کلید پیش‌آزمون و آزمون عملی</a></li><li><a class="current" href="README.html">سنجش، تمرین و کلیدها</a></li><li><a class="" href="../experiments/README.html">Experiments</a></li><li><a class="" href="../labs/README.html">آزمایش‌های دوره</a></li><li><a class="" href="../labs/animation/README.html">Nila character laboratory</a></li><li><a class="" href="../visualizations/README.html">دیدارهای فنی و نمودارها</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../index.html">خانه</a> <span>/</span>
+                    <a href="../../section-labs.html">آزمایشگاه‌ها و Manim</a> <span>/</span>
+                    <span dir="ltr">assessments/README.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="assessments/README.md"
+                        onchange="setPageProgress('assessments/README.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/assessments/README.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="سنجش،-تمرین-و-کلیدها">سنجش، تمرین و کلیدها</h1>
+<p>پیش‌آزمون زیر برای انتخاب نقطهٔ شروع است. پاسخ را جدا بنویس و بعد <a href="KEYS.html">کلید</a> را باز کن.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>سؤال</th>
+<th>کار قابل مشاهده</th>
+<th>نمره</th>
+</tr></thead><tbody>
+<tr>
+<td>A1</td>
+<td>از یک Level manifest تا سه فایل واقعی را پیدا کن و خط parser را ثبت کن</td>
+<td>۲</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>دو بردار (۳،۰،۴) و (۱،۰،۰) را dot کن و حد cone ۹۰ درجه را بسنج</td>
+<td>۲</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>برای startup=4، active=2، recovery=6 مشخص کن tick ۶ در کدام وضعیت است</td>
+<td>۲</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>رخداد همزمان outside و correct gate را در یک FSM resolve کن</td>
+<td>۲</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>فرق pass harness و pass روی Windows/GTX را با یک شاهد توضیح بده</td>
+<td>۲</td>
+</tr>
+</tbody></table></div>
+<p>پایان هر ماژول یک capstone عملی دارد. آزمون عملی زیر را همراه fixture و دلیل نتیجه تحویل بده. زمان مرجع هر بخش ۲۵ تا ۵۰ دقیقه است.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>آزمون</th>
+<th>خروجی و داوری</th>
+<th>remediation</th>
+</tr></thead><tbody>
+<tr>
+<td>P1 · C01–C02</td>
+<td>isolate یک mod namespace، نمونهٔ winning trace، و دو anchor script binding. عضویت دو سطح در manifest و fixture reset لازم است</td>
+<td>C01.04 و C02.05</td>
+</tr>
+<tr>
+<td>P2 · C03–C04</td>
+<td>sweep دوربین روی مانع، دو نسبت frame-rate و trace switch mode. در هر سه حالت واحد و expected endpoint گزارش شود</td>
+<td>C03.08 و C04.06</td>
+</tr>
+<tr>
+<td>P3 · C05–C06</td>
+<td>frame chart یک move و دو pose با weight report. case تماس تکراری و dependency تبدیل native لازم است</td>
+<td>C05.03 و C06.08</td>
+</tr>
+<tr>
+<td>P4 · C07–C08</td>
+<td>guard روی یک grid، مسیر no-path و لغو صف تاکتیکی. نتیجهٔ visibility و traversability جدا باشد</td>
+<td>C07.05 و C08.02</td>
+</tr>
+<tr>
+<td>P5 · C09–C10</td>
+<td>دو مسیر پایان داستان و محیط سه‌لایهٔ اصیل با provenance. خروجی clamp یا route و cue ثبت شود</td>
+<td>C09.05 و C10.04</td>
+</tr>
+<tr>
+<td>P6 · C11–C12</td>
+<td>یک low-motion test، ماتریس accessibility، checksum ZIP و شیت native با دامنهٔ روشن</td>
+<td>C11.03 و C12.07</td>
+</tr>
+</tbody></table></div>
+<p>امتیاز هر آزمون ۱۰ با استدلال ۲، پیاده‌سازی ۳، آزمون منفی ۳ و گزارش شواهد ۲ است. ۸ به‌همراه پاس تست منفی برای پذیرش پایه است. شکست به درس remediation وصل شود. برای L4 علت failure را بازتولید و اصلاح کن. برای L5 یک ورودی ندیده به دوستت بده و نتیجهٔ راهنمایی را ثبت کن.</p>
+<p>کلید تمام درس‌ها در <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/curriculum/solutions" target="_blank" rel="noopener noreferrer">curriculum/solutions</a> و مرور در <a href="../curriculum/mastery-rubric.html">Rubric تسلط</a> ثبت‌اند.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="KEYS.html"><small>← صفحه قبلی</small><strong>کلید پیش‌آزمون و آزمون عملی</strong></a><a class="pn-link" href="../experiments/README.html"><small>صفحه بعدی →</small><strong>Experiments</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

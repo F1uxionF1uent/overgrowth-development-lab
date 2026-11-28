@@ -1,0 +1,9 @@
+{
+  "accentColor": "#119da4",
+  "enabledCssSnippets": [
+    "persian-reading-rtl"
+  ],
+  "textFontFamily": "Vazirmatn, Tahoma",
+  "monospaceFontFamily": "JetBrains Mono, Consolas",
+  "baseFontSize": 16
+}

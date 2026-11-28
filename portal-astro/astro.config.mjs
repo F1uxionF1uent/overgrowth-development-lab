@@ -1,0 +1,58 @@
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+import starlightThemeObsidian from 'starlight-theme-obsidian';
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
+
+export default defineConfig({
+  site: 'https://f1uxionf1uent.github.io',
+  base: '/overgrowth-development-lab',
+  markdown: {
+    remarkPlugins: [remarkMath],
+    rehypePlugins: [rehypeKatex],
+  },
+  integrations: [
+    starlight({
+      title: 'Overgrowth Development Lab',
+      defaultLocale: 'root',
+      locales: {
+        root: {
+          label: 'فارسی',
+          lang: 'fa',
+          dir: 'rtl',
+        },
+      },
+      plugins: [starlightThemeObsidian()],
+      customCss: ['./src/styles/persian-reading.css'],
+      head: [
+        {
+          tag: 'link',
+          attrs: {
+            rel: 'stylesheet',
+            href: 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap',
+          },
+        },
+        {
+          tag: 'link',
+          attrs: {
+            rel: 'stylesheet',
+            href: 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css',
+          },
+        },
+      ],
+      social: {
+        github: 'https://github.com/F1uxionF1uent/overgrowth-development-lab',
+      },
+      sidebar: [
+        { label: 'شروع و دید کلی', autogenerate: { directory: 'start' } },
+        { label: 'برنامه درسی جامع (U01–U24)', collapsed: true, autogenerate: { directory: 'universal' } },
+        { label: 'مسیر کاربردی Overgrowth (C01–C12)', collapsed: true, autogenerate: { directory: 'applied' } },
+        { label: 'طراحی بازی و جهان‌سازی', collapsed: true, autogenerate: { directory: 'design' } },
+        { label: 'معماری و مهندسی موتور', collapsed: true, autogenerate: { directory: 'engineering' } },
+        { label: 'آزمایشگاه‌ها و Manim', collapsed: true, autogenerate: { directory: 'labs' } },
+        { label: 'پژوهش و گراف دانش', collapsed: true, autogenerate: { directory: 'research' } },
+        { label: 'ممیزی و گزارش‌ها', collapsed: true, autogenerate: { directory: 'audit' } },
+      ],
+    }),
+  ],
+});

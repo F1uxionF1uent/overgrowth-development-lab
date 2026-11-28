@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>آزمایشگاه‌ها و Manim — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="active">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+        <main class="container">
+          <div class="section-head">
+            <h2>آزمایشگاه‌ها و Manim</h2>
+            <span dir="ltr">Labs &amp; Visuals · 6 pages</span>
+          </div>
+          <p style="color:var(--muted);margin-top:0;">آزمایشگاه‌های اجرایی، نمودارها و صحنه‌های بصری‌سازی</p>
+          <div class="card" style="margin-bottom:1.25rem;" data-progress-group="labs" data-progress-ids="assessments/KEYS.md,assessments/README.md,experiments/README.md,labs/README.md,labs/animation/README.md,visualizations/README.md">
+            <strong>پیشرفت مطالعه این بخش</strong>
+            <div class="progress-text" style="font-size:0.86rem;color:var(--muted);"></div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+          </div>
+          <div class="card-grid"><a class="card" href="pages/assessments/KEYS.html"><span class="card-tag" dir="ltr">assessments</span><h3>کلید پیش‌آزمون و آزمون عملی</h3><p>کلید پیش‌آزمون و آزمون عملی - A1 . مسیر manifest f1ux-arena/floating arena.xml تحت Data/Levels است. type file به Object XML می‌رود، سپس...</p></a><a class="card" href="pages/assessments/README.html"><span class="card-tag" dir="ltr">assessments</span><h3>سنجش، تمرین و کلیدها</h3><p>سنجش، تمرین و کلیدها پیش‌آزمون زیر برای انتخاب نقطهٔ شروع است. پاسخ را جدا بنویس و بعد کلید KEYS.md را باز کن. سؤال کار قابل مشاهده نمر...</p></a><a class="card" href="pages/experiments/README.html"><span class="card-tag" dir="ltr">experiments</span><h3>Experiments</h3><p>Experiments Run python -m experiments.vertical slice to replay the offline drill, two mutually exclusive story outcomes, an occluded ta...</p></a><a class="card" href="pages/labs/README.html"><span class="card-tag" dir="ltr">labs</span><h3>آزمایش‌های دوره</h3><p>آزمایش‌های دوره در ریشهٔ repo، python -m labs.run --list شناسهٔ تمرین‌ها را نشان می‌دهد. به عنوان نمونه، python -m labs.run C03.01 داده...</p></a><a class="card" href="pages/labs/animation/README.html"><span class="card-tag" dir="ltr">labs/animation</span><h3>Nila character laboratory</h3><p>Nila character laboratory Nila.blend ../../assets/characters/Nila.blend is an editable original segmented humanoid with an armature and...</p></a><a class="card" href="pages/visualizations/README.html"><span class="card-tag" dir="ltr">visualizations</span><h3>دیدارهای فنی و نمودارها</h3><p>دیدارهای فنی و نمودارها فهرست ۳۲ صحنه و درس‌ها manim/catalog.json · منبع Manim manim/scenes.py · نقشهٔ engine ../engineering/architectu...</p></a></div>
+        </main>
+        
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

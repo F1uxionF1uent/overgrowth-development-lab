@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ADR 0002 · Private offline knowledge portal — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../../index.html" class="active">خانه</a><a href="../../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../../graph.html" class="">گراف دانش</a><a href="../../../resources.html" class="">کتابخانه منابع</a><a href="../../../status.html" class="">ممیزی و وضعیت</a><a href="../../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>معماری و مهندسی موتور</h4>
+                  <ul><li><a class="" href="../api-catalog/EXTENSIONS.html">Native extension contracts</a></li><li><a class="" href="../architecture/PHOENIX.html">معماری Phoenix در pin پروژه</a></li><li><a class="" href="../asset-pipelines/README.html">Asset and path pipeline</a></li><li><a class="" href="../benchmarks/GTX-1650.html">Benchmark protocol</a></li><li><a class="" href="0001-script-first.html">0001 · Native, script-first</a></li><li><a class="current" href="0002-private-portal.html">ADR 0002 · Private offline knowledge portal</a></li><li><a class="" href="../source-analysis/README.html">Pinned source inventory</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../../index.html">خانه</a> <span>/</span>
+                    <a href="../../../section-engineering.html">معماری و مهندسی موتور</a> <span>/</span>
+                    <span dir="ltr">engineering/decisions/0002-private-portal.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="engineering/decisions/0002-private-portal.md"
+                        onchange="setPageProgress('engineering/decisions/0002-private-portal.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/decisions/0002-private-portal.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="adr-0002-private-offline-knowledge-portal">ADR 0002 · Private offline knowledge portal</h1>
+<p>Status: adopted for the explicitly requested local build, 2026-11-28. The canonical sources are the repository Markdown, lesson records, resource evidence and typed graph. An independent static compiler uses Python 3.10+ and handwritten local CSS and JavaScript. It emits static, mutually linked documents with a searchable text index, MathML, diagrams, local progress and offline media. Building requires no package installation, account, network call, service or database.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Candidate</th>
+<th>Benefit for this repository</th>
+<th>Cost or constraint</th>
+</tr></thead><tbody>
+<tr>
+<td>MkDocs Material</td>
+<td>Built-in navigation and search</td>
+<td>Python theme and plugin dependencies, approval and edition management</td>
+</tr>
+<tr>
+<td>Jekyll</td>
+<td>GitHub Pages integration</td>
+<td>Ruby toolchain; still subject to account visibility restrictions</td>
+</tr>
+<tr>
+<td>Docusaurus</td>
+<td>Rich documentation components</td>
+<td>React/Node build graph beyond current requirements</td>
+</tr>
+<tr>
+<td>Astro/Starlight</td>
+<td>Static output and strong docs defaults</td>
+<td>Additional Node toolchain and plugin choices</td>
+</tr>
+<tr>
+<td>Repository Python compiler</td>
+<td>Reuses the existing canonical data, offline file URLs and existing CI</td>
+<td>Markdown dialect, math and navigation need explicit renderer tests</td>
+</tr>
+</tbody></table></div>
+<p>The authenticated <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/settings/pages" target="_blank" rel="noopener noreferrer">repository settings</a> offered an upgrade or making the repository public to enable Pages. GitHub Free supports Pages from public repositories; privately published project sites require an eligible Enterprise Cloud organization. A private source on a paid personal plan would not by itself enforce private readership. No hosting or billing setting was changed. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages" target="_blank" rel="noopener noreferrer">Pages plans</a> · <a href="https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/about-privately-published-github-pages-sites" target="_blank" rel="noopener noreferrer">private access controls</a></p>
+<p>Future hosting or dependency adoption needs a separate decision. Deployment preparation is an inert template outside the workflow-discovery directory. The public candidate uses an explicit input allowlist; its validator rejects private curriculum, mod and asset payloads. The private offline package has its own evidence boundary.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="0001-script-first.html"><small>← صفحه قبلی</small><strong>0001 · Native, script-first</strong></a><a class="pn-link" href="../source-analysis/README.html"><small>صفحه بعدی →</small><strong>Pinned source inventory</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

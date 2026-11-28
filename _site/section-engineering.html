@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معماری و مهندسی موتور — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="active">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+        <main class="container">
+          <div class="section-head">
+            <h2>معماری و مهندسی موتور</h2>
+            <span dir="ltr">Engineering · 7 pages</span>
+          </div>
+          <p style="color:var(--muted);margin-top:0;">تحلیل سورس، کاتالوگ API، گراف‌ها و پایپ‌لاین دارایی</p>
+          <div class="card" style="margin-bottom:1.25rem;" data-progress-group="engineering" data-progress-ids="engineering/api-catalog/EXTENSIONS.md,engineering/architecture/PHOENIX.md,engineering/asset-pipelines/README.md,engineering/benchmarks/GTX-1650.md,engineering/decisions/0001-script-first.md,engineering/decisions/0002-private-portal.md,engineering/source-analysis/README.md">
+            <strong>پیشرفت مطالعه این بخش</strong>
+            <div class="progress-text" style="font-size:0.86rem;color:var(--muted);"></div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+          </div>
+          <div class="card-grid"><a class="card" href="pages/engineering/api-catalog/EXTENSIONS.html"><span class="card-tag" dir="ltr">engineering/api-catalog</span><h3>Native extension contracts</h3><p>Native extension contracts Use anchor IDs ../source-analysis/anchors.json for exact pinned references and registration samples registra...</p></a><a class="card" href="pages/engineering/architecture/PHOENIX.html"><span class="card-tag" dir="ltr">engineering/architecture</span><h3>معماری Phoenix در pin پروژه</h3><p>معماری Phoenix در pin پروژه مرجع به 245fe4828631c84c0023d29d1525f5716ccb6106 ، شاخهٔ عمومی main و تاریخ commit 2025-03-20 متصل است. رکو...</p></a><a class="card" href="pages/engineering/asset-pipelines/README.html"><span class="card-tag" dir="ltr">engineering/asset-pipelines</span><h3>Asset and path pipeline</h3><p>Asset and path pipeline For a White Rim instance, Level XML actor type file resolves to Data/Objects/f1ux-arena/ .xml , then Model , Co...</p></a><a class="card" href="pages/engineering/benchmarks/GTX-1650.html"><span class="card-tag" dir="ltr">engineering/benchmarks</span><h3>Benchmark protocol</h3><p>Benchmark protocol Target experiment, Windows laptop and GTX 1650. Fix resolution at 1920×1080, frame cap and VSync, driver version, qu...</p></a><a class="card" href="pages/engineering/decisions/0001-script-first.html"><span class="card-tag" dir="ltr">engineering/decisions</span><h3>0001 · Native, script-first</h3><p>0001 · Native, script-first Use Phoenix EnvObject/Level XML, level-local AngelScript and original assets. First prove load and lifecycl...</p></a><a class="card" href="pages/engineering/decisions/0002-private-portal.html"><span class="card-tag" dir="ltr">engineering/decisions</span><h3>ADR 0002 · Private offline knowledge portal</h3><p>ADR 0002 · Private offline knowledge portal Status: adopted for the explicitly requested local build, 2026-11-28. The canonical sources...</p></a><a class="card" href="pages/engineering/source-analysis/README.html"><span class="card-tag" dir="ltr">engineering/source-analysis</span><h3>Pinned source inventory</h3><p>Pinned source inventory The pin ../../upstream/pin.json identifies the default branch observed, commit, date, license and two submodule...</p></a></div>
+        </main>
+        
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

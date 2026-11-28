@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ممیزی و اعتبارسنجی — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="active">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+        <main class="container">
+          <div class="section-head">
+            <h2>ممیزی و اعتبارسنجی</h2>
+            <span dir="ltr">Audit &amp; QA · 6 pages</span>
+          </div>
+          <p style="color:var(--muted);margin-top:0;">گزارش ممیزی فاز ۲، اقدامات اصلاحی و ماتریس ردیابی</p>
+          <div class="card" style="margin-bottom:1.25rem;" data-progress-group="audit" data-progress-ids="audit/AUDIT-REPORT.md,audit/CORRECTIVE-ACTIONS.md,audit/REMAINING-BLOCKERS.md,audit/VALIDATION-EVIDENCE.md,audit/specifications/PHASE-I.md,audit/specifications/PHASE-II.md">
+            <strong>پیشرفت مطالعه این بخش</strong>
+            <div class="progress-text" style="font-size:0.86rem;color:var(--muted);"></div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+          </div>
+          <div class="card-grid"><a class="card" href="pages/audit/AUDIT-REPORT.html"><span class="card-tag" dir="ltr">audit</span><h3>Independent audit of the White Rim baseline</h3><p>Independent audit of the White Rim baseline The private GitHub commit 667e3f2d98c94eff3b07661c634ad8536b3a8f97 and local baseline c1396...</p></a><a class="card" href="pages/audit/CORRECTIVE-ACTIONS.html"><span class="card-tag" dir="ltr">audit</span><h3>Corrective actions</h3><p>Corrective actions Finding Action and acceptance --- --- Isolated rebuild Resolve the repository root explicitly. Execute the direct ge...</p></a><a class="card" href="pages/audit/REMAINING-BLOCKERS.html"><span class="card-tag" dir="ltr">audit</span><h3>Evidence still requiring an external environment</h3><p>Evidence still requiring an external environment Gate Required evidence Resume --- --- --- Licensed Overgrowth on Windows Build ID, gen...</p></a><a class="card" href="pages/audit/VALIDATION-EVIDENCE.html"><span class="card-tag" dir="ltr">audit</span><h3>Validation evidence</h3><p>Validation evidence Baseline native/static output baseline/checks.txt · 399-file manifest baseline/snapshot.json · full text audit of 1...</p></a><a class="card" href="pages/audit/specifications/PHASE-I.html"><span class="card-tag" dir="ltr">audit/specifications</span><h3>MASTER EXECUTION DIRECTIVE — Overgrowth Total Conversion</h3><p>MASTER EXECUTION DIRECTIVE — Overgrowth Total Conversion Act as an autonomous research, curriculum engineering, software architecture, ...</p></a><a class="card" href="pages/audit/specifications/PHASE-II.html"><span class="card-tag" dir="ltr">audit/specifications</span><h3>MASTER EXECUTION DIRECTIVE — PHASE II</h3><p>MASTER EXECUTION DIRECTIVE — PHASE II Independent Audit, Universal Game Development Mastery &amp; GitHub Pages Knowledge Portal 0. Executio...</p></a></div>
+        </main>
+        
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "readableLineLength": true,
+  "showLineNumber": true,
+  "rightToLeft": true,
+  "attachmentFolderPath": "assets",
+  "userIgnoreFilters": [
+    "portal-astro/",
+    "_site/",
+    "dist/",
+    "upstream/",
+    "node_modules/"
+  ]
+}

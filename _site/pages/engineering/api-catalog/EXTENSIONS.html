@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Native extension contracts — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../../index.html" class="active">خانه</a><a href="../../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../../graph.html" class="">گراف دانش</a><a href="../../../resources.html" class="">کتابخانه منابع</a><a href="../../../status.html" class="">ممیزی و وضعیت</a><a href="../../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>معماری و مهندسی موتور</h4>
+                  <ul><li><a class="current" href="EXTENSIONS.html">Native extension contracts</a></li><li><a class="" href="../architecture/PHOENIX.html">معماری Phoenix در pin پروژه</a></li><li><a class="" href="../asset-pipelines/README.html">Asset and path pipeline</a></li><li><a class="" href="../benchmarks/GTX-1650.html">Benchmark protocol</a></li><li><a class="" href="../decisions/0001-script-first.html">0001 · Native, script-first</a></li><li><a class="" href="../decisions/0002-private-portal.html">ADR 0002 · Private offline knowledge portal</a></li><li><a class="" href="../source-analysis/README.html">Pinned source inventory</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../../index.html">خانه</a> <span>/</span>
+                    <a href="../../../section-engineering.html">معماری و مهندسی موتور</a> <span>/</span>
+                    <span dir="ltr">engineering/api-catalog/EXTENSIONS.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="engineering/api-catalog/EXTENSIONS.md"
+                        onchange="setPageProgress('engineering/api-catalog/EXTENSIONS.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/api-catalog/EXTENSIONS.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="native-extension-contracts">Native extension contracts</h1>
+<p>Use <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/source-analysis/anchors.json" target="_blank" rel="noopener noreferrer">anchor IDs</a> for exact pinned references and <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/engineering/api-catalog/registrations.csv.gz" target="_blank" rel="noopener noreferrer">registration samples</a> for declarations. Runtime evidence has a build-specific scope.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Capability</th>
+<th>Pinned source</th>
+<th>Current evidence</th>
+</tr></thead><tbody>
+<tr>
+<td>Discover package and manifest levels</td>
+<td><code dir="ltr">OG-MOD-DISCOVER</code>, <code dir="ltr">OG-MOD</code>, <code dir="ltr">OG-MOD-LEVEL</code></td>
+<td>Static and TinyXML fixture</td>
+</tr>
+<tr>
+<td>Add one level-local script</td>
+<td><code dir="ltr">OG-LEVEL-XML</code>, <code dir="ltr">OG-SCRIPT-PATH</code>, <code dir="ltr">OG-HOOK</code></td>
+<td>Fixtured native AngelScript execution</td>
+</tr>
+<tr>
+<td>Extend all levels from an active mod</td>
+<td><code dir="ltr">LevelHookFile</code> in <code dir="ltr">OG-MOD-HOOK</code> and <code dir="ltr">OG-MOD-ACTIVE</code></td>
+<td>Pinned contract</td>
+</tr>
+<tr>
+<td>Lifecycle and events</td>
+<td><code dir="ltr">Init(string level_name)</code>, <code dir="ltr">Update(int is_paused)</code>, <code dir="ltr">ReceiveMessage(string message)</code></td>
+<td>Real script dispatched from C++ fixture</td>
+</tr>
+<tr>
+<td>HUD/UI</td>
+<td><code dir="ltr">DrawGUI()</code> family in <code dir="ltr">OG-LEVEL-DRAW</code>; IMUI in <code dir="ltr">OG-IMUI</code>; keyed <code dir="ltr">DebugText</code> in <code dir="ltr">OG-AS-DEBUG</code></td>
+<td>Debug text fixture and registration</td>
+</tr>
+<tr>
+<td>Camera view</td>
+<td><code dir="ltr">camera.GetPos()</code> and <code dir="ltr">GetFacing()</code>, <code dir="ltr">OG-AS-CAMERA</code></td>
+<td>Read-only polling in fixture</td>
+</tr>
+<tr>
+<td>Input</td>
+<td><code dir="ltr">GetInputPressedFiltered</code> and mode flags, <code dir="ltr">OG-AS-INPUT</code></td>
+<td>Presses mocked. Platform mapping needs live test</td>
+</tr>
+<tr>
+<td>Scene inspection</td>
+<td><code dir="ltr">GetObjectIDs()</code>, <code dir="ltr">ObjectExists(int)</code>, <code dir="ltr">ReadObjectFromID(int)</code>, <code dir="ltr">Object::GetTranslation()</code></td>
+<td>Fixture covers lookup and probe text</td>
+</tr>
+<tr>
+<td>Character inspection</td>
+<td><code dir="ltr">GetNumCharacters()</code>, <code dir="ltr">ReadCharacter(int)</code>, <code dir="ltr">ReadCharacterID(int)</code>, candidate <code dir="ltr">GetIntVar(&quot;knocked_out&quot;)</code></td>
+<td>Optional fixture and registration; skip if empty</td>
+</tr>
+<tr>
+<td>Timing</td>
+<td><code dir="ltr">time_step</code>, <code dir="ltr">ui_time</code>, <code dir="ltr">GetPerformanceCounter()</code>, <code dir="ltr">GetPerformanceFrequency()</code></td>
+<td>Fixture timing path</td>
+</tr>
+<tr>
+<td>Scene and render</td>
+<td>Native EnvObject, light and GLSL, <code dir="ltr">OG-ENV-LOAD</code>, <code dir="ltr">OG-SCENE-DRAW</code></td>
+<td>Original pipeline output and static contracts</td>
+</tr>
+<tr>
+<td>Full orthographic override</td>
+<td>Camera binding evidence supports view controls; projection ownership spans engine and render</td>
+<td>Offline profile only, needs focused experiment</td>
+</tr>
+<tr>
+<td>Custom humanoid rig</td>
+<td><code dir="ltr">OG-ACTOR</code>, <code dir="ltr">OG-CHAR</code>, <code dir="ltr">OG-ANIM-LOAD</code></td>
+<td>Blender asset with native conversion pending</td>
+</tr>
+<tr>
+<td>Campaign and tactical mode</td>
+<td><code dir="ltr">OG-CAMPAIGN</code>, <code dir="ltr">OG-AS-INPUT</code>, <code dir="ltr">OG-IMUI</code></td>
+<td>Offline design fixtures</td>
+</tr>
+</tbody></table></div>
+<p>The deprecated mod design draft mentions generic Hook entries. The inspected parser reads <code dir="ltr">LevelHookFile</code> from the manifest. For per-character control, the inspected level loader recognizes PCScript/NPCScript metadata and resolve logic. For native player-scale use, capture both generated docs from the local installation before changing API usage.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="../architecture/PHOENIX.html"><small>صفحه بعدی →</small><strong>معماری Phoenix در pin پروژه</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

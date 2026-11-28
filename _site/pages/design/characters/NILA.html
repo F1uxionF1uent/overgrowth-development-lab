@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nila — apprentice route inspector — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../../index.html" class="active">خانه</a><a href="../../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../../graph.html" class="">گراف دانش</a><a href="../../../resources.html" class="">کتابخانه منابع</a><a href="../../../status.html" class="">ممیزی و وضعیت</a><a href="../../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>طراحی بازی و جهان‌سازی</h4>
+                  <ul><li><a class="" href="../ART-BIBLE.html">Art Bible</a></li><li><a class="" href="../COMBAT-BIBLE.html">Combat Bible</a></li><li><a class="" href="../GDD.html">White Rim — Game Design Document</a></li><li><a class="" href="../NARRATIVE-BIBLE.html">Narrative Bible</a></li><li><a class="" href="../TDD.html">Technical Design Document</a></li><li><a class="" href="../WORLD-BIBLE.html">World Bible</a></li><li><a class="current" href="NILA.html">Nila — apprentice route inspector</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../../index.html">خانه</a> <span>/</span>
+                    <a href="../../../section-design.html">طراحی بازی و جهان‌سازی</a> <span>/</span>
+                    <span dir="ltr">design/characters/NILA.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="design/characters/NILA.md"
+                        onchange="setPageProgress('design/characters/NILA.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/design/characters/NILA.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="nila-apprentice-route-inspector">Nila — apprentice route inspector</h1>
+<p>Nila is an original human with a slate-blue work suit, square-collared wind layer, pale bronze field badge and teal safety strap. Exaggerate wrist gloves and boot silhouette for readable pose without depending on textures. Three readable states are neutral rest, guard and one step onto a signal plate.</p>
+<p>The Blender experiment uses modular low-poly parts and a presentation rig. Target asset investigation will add a continuous deformable mesh and skin weights at elbows and knees. The native skeleton, motion, ragdoll and Actor loader are separate integration tests. See <a href="../../labs/animation/README.html">asset notes</a>.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="../WORLD-BIBLE.html"><small>← صفحه قبلی</small><strong>World Bible</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

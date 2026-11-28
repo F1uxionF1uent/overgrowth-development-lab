@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>گراف دانش — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="active">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+    <main class="container">
+      <div class="section-head">
+        <h2>کاوشگر گراف دانش مشترک</h2>
+        <span dir="ltr">2650 Nodes · 6454 Edges</span>
+      </div>
+      <p style="color:var(--muted);margin-top:0;">نمای تعاملی گره‌ها و روابط میان برنامه درسی جامع، مسیر کاربردی Overgrowth، موتور Phoenix و منابع پژوهشی (تولید مستقیم از <code>knowledge/nodes.jsonl</code> و <code>edges.jsonl</code>).</p>
+      <div class="filter-bar">
+        <input id="gSearch" type="search" placeholder="فیلتر گره‌ها بر اساس شناسه، عنوان یا نوع..." />
+        <select id="gType"><option value="">همه انواع گره</option></select>
+      </div>
+      <canvas id="graphCanvas" width="1100" height="460"></canvas>
+      <div class="table-wrap" style="margin-top:1.25rem;">
+        <table>
+          <thead><tr><th>شناسه</th><th>نوع</th><th>عنوان / برچسب</th><th>جزئیات</th></tr></thead>
+          <tbody id="gTableBody"></tbody>
+        </table>
+      </div>
+    </main>
+    
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+    <script>
+    (async function(){
+      const data = await fetch('graph-data.json').then(r => r.json());
+      const nodes = data.nodes || [];
+      const edges = data.edges || [];
+      const types = [...new Set(nodes.map(n => n.type || n.entity_type || 'concept'))].sort();
+      const sel = document.getElementById('gType');
+      types.forEach(t => { const o = document.createElement('option'); o.value = t; o.textContent = t; sel.appendChild(o); });
+      const canvas = document.getElementById('graphCanvas');
+      const ctx = canvas.getContext('2d');
+      const colors = ['#119da4', '#48733d', '#d98c1f', '#6c5ce7', '#e17055', '#0984e3', '#00b894'];
+      const typeColor = t => colors[Math.abs(types.indexOf(t)) % colors.length];
+
+      function draw(filtered){
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const sample = filtered.slice(0, 140);
+        const pos = {};
+        const cx = canvas.width / 2, cy = canvas.height / 2;
+        sample.forEach((n, idx) => {
+          const angle = (idx / Math.max(sample.length, 1)) * Math.PI * 2;
+          const ring = 95 + (idx % 4) * 44;
+          const x = cx + Math.cos(angle) * ring * 1.9;
+          const y = cy + Math.sin(angle) * ring * 0.92;
+          pos[n.id] = { x, y, n };
+        });
+        ctx.strokeStyle = 'rgba(130, 155, 175, 0.24)';
+        ctx.lineWidth = 1;
+        edges.forEach(e => {
+          const a = pos[e.source || e.from], b = pos[e.target || e.to];
+          if (a && b) { ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+        });
+        Object.values(pos).forEach(({x, y, n}) => {
+          const t = n.type || n.entity_type || 'concept';
+          ctx.fillStyle = typeColor(t);
+          ctx.beginPath(); ctx.arc(x, y, 5.2, 0, Math.PI * 2); ctx.fill();
+        });
+      }
+
+      function render(){
+        const q = document.getElementById('gSearch').value.trim().toLowerCase();
+        const t = sel.value;
+        const filtered = nodes.filter(n => {
+          const nt = n.type || n.entity_type || 'concept';
+          if (t && nt !== t) return false;
+          if (!q) return true;
+          return JSON.stringify(n).toLowerCase().includes(q);
+        });
+        draw(filtered);
+        document.getElementById('gTableBody').innerHTML = filtered.slice(0, 100).map(n => `
+          <tr>
+            <td dir="ltr"><code>${n.id || ''}</code></td>
+            <td><span class="badge b-info">${n.type || n.entity_type || 'node'}</span></td>
+            <td>${n.label || n.title || n.name || ''}</td>
+            <td style="color:var(--muted);font-size:0.84rem;">${(n.summary || n.description || '').slice(0, 120)}</td>
+          </tr>
+        `).join('');
+      }
+      document.getElementById('gSearch').addEventListener('input', render);
+      sel.addEventListener('change', render);
+      render();
+    })();
+    </script>
+    
+</body>
+</html>

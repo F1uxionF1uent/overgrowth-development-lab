@@ -1,0 +1,52 @@
+/* Human-Reading Persian RTL Editorial Theme for Astro Starlight */
+:root {
+  --sl-font: 'Vazirmatn', 'IRANSans', 'Segoe UI', Tahoma, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+  --sl-color-accent-low: #102f33;
+  --sl-color-accent: #119da4;
+  --sl-color-accent-high: #8ce5e8;
+  --sl-content-width: 68ch;
+  --sl-line-height: 1.85;
+  --sl-line-height-headings: 1.38;
+}
+
+:root[data-theme='light'] {
+  --sl-color-bg: #f7f9f7;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #f1f5f3;
+  --sl-color-accent-low: #dff3f4;
+  --sl-color-accent: #0f8a91;
+  --sl-color-accent-high: #0a4e52;
+}
+
+body {
+  letter-spacing: 0 !important;
+  font-feature-settings: 'ss01' on;
+}
+
+.sl-markdown-content p,
+.sl-markdown-content li {
+  line-height: 1.88;
+  font-size: 1.02rem;
+}
+
+.sl-markdown-content pre,
+.sl-markdown-content code,
+.expressive-code {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate;
+}
+
+.katex-display,
+.katex {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+
+.sl-markdown-content blockquote {
+  border-inline-start: 4px solid var(--sl-color-accent);
+  background: var(--sl-color-accent-low);
+  padding: 0.85rem 1.15rem;
+  border-radius: 0.65rem;
+}

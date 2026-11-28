@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>کتابخانه منابع — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="active">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+    <main class="container">
+      <div class="section-head">
+        <h2>کتابخانه منابع پژوهشی و آموزشی</h2>
+        <span dir="ltr">357 Curated Resources</span>
+      </div>
+      <div class="filter-bar">
+        <input id="rSearch" type="search" placeholder="جستجو در عنوان کتاب، مقاله، نویسنده، ماژول یا لینک..." />
+        <select id="rType"><option value="">همه انواع منبع</option></select>
+        <select id="rStatus"><option value="">همه وضعیت‌های راستی‌آزمایی</option></select>
+      </div>
+      <div id="rCount" style="color:var(--muted);margin-bottom:0.8rem;font-size:0.9rem;"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>شناسه</th><th>عنوان و نویسنده</th><th>نوع</th><th>وضعیت</th><th>لینک مرجع</th></tr></thead>
+          <tbody id="rBody"></tbody>
+        </table>
+      </div>
+    </main>
+    
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+    <script>
+    (async function(){
+      const items = await fetch('resources-data.json').then(r => r.json());
+      const types = [...new Set(items.map(x => x.resource_type || x.type || 'resource'))].sort();
+      const stats = [...new Set(items.map(x => x.verification_status || x.access_status || 'unknown'))].sort();
+      const tSel = document.getElementById('rType');
+      const sSel = document.getElementById('rStatus');
+      types.forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = v; tSel.appendChild(o); });
+      stats.forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = v; sSel.appendChild(o); });
+      function render(){
+        const q = document.getElementById('rSearch').value.trim().toLowerCase();
+        const t = tSel.value, s = sSel.value;
+        const rows = items.filter(x => {
+          if (t && (x.resource_type || x.type || 'resource') !== t) return false;
+          if (s && (x.verification_status || x.access_status || 'unknown') !== s) return false;
+          if (!q) return true;
+          return JSON.stringify(x).toLowerCase().includes(q);
+        });
+        document.getElementById('rCount').textContent = `نمایش ${Math.min(rows.length, 150)} از ${rows.length} منبع مطابق`;
+        document.getElementById('rBody').innerHTML = rows.slice(0, 150).map(x => {
+          const url = x.canonical_url || x.access_url || x.url || '';
+          const link = url ? `<a href="${url}" target="_blank" rel="noopener noreferrer">مشاهده ↗</a>` : '—';
+          return `<tr>
+            <td dir="ltr"><code>${x.id || ''}</code></td>
+            <td><strong>${x.title || ''}</strong><div style="color:var(--muted);font-size:0.83rem;">${x.authors || x.author || ''} ${x.publication_year ? '('+x.publication_year+')' : ''}</div></td>
+            <td><span class="badge b-info">${x.resource_type || x.type || ''}</span></td>
+            <td><span class="badge b-ok">${x.verification_status || x.access_status || ''}</span></td>
+            <td>${link}</td>
+          </tr>`;
+        }).join('');
+      }
+      document.getElementById('rSearch').addEventListener('input', render);
+      tSel.addEventListener('change', render);
+      sSel.addEventListener('change', render);
+      render();
+    })();
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>شروع در ویندوز — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../index.html" class="active">خانه</a><a href="../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../graph.html" class="">گراف دانش</a><a href="../resources.html" class="">کتابخانه منابع</a><a href="../status.html" class="">ممیزی و وضعیت</a><a href="../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>شروع و دید کلی</h4>
+                  <ul><li><a class="" href="AGENTS.html">Overgrowth Development Lab</a></li><li><a class="" href="CHANGELOG.html">Changelog</a></li><li><a class="" href="CONTRIBUTING.html">Contributing</a></li><li><a class="" href="LICENSES.html">Licenses</a></li><li><a class="" href="README.html">Overgrowth Development Lab</a></li><li><a class="" href="ROADMAP.html">Roadmap</a></li><li><a class="" href="SECURITY.html">Project integrity</a></li><li><a class="current" href="START-HERE.html">شروع در ویندوز</a></li><li><a class="" href="THIRD_PARTY_NOTICES.html">Third-party notices</a></li><li><a class="" href="assets/README.html">Authored assets</a></li><li><a class="" href="docs/PORTAL-ARCHITECTURE.html">Architecture Decision Record — GitHub Pages Knowledge Portal (ADR-PORTAL-001)</a></li><li><a class="" href="releases/README.html">Private packages</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../index.html">خانه</a> <span>/</span>
+                    <a href="../section-start.html">شروع و دید کلی</a> <span>/</span>
+                    <span dir="ltr">START-HERE.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="START-HERE.md"
+                        onchange="setPageProgress('START-HERE.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/START-HERE.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="شروع-در-ویندوز">شروع در ویندوز</h1>
+<p>Windows laptop · Python 3.10+ · Git · Overgrowth نصب‌شده با مجوز کاربر. برای کار آموزشی و static check تنها Git/Python لازم‌اند. ابزارهای اختیاری موجود را با Detect ببین و بستهٔ جدید را پیش از نصب مرور کن.</p>
+<h2 id="۱-مخزن،-sha-موتور-و-اولین-درس">۱. مخزن، SHA موتور و اولین درس</h2>
+<div class="code-wrap" dir="ltr"><div class="code-bar"><span class="code-lang">powershell</span><button class="copy-btn" type="button" onclick="copyCode(this)">Copy</button></div><pre><code class="language-powershell">git clone https://github.com/F1uxionF1uent/overgrowth-development-lab.git
+Set-Location -LiteralPath &quot;.\overgrowth-development-lab&quot;
+.\scripts\Overgrowth-Lab.ps1 -Action Detect
+.\scripts\Overgrowth-Lab.ps1 -Action Bootstrap
+.\scripts\Overgrowth-Lab.ps1 -Action Bootstrap -Apply
+py -3 -m labs.run C01.01
+py -3 tools/validate.py</code></pre></div>
+<p><a href="curriculum/modules/C01/C01.01.html">درس C01.01</a> را با پیش‌بینی resolve یک فایل بخوان. اولین تغییر توسعه، افزودن یک نشانگر اصیلِ رنگ و شکل برای Gate B در شاخهٔ تازه است. ابتدا <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/design/levels/white-rim.json" target="_blank" rel="noopener noreferrer">قرارداد سطح</a> و <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/scripts/generate_arena.py" target="_blank" rel="noopener noreferrer">generator</a> را بخوان. یک case کوچک پیدا کردن نشانگر و مانع را جدا از تغییر art بنویس.</p>
+<p>برای راه‌اندازی C++ native harness با compiler موجود <code dir="ltr">py -3 scripts/test_native.py</code> را اجرا کن. pin و SDK در پوشهٔ engine reference قرار می‌گیرند. برای build کامل engine در کپی جدا sparse checkout را غیرفعال کن تا تمام source و library tree حاضر شوند. CMake، Visual Studio و دادهٔ بازی پیش‌نیازهای جداگانه دارند. <a href="https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/COMPILING.md" target="_blank" rel="noopener noreferrer">راهنمای build رسمی در SHA ثابت</a>.</p>
+<h2 id="۲-مسیر-پیشفرض-بسته-و-آزمایش-ایزوله">۲. مسیر پیش‌فرض بسته و آزمایش ایزوله</h2>
+<p><code dir="ltr">Detect</code> پوشه‌های Steam و build ID قابل‌مشاهده را فهرست می‌کند. پیش‌فرض engine در Windows پوشهٔ Documents شناخته‌شده با زیرمسیر <code dir="ltr">Wolfire\Overgrowth</code> است. اگر build تو از <code dir="ltr">--write-dir</code> پشتیبانی می‌کند، مسیر جدا برای smoke مناسب است.</p>
+<div class="code-wrap" dir="ltr"><div class="code-bar"><span class="code-lang">powershell</span><button class="copy-btn" type="button" onclick="copyCode(this)">Copy</button></div><pre><code class="language-powershell">$ArenaUserData = Join-Path ([Environment]::GetFolderPath(&quot;MyDocuments&quot;)) &quot;White Rim Test Data&quot;
+.\scripts\Overgrowth-Lab.ps1 -Action Deploy -UserData $ArenaUserData
+.\scripts\Overgrowth-Lab.ps1 -Action Deploy -UserData $ArenaUserData -Apply</code></pre></div>
+<p>پارامتر <code dir="ltr">-GameInstall</code> اختیاری برای تثبیت مسیر نصب تجاری است. با <code dir="ltr">-Action Backup</code> و سپس <code dir="ltr">-Apply</code> نسخهٔ موجود به <code dir="ltr">ModBackups</code> در write root کپی می‌شود. اجرای مجدد همان payload hash را کنترل می‌کند. package موجود با محتوای متفاوت حفظ می‌شود. نصب دارای مجوز را ابتدا پیدا کن. برای write root استاندارد، کافی است <code dir="ltr">-UserData</code> را حذف کنی.</p>
+<p>اگر مسیر اختصاصی انتخاب کردی، PowerShell را در فولدر نصب بازی باز کن و executable همان نصب را با <code dir="ltr">--write-dir &quot;&lt;مسیر مطلق write root&gt;&quot;</code> اجرا کن. اگر build پرچم را قبول نکرد، از مسیر Documents شناسایی‌شدهٔ خود بازی استفاده کن.</p>
+<h2 id="۳-اجرای-اولیه">۳. اجرای اولیه</h2>
+<p>در منوی Mods بستهٔ White Rim را فعال و در صورت درخواست restart کن. از فهرست سطح‌های مد، <strong>Floating Arena</strong> را باز کن. buildهای متفاوت ممکن است compatibility notice نمایش دهند. نسخهٔ مشاهده‌شده را ثبت کن. در حالت Editor/fly موقعیت gateها را بررسی کن.</p>
+<ul>
+<li>F7 در مرکز شروع، سپس نزدیک A و سپس نزدیک B را تأیید می‌کند.</li>
+<li>رد شدن از شعاع ۱۴ یا پایین‌تر از y=-5 در حالت فعال شکست را ثبت می‌کند.</li>
+<li>F8 ماشین حالت را reset می‌کند. به مرکز برگرد و از نو شروع کن.</li>
+<li>F9 صدای کوتاه gate را خاموش/روشن می‌کند. متن مرحله باقی می‌ماند.</li>
+<li>F10 نمونه‌برداری Workbench را روشن یا خاموش می‌کند.</li>
+</ul>
+<p><a href="reports/NATIVE-SMOKE.html">شیت smoke و پیگیری لاگ</a> · <a href="curriculum/modules/C01/README.html">فصل اول</a> · <a href="workspace/CODEX-BOOTSTRAP.html">ادامه در Codex</a>.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="SECURITY.html"><small>← صفحه قبلی</small><strong>Project integrity</strong></a><a class="pn-link" href="THIRD_PARTY_NOTICES.html"><small>صفحه بعدی →</small><strong>Third-party notices</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li class=""><a href="#۱-مخزن،-sha-موتور-و-اولین-درس">۱. مخزن، SHA موتور و اولین درس</a></li><li class=""><a href="#۲-مسیر-پیشفرض-بسته-و-آزمایش-ایزوله">۲. مسیر پیش‌فرض بسته و آزمایش ایزوله</a></li><li class=""><a href="#۳-اجرای-اولیه">۳. اجرای اولیه</a></li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

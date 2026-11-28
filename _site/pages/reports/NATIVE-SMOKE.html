@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windows runtime smoke sheet — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../index.html" class="active">خانه</a><a href="../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../graph.html" class="">گراف دانش</a><a href="../../resources.html" class="">کتابخانه منابع</a><a href="../../status.html" class="">ممیزی و وضعیت</a><a href="../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>گزارش‌ها و وضعیت پروژه</h4>
+                  <ul><li><a class="" href="FINAL-HANDOVER.html">White Rim development lab</a></li><li><a class="" href="GITHUB-ACTIONS.html">Hosted validation evidence</a></li><li><a class="current" href="NATIVE-SMOKE.html">Windows runtime smoke sheet</a></li><li><a class="" href="PROGRESS.html">Progress</a></li><li><a class="" href="VALIDATION.html">Validation record</a></li><li><a class="" href="../workspace/BLOCKERS.html">Open verification</a></li><li><a class="" href="../workspace/CODEX-BOOTSTRAP.html">Continue in Work or Codex</a></li><li><a class="" href="../workspace/DECISIONS.html">Decisions</a></li><li><a class="" href="../workspace/NEXT-ACTIONS.html">Next milestone</a></li><li><a class="" href="../workspace/RISKS.html">Risks</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../index.html">خانه</a> <span>/</span>
+                    <a href="../../section-reports.html">گزارش‌ها و وضعیت پروژه</a> <span>/</span>
+                    <span dir="ltr">reports/NATIVE-SMOKE.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="reports/NATIVE-SMOKE.md"
+                        onchange="setPageProgress('reports/NATIVE-SMOKE.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/reports/NATIVE-SMOKE.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="windows-runtime-smoke-sheet">Windows runtime smoke sheet</h1>
+<p>Record executable path, Steam build ID or channel, wheel/driver version where relevant, build string from log, project commit, engine reference SHA, resolution, and user-data location. Run with a disposable write root or backup first.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Check</th>
+<th>Procedure</th>
+<th>Acceptance</th>
+</tr></thead><tbody>
+<tr>
+<td>N1 Discovery</td>
+<td>Open Mods and locate White Rim; activate and restart</td>
+<td>Package ID, two level entries, restart state and any support notice recorded</td>
+</tr>
+<tr>
+<td>N2 Load</td>
+<td>Open Floating Arena; enter editor/fly if needed</td>
+<td>No missing XML, OBJ, image, sky or shader error; init log names floating_arena</td>
+</tr>
+<tr>
+<td>N3 Geometry</td>
+<td>Use editor navigation and inspect from several angles</td>
+<td>Grass cap, stone underside, distant rocks, cloud layer and both pads visible, floor collider checked separately</td>
+</tr>
+<tr>
+<td>N4 Negative gate</td>
+<td>F7 to start, F7 near B before A</td>
+<td>Gate A is still required</td>
+</tr>
+<tr>
+<td>N5 Victory</td>
+<td>Fly within 2.75 horizontal units of A, between pad y−0.5 and y+8; press F7. Do the same at B</td>
+<td>Log records seek gate B then won</td>
+</tr>
+<tr>
+<td>N6 Defeat/reset</td>
+<td>Restart drill, leave radius 14 or y below −5, then F8 and return</td>
+<td>Lost appears, then ready and a new run starts</td>
+</tr>
+<tr>
+<td>N7 Probe and mute</td>
+<td>Open Phoenix Workbench and toggle F10. In the Arena toggle F9 at a gate</td>
+<td>Camera, first extant object, scene counts and sampler timing; optional character data only with a locally placed actor. F9 changes audio while the drill text remains</td>
+</tr>
+<tr>
+<td>N8 Engine parity</td>
+<td>Locate <code dir="ltr">aslevel_docs.h</code>, <code dir="ltr">aschar_docs.h</code> after a character is present, and <code dir="ltr">logfile.txt</code></td>
+<td>Record file hashes and diff declarations against the native reference</td>
+</tr>
+<tr>
+<td>N9 Baseline</td>
+<td>Run the controlled GTX 1650 route</td>
+<td>Save raw frame-time samples and indicate whether p95 meets budget</td>
+</tr>
+</tbody></table></div>
+<p><strong>Status</strong>. The licensed Windows game run is pending. Python package validation and a pinned AngelScript/TinyXML fixture pass on the Work host. Game menu, visual rendering, flight input, collision, navmesh and installed binary docs are open observations.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="GITHUB-ACTIONS.html"><small>← صفحه قبلی</small><strong>Hosted validation evidence</strong></a><a class="pn-link" href="PROGRESS.html"><small>صفحه بعدی →</small><strong>Progress</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

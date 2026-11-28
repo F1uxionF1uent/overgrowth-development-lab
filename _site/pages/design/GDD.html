@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>White Rim — Game Design Document — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../index.html" class="active">خانه</a><a href="../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../graph.html" class="">گراف دانش</a><a href="../../resources.html" class="">کتابخانه منابع</a><a href="../../status.html" class="">ممیزی و وضعیت</a><a href="../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>طراحی بازی و جهان‌سازی</h4>
+                  <ul><li><a class="" href="ART-BIBLE.html">Art Bible</a></li><li><a class="" href="COMBAT-BIBLE.html">Combat Bible</a></li><li><a class="current" href="GDD.html">White Rim — Game Design Document</a></li><li><a class="" href="NARRATIVE-BIBLE.html">Narrative Bible</a></li><li><a class="" href="TDD.html">Technical Design Document</a></li><li><a class="" href="WORLD-BIBLE.html">World Bible</a></li><li><a class="" href="characters/NILA.html">Nila — apprentice route inspector</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../index.html">خانه</a> <span>/</span>
+                    <a href="../../section-design.html">طراحی بازی و جهان‌سازی</a> <span>/</span>
+                    <span dir="ltr">design/GDD.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="design/GDD.md"
+                        onchange="setPageProgress('design/GDD.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/design/GDD.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="white-rim-game-design-document">White Rim — Game Design Document</h1>
+<p><strong>Core loop</strong>. Orient on the floating island, read two signals, plan a route, observe a response, recover from mistakes and try a faster or cleaner run. In the longer campaign, decide whom to support when the signal network fails.</p>
+<div class="table-wrap"><table><thead><tr>
+<th>Mode</th>
+<th>Core interaction</th>
+<th>Current evidence</th>
+</tr></thead><tbody>
+<tr>
+<td>Development sandbox</td>
+<td>Observe scene, camera, object placement and timing</td>
+<td>Native script harness</td>
+</tr>
+<tr>
+<td>Floating Arena</td>
+<td>Fly to two gates in order, win or fail, reset</td>
+<td>Native AngelScript fixture</td>
+</tr>
+<tr>
+<td>Third-person action and stealth</td>
+<td>Advance with Nila, choose routes and interpret the guard&#x27;s clues</td>
+<td>Design and offline experiments</td>
+</tr>
+<tr>
+<td>Side-view beat ’em up and hack &amp; slash</td>
+<td>Maneuver by lanes and angle, manage readability and stamina</td>
+<td>Mode contracts and combat fixtures</td>
+</tr>
+<tr>
+<td>Isometric tactical</td>
+<td>Select units and confirm orders</td>
+<td>Selection, assignment and route fixtures</td>
+</tr>
+<tr>
+<td>Strategic</td>
+<td>Allocate wind capacity and choose faction priorities</td>
+<td>Resource and narrative fixtures</td>
+</tr>
+</tbody></table></div>
+<p>White Rim v0.1 is a fly-camera drill on a novel island. A playable original humanoid, movesets, campaign and UI profiles enter the native game after their respective slice gates. Keep each play mode&#x27;s goals, inputs and conditions in <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/design/game-modes/profiles.json" target="_blank" rel="noopener noreferrer">the profile registry</a>.</p>
+<p>Design success means a user locates both beacons, understands risk at the rim and recovers after a mistake. Measure completion, time to first gate and wrong-gate attempts using independent runs. Audio and visual cues communicate progression without color alone.</p></div>
+                  <div class="prev-next"><a class="pn-link" href="COMBAT-BIBLE.html"><small>← صفحه قبلی</small><strong>Combat Bible</strong></a><a class="pn-link" href="NARRATIVE-BIBLE.html"><small>صفحه بعدی →</small><strong>Narrative Bible</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li style="color:var(--muted);font-size:0.82rem;">بدون زیرعنوان</li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

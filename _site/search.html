@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>جستجو — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="index.html" class="">خانه</a><a href="section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="graph.html" class="">گراف دانش</a><a href="resources.html" class="">کتابخانه منابع</a><a href="status.html" class="">ممیزی و وضعیت</a><a href="search.html" class="active">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+    <main class="container">
+      <div class="section-head">
+        <h2>جستجوی تمام‌متن در پورتال دانش</h2>
+        <span>Full-Text Search</span>
+      </div>
+      <div class="filter-bar">
+        <input id="qInput" type="search" placeholder="جستجو در عنوان درس‌ها، مفاهیم، C01، U05، AngelScript، Physics..." autofocus />
+        <select id="secFilter">
+          <option value="">همه بخش‌ها</option>
+          <option value="universal">برنامه درسی جامع (U01–U24)</option>
+          <option value="applied">مسیر کاربردی Overgrowth (C01–C12)</option>
+          <option value="design">طراحی بازی و جهان‌سازی</option>
+          <option value="engineering">معماری و مهندسی موتور</option>
+          <option value="labs">آزمایشگاه‌ها و Manim</option>
+          <option value="research">پژوهش و یادداشت‌ها</option>
+          <option value="audit">ممیزی و اعتبارسنجی</option>
+          <option value="reports">گزارش‌ها و وضعیت پروژه</option>
+        </select>
+      </div>
+      <div id="searchMeta" style="color:var(--muted);margin-bottom:0.9rem;font-size:0.9rem;"></div>
+      <div id="searchResults" class="card-grid"></div>
+    </main>
+    
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+    <script>
+    (async function(){
+      const data = await fetch('search-index.json').then(r => r.json());
+      const qEl = document.getElementById('qInput');
+      const sEl = document.getElementById('secFilter');
+      const resEl = document.getElementById('searchResults');
+      const metaEl = document.getElementById('searchMeta');
+      function render(){
+        const q = qEl.value.trim().toLowerCase();
+        const sec = sEl.value;
+        const hits = data.filter(item => {
+          if (sec && item.section !== sec) return false;
+          if (!q) return true;
+          return (item.title + ' ' + item.src + ' ' + item.snippet).toLowerCase().includes(q);
+        });
+        metaEl.textContent = `${hits.length} نتیجه از ${data.length} سند`;
+        resEl.innerHTML = hits.slice(0, 80).map(item => `
+          <a class="card" href="${item.url}">
+            <span class="card-tag">${item.section_fa}</span>
+            <h3>${item.title}</h3>
+            <p>${item.snippet.slice(0, 150)}...</p>
+            <small dir="ltr" style="color:var(--muted);margin-top:auto;">${item.src}</small>
+          </a>
+        `).join('');
+      }
+      qEl.addEventListener('input', render);
+      sEl.addEventListener('change', render);
+      render();
+    })();
+    </script>
+    
+</body>
+</html>

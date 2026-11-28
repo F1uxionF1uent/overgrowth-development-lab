@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agency and Interactive Narrative — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../../../index.html" class="">خانه</a><a href="../../../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../../../section-applied.html" class="active">مسیر Overgrowth (C01–C12)</a><a href="../../../../graph.html" class="">گراف دانش</a><a href="../../../../resources.html" class="">کتابخانه منابع</a><a href="../../../../status.html" class="">ممیزی و وضعیت</a><a href="../../../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>مسیر کاربردی Overgrowth (C01–C12)</h4>
+                  <ul><li><a class="" href="../../APPLIED-CHANGELOG.html">نسخه‌های دورهٔ تخصصی</a></li><li><a class="" href="../../README.html">Overgrowth — Game Development Mastery</a></li><li><a class="" href="../../learning-path.html">مسیر ۲۴ هفته‌ای</a></li><li><a class="" href="../../mastery-rubric.html">Rubric تسلط و مرور</a></li><li><a class="" href="../C01/C01.01.html">Modding Theory and Total Conversion</a></li><li><a class="" href="../C01/C01.02.html">Development Environment</a></li><li><a class="" href="../C01/C01.03.html">Engine Files and Asset Dependencies</a></li><li><a class="" href="../C01/C01.04.html">Mod Packages and File Resolution</a></li><li><a class="" href="../C01/C01.05.html">Level Editor and Greyboxing</a></li><li><a class="" href="../C01/C01.06.html">AngelScript and Gameplay Hooks</a></li><li><a class="" href="../C01/C01.07.html">Git, Debugging and Testing</a></li><li><a class="" href="../C01/C01.08.html">Floating Arena Capstone</a></li><li><a class="" href="../C01/README.html">C01 · مبانی ساخت Mod</a></li><li><a class="" href="../C02/C02.01.html">Game Engine Architecture</a></li><li><a class="" href="../C02/C02.02.html">Source Code Archaeology</a></li><li><a class="" href="../C02/C02.03.html">Game Loop, Time and Lifecycle</a></li><li><a class="" href="../C02/C02.04.html">Object Model and SceneGraph</a></li><li><a class="" href="../C02/C02.05.html">AngelScript–C++ Binding</a></li><li><a class="" href="../C02/C02.06.html">Input, Camera and Character Controllers</a></li><li><a class="" href="../C02/C02.07.html">Physics, Animation and Combat Pipeline</a></li><li><a class="" href="../C02/C02.08.html">Rendering, Assets and Memory</a></li><li><a class="" href="../C02/C02.09.html">Build, Debugging and Profiling</a></li><li><a class="" href="../C02/C02.10.html">Phoenix Workbench Capstone</a></li><li><a class="" href="../C02/README.html">C02 · معماری Phoenix Engine</a></li><li><a class="" href="../C03/C03.01.html">Vectors, Dot and Cross</a></li><li><a class="" href="../C03/C03.02.html">Matrices and Coordinate Spaces</a></li><li><a class="" href="../C03/C03.03.html">Trigonometry and Projection</a></li><li><a class="" href="../C03/C03.04.html">Quaternions and Rotations</a></li><li><a class="" href="../C03/C03.05.html">Interpolation, Bézier and Splines</a></li><li><a class="" href="../C03/C03.06.html">Calculus and Ballistic Trajectories</a></li><li><a class="" href="../C03/C03.07.html">Numerical Integration and Fixed Time</a></li><li><a class="" href="../C03/C03.08.html">Collision, Slabs and Sweeps</a></li><li><a class="" href="../C03/C03.09.html">Momentum, Impulse and Rigid Bodies</a></li><li><a class="" href="../C03/C03.10.html">Constraints, IK and Procedural Motion Capstone</a></li><li><a class="" href="../C03/README.html">C03 · ریاضی و فیزیک کاربردی</a></li><li><a class="" href="../C04/C04.01.html">Input Abstraction and Commands</a></li><li><a class="" href="../C04/C04.02.html">Camera-Relative Locomotion</a></li><li><a class="" href="../C04/C04.03.html">Projection Profiles, Isometric and Side View</a></li><li><a class="" href="../C04/C04.04.html">Third-Person Collision and Obstruction</a></li><li><a class="" href="../C04/C04.05.html">Lock-On and Target Visibility</a></li><li><a class="" href="../C04/C04.06.html">Transitions and Frame-Rate Independence</a></li><li><a class="" href="../C04/C04.07.html">Mode Switching, Controller and UI Focus</a></li><li><a class="" href="../C04/C04.08.html">Multi-Profile Framework Capstone</a></li><li><a class="" href="../C04/README.html">C04 · دوربین و کنترلرها</a></li><li><a class="" href="../C05/C05.01.html">Risk, Reward and Readability</a></li><li><a class="" href="../C05/C05.02.html">Attack Phase Machine and Frame Data</a></li><li><a class="" href="../C05/C05.03.html">Hitboxes, Sweep and Dedupe</a></li><li><a class="" href="../C05/C05.04.html">Input Buffer and Cancel Windows</a></li><li><a class="" href="../C05/C05.05.html">Guard, Parry, Dodge and Posture</a></li><li><a class="" href="../C05/C05.06.html">Combo Grammar and Hit Confirmation</a></li><li><a class="" href="../C05/C05.07.html">Stamina, Weapons and Ability Contracts</a></li><li><a class="" href="../C05/C05.08.html">Hit Reaction, Knockback and Feedback</a></li><li><a class="" href="../C05/C05.09.html">Group Combat and Engagement Budget</a></li><li><a class="" href="../C05/C05.10.html">Extensible Combat Framework Capstone</a></li><li><a class="" href="../C05/README.html">C05 · مهندسی مبارزهٔ بازی</a></li><li><a class="" href="../C06/C06.01.html">Character Intent, Gesture and Silhouette</a></li><li><a class="" href="../C06/C06.02.html">Modeling Topology and Joint Deformation</a></li><li><a class="" href="../C06/C06.03.html">UVs, Materials and Mip Safety</a></li><li><a class="" href="../C06/C06.04.html">Armatures, Bind Pose and Export Axes</a></li><li><a class="" href="../C06/C06.05.html">Linear Blend Skinning and Weights</a></li><li><a class="" href="../C06/C06.06.html">Animation Timing, Spacing and Markers</a></li><li><a class="" href="../C06/C06.07.html">Blend, Retargeting and Animation Layers</a></li><li><a class="" href="../C06/C06.08.html">IK, Ragdoll and Procedural Corrections</a></li><li><a class="" href="../C06/C06.09.html">Original Playable Character Capstone</a></li><li><a class="" href="../C06/README.html">C06 · شخصیت و انیمیشن</a></li><li><a class="" href="../C07/C07.01.html">NPC State Machines and Memory</a></li><li><a class="" href="../C07/C07.02.html">Behavior Trees</a></li><li><a class="" href="../C07/C07.03.html">Utility AI and Decision Hysteresis</a></li><li><a class="" href="../C07/C07.04.html">Steering: Seek, Arrive and Avoid</a></li><li><a class="" href="../C07/C07.05.html">Navigation, Navmesh and A*</a></li><li><a class="" href="../C07/C07.06.html">Field of View, Range and Occlusion</a></li><li><a class="" href="../C07/C07.07.html">Hearing, Suspicion and Investigation</a></li><li><a class="" href="../C07/C07.08.html">NPC Framework Capstone</a></li><li><a class="" href="../C07/README.html">C07 · هوش مصنوعی و مخفی‌کاری</a></li><li><a class="" href="../C08/C08.01.html">Unit Selection and Tactical Projection</a></li><li><a class="" href="../C08/C08.02.html">Command Queues and Ownership</a></li><li><a class="" href="../C08/C08.03.html">Formations and Assignment</a></li><li><a class="" href="../C08/C08.04.html">Chokepoints and Group Flow</a></li><li><a class="" href="../C08/C08.05.html">Strategic Resource Feedback</a></li><li><a class="" href="../C08/C08.06.html">Multi-Agent Allocation and Tactical UI</a></li><li><a class="" href="../C08/C08.07.html">Tactical Command Mode Capstone</a></li><li><a class="" href="../C08/README.html">C08 · تاکتیک و استراتژی</a></li><li><a class="" href="../C09/C09.01.html">Levels, Metrics and Encounters</a></li><li><a class="" href="../C09/C09.02.html">Composition, Color and Value</a></li><li><a class="" href="../C09/C09.03.html">Terrain, Island Meshes and Collision</a></li><li><a class="" href="../C09/C09.04.html">Materials, Normal Maps and GLSL</a></li><li><a class="" href="../C09/C09.05.html">Sky, Clouds and Exponential Fog</a></li><li><a class="" href="../C09/C09.06.html">VFX, Texture Footprints and Materials</a></li><li><a class="" href="../C09/C09.07.html">View Frustum and Conservative Culling</a></li><li><a class="" href="../C09/C09.08.html">LOD and Hysteresis</a></li><li><a class="" href="../C09/C09.09.html">Instancing, Draw Calls and Scene Budgets</a></li><li><a class="" href="../C09/C09.10.html">Floating Island Environment Capstone</a></li><li><a class="" href="../C09/README.html">C09 · جهان و هنر فنی</a></li><li><a class="current" href="C10.01.html">Agency and Interactive Narrative</a></li><li><a class="" href="C10.02.html">Worldbuilding, Factions and Stakes</a></li><li><a class="" href="C10.03.html">Dialogue, Branching and Scene Beats</a></li><li><a class="" href="C10.04.html">Quests, Idempotency and Save State</a></li><li><a class="" href="C10.05.html">Environmental Storytelling and Staging</a></li><li><a class="" href="C10.06.html">Progression and Campaign Scripting</a></li><li><a class="" href="C10.07.html">First Story Mission Capstone</a></li><li><a class="" href="README.html">C10 · روایت و کمپین</a></li><li><a class="" href="../C11/C11.01.html">Game Feel and End-to-End Responsiveness</a></li><li><a class="" href="../C11/C11.02.html">Hit-Stop, Shake and Reduced Motion</a></li><li><a class="" href="../C11/C11.03.html">HUD, Accessibility and Contrast</a></li><li><a class="" href="../C11/C11.04.html">Menus, Focus and Remapping</a></li><li><a class="" href="../C11/C11.05.html">Interactive Audio, Attenuation and Captions</a></li><li><a class="" href="../C11/C11.06.html">Usability Tests and Evidence</a></li><li><a class="" href="../C11/C11.07.html">Integrated Experience Layer Capstone</a></li><li><a class="" href="../C11/README.html">C11 · حس بازی، تجربه، رابط و صدا</a></li><li><a class="" href="../C12/C12.01.html">Production, Scope and Vertical Slices</a></li><li><a class="" href="../C12/C12.02.html">Backlog, Risks and Definition of Done</a></li><li><a class="" href="../C12/C12.03.html">Git, Build Engineering and Safe Packaging</a></li><li><a class="" href="../C12/C12.04.html">Continuous Validation and Regression Triage</a></li><li><a class="" href="../C12/C12.05.html">CPU, GPU, Memory and Benchmark Discipline</a></li><li><a class="" href="../C12/C12.06.html">QA, Licensing and Distribution Boundaries</a></li><li><a class="" href="../C12/C12.07.html">Tested Packaged Vertical Slice Capstone</a></li><li><a class="" href="../C12/README.html">C12 · تولید و بهینه‌سازی</a></li><li><a class="" href="../../solutions/C01.01.html">پاسخ C01.01 · مود، جست‌وجوی مسیر و مرز total conversion</a></li><li><a class="" href="../../solutions/C01.02.html">پاسخ C01.02 · ایزوله کردن محیط مطالعه، اجرا و دادهٔ کاربر</a></li><li><a class="" href="../../solutions/C01.03.html">پاسخ C01.03 · از XML صحنه تا Mesh، شخصیت و انیمیشن</a></li><li><a class="" href="../../solutions/C01.04.html">پاسخ C01.04 · manifest، فعال‌سازی و shadowing</a></li><li><a class="" href="../../solutions/C01.05.html">پاسخ C01.05 · graybox، دید اولیه و navmesh</a></li><li><a class="" href="../../solutions/C01.06.html">پاسخ C01.06 · callbackهای AngelScript و ماشین حالت دروازه</a></li><li><a class="" href="../../solutions/C01.07.html">پاسخ C01.07 · چرخهٔ Git و تست رگرسیون</a></li><li><a class="" href="../../solutions/C01.08.html">پاسخ C01.08 · تحویل Floating Arena v0.1</a></li><li><a class="" href="../../solutions/C02.01.html">پاسخ C02.01 · دسته‌بندی مسئولیت‌های Phoenix</a></li><li><a class="" href="../../solutions/C02.02.html">پاسخ C02.02 · ردیابی فراخوانی و اعتبار anchor</a></li><li><a class="" href="../../solutions/C02.03.html">پاسخ C02.03 · loop، accumulator، pause و ترتیب اجرا</a></li><li><a class="" href="../../solutions/C02.04.html">پاسخ C02.04 · هویت، مالکیت و handle زنده</a></li><li><a class="" href="../../solutions/C02.05.html">پاسخ C02.05 · ثبت API، signature و مستندات تولیدی</a></li><li><a class="" href="../../solutions/C02.06.html">پاسخ C02.06 · ownership ورودی و دوربین</a></li><li><a class="" href="../../solutions/C02.07.html">پاسخ C02.07 · ترتیب تماس، pose و outcome مبارزه</a></li><li><a class="" href="../../solutions/C02.08.html">پاسخ C02.08 · از reference دارایی تا بودجهٔ رندر</a></li><li><a class="" href="../../solutions/C02.09.html">پاسخ C02.09 · اندازه‌گیری p95 و عیب‌یابی build</a></li><li><a class="" href="../../solutions/C02.10.html">پاسخ C02.10 · Phoenix Workbench و نسخه‌برداری شواهد</a></li><li><a class="" href="../../solutions/C03.01.html">پاسخ C03.01 · بردار، زاویه و جهت</a></li><li><a class="" href="../../solutions/C03.02.html">پاسخ C03.02 · ماتریس، محور، مختصات محلی و جهان</a></li><li><a class="" href="../../solutions/C03.03.html">پاسخ C03.03 · مثلثات، مؤلفه و تصویر روی یک محور</a></li><li><a class="" href="../../solutions/C03.04.html">پاسخ C03.04 · Quaternion و کوتاه‌ترین قوس</a></li><li><a class="" href="../../solutions/C03.05.html">پاسخ C03.05 · منحنی Bézier و پیوستگی</a></li><li><a class="" href="../../solutions/C03.06.html">پاسخ C03.06 · مشتق، سرعت و مسیر پرتاب</a></li><li><a class="" href="../../solutions/C03.07.html">پاسخ C03.07 · Euler، خطای گسسته‌سازی و timestep</a></li><li><a class="" href="../../solutions/C03.08.html">پاسخ C03.08 · برخورد جاروبی و زمان تماس</a></li><li><a class="" href="../../solutions/C03.09.html">پاسخ C03.09 · تکانه، impulse و پاسخ تماس</a></li><li><a class="" href="../../solutions/C03.10.html">پاسخ C03.10 · قید، IK و آزمایشگاه ریاضی و فیزیک</a></li><li><a class="" href="../../solutions/C04.01.html">پاسخ C04.01 · رویداد، فرمان معنایی و dead zone</a></li><li><a class="" href="../../solutions/C04.02.html">پاسخ C04.02 · حرکت بر مبنای دید و نرمال‌سازی</a></li><li><a class="" href="../../solutions/C04.03.html">پاسخ C04.03 · لنز perspective، isometric و نمای جانبی</a></li><li><a class="" href="../../solutions/C04.04.html">پاسخ C04.04 · boom دوربین، فاصلهٔ امن و پوشیدگی</a></li><li><a class="" href="../../solutions/C04.05.html">پاسخ C04.05 · قفل هدف و انتخاب پایدار</a></li><li><a class="" href="../../solutions/C04.06.html">پاسخ C04.06 · transition پیوسته و وابستگی به dt</a></li><li><a class="" href="../../solutions/C04.07.html">پاسخ C04.07 · حالت کنترل، focus و تعویض profile</a></li><li><a class="" href="../../solutions/C04.08.html">پاسخ C04.08 · تحویل framework چند profile</a></li><li><a class="" href="../../solutions/C05.01.html">پاسخ C05.01 · ریسک، پاداش و خوانایی تصمیم</a></li><li><a class="" href="../../solutions/C05.02.html">پاسخ C05.02 · state machine حمله و frame data</a></li><li><a class="" href="../../solutions/C05.03.html">پاسخ C05.03 · hitbox، hurtbox و dedupe</a></li><li><a class="" href="../../solutions/C05.04.html">پاسخ C05.04 · buffer، expiry و cancel</a></li><li><a class="" href="../../solutions/C05.05.html">پاسخ C05.05 · guard، parry، dodge و بودجهٔ posture</a></li><li><a class="" href="../../solutions/C05.06.html">پاسخ C05.06 · combo، شروط hit-confirm و branch</a></li><li><a class="" href="../../solutions/C05.07.html">پاسخ C05.07 · stamina، دادهٔ ساختگی سلاح و توانایی</a></li><li><a class="" href="../../solutions/C05.08.html">پاسخ C05.08 · بازخورد تماس و knockback</a></li><li><a class="" href="../../solutions/C05.09.html">پاسخ C05.09 · نوبت درگیری گروهی و بودجهٔ فشار</a></li><li><a class="" href="../../solutions/C05.10.html">پاسخ C05.10 · تحویل framework مبارزهٔ قابل آزمون</a></li><li><a class="" href="../../solutions/C06.01.html">پاسخ C06.01 · شکل، ژست و کنتراست شخصیت</a></li><li><a class="" href="../../solutions/C06.02.html">پاسخ C06.02 · توپولوژی و آزمون خمیدگی</a></li><li><a class="" href="../../solutions/C06.03.html">پاسخ C06.03 · UV، texel padding و mapها</a></li><li><a class="" href="../../solutions/C06.04.html">پاسخ C06.04 · armature، bind pose و قرارداد محور</a></li><li><a class="" href="../../solutions/C06.05.html">پاسخ C06.05 · skinning، وزن و تصحیح pose</a></li><li><a class="" href="../../solutions/C06.06.html">پاسخ C06.06 · زمان‌بندی، spacing و marker انیمیشن</a></li><li><a class="" href="../../solutions/C06.07.html">پاسخ C06.07 · blending، mask و retarget</a></li><li><a class="" href="../../solutions/C06.08.html">پاسخ C06.08 · IK دو لینک، constraint و ragdoll</a></li><li><a class="" href="../../solutions/C06.09.html">پاسخ C06.09 · نیلا، نمونهٔ مستقل و دروازهٔ asset import</a></li><li><a class="" href="../../solutions/C07.01.html">پاسخ C07.01 · ماشین حالت نگهبان و حافظهٔ رویداد</a></li><li><a class="" href="../../solutions/C07.02.html">پاسخ C07.02 · درخت رفتار و قرارداد RUNNING</a></li><li><a class="" href="../../solutions/C07.03.html">پاسخ C07.03 · Utility و پایدارسازی تصمیم</a></li><li><a class="" href="../../solutions/C07.04.html">پاسخ C07.04 · steering، رسیدن کنترل‌شده و اجتناب</a></li><li><a class="" href="../../solutions/C07.05.html">پاسخ C07.05 · ناوبری، navmesh و A</a></li><li><a class="" href="../../solutions/C07.06.html">پاسخ C07.06 · FOV، برد و خط دید</a></li><li><a class="" href="../../solutions/C07.07.html">پاسخ C07.07 · شنیدن، awareness و hysteresis</a></li><li><a class="" href="../../solutions/C07.08.html">پاسخ C07.08 · نگهبان آزمایشی، همکاری و مسیر شکست</a></li><li><a href="../../../../section-applied.html">مشاهده همه 218 صفحه...</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../../../index.html">خانه</a> <span>/</span>
+                    <a href="../../../../section-applied.html">مسیر کاربردی Overgrowth (C01–C12)</a> <span>/</span>
+                    <span dir="ltr">curriculum/modules/C10/C10.01.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="curriculum/modules/C10/C10.01.md"
+                        onchange="setPageProgress('curriculum/modules/C10/C10.01.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/curriculum/modules/C10/C10.01.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="c1001-agency،-انتخاب-و-پیامد-داستان">C10.01 · agency، انتخاب و پیامد داستان</h1>
+<p>Agency and Interactive Narrative</p>
+<h2 id="مسئله-و-هدف">مسئله و هدف</h2>
+<p>مسیر تحویل علامت نیلا را با دو انتخاب و پیامد مشاهده‌پذیر طراحی کن.</p>
+<p>در پایان، خروجی <code dir="ltr">story-graph</code> را با ورودی مرزی دوباره تولید کن و گراف دو پایان و یک تست dead end را تحویل بده.</p>
+<h2 id="مدل-از-اصول-اولیه">مدل از اصول اولیه</h2>
+<p>انتخاب معنادار وقتی است که بازیکن تفاوت پیامد را در state یا رابطه‌ها بفهمد. تأخیر بازخورد می‌تواند جذاب باشد ولی ارتباط باید بعداً قابل تشخیص شود.</p>
+<p>گراف گره‌های صحنه و یال شرط دارد. پایانی که reachable است باید بازی یا استوری را با outcome معتبر ببندد.</p>
+<h2 id="تعریفها-و-قرارداد">تعریف‌ها و قرارداد</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Concept</th>
+<th>تعریف یا نقش</th>
+</tr></thead><tbody>
+<tr>
+<td><code dir="ltr">agency</code></td>
+<td>توان تأثیر قابل فهم روی اتفاق</td>
+</tr>
+<tr>
+<td><code dir="ltr">choice-consequence</code></td>
+<td>تغییر وضعیت یا تجربه در پاسخ به انتخاب</td>
+</tr>
+<tr>
+<td><code dir="ltr">terminal-node</code></td>
+<td>نقطهٔ معتبر پایان گراف روایت</td>
+</tr>
+</tbody></table></div>
+<h3 id="محاسبه،-قرارداد-یا-نمودار">محاسبه، قرارداد یا نمودار</h3>
+<p>$reachable(s)$ با BFS تمام nodeهای قابل‌رسیدن از آغاز را می‌دهد.</p>
+<h2 id="مثال-و-آزمایش">مثال و آزمایش</h2>
+<p>فرض fixture با دادهٔ زیر ثبت شده است. ابتدا مقدار هدف را دستی پیش‌بینی کن. سپس فرمان را اجرا و خروجی را با پیش‌بینی و کلید مقایسه کن.</p>
+<div class="code-wrap" dir="ltr"><div class="code-bar"><span class="code-lang">json</span><button class="copy-btn" type="button" onclick="copyCode(this)">Copy</button></div><pre><code class="language-json">{
+  &quot;start&quot;: &quot;brief&quot;,
+  &quot;links&quot;: {
+    &quot;brief&quot;: [
+      &quot;gate&quot;
+    ],
+    &quot;gate&quot;: [
+      &quot;deliver&quot;,
+      &quot;reroute&quot;
+    ],
+    &quot;lost-scene&quot;: [
+      &quot;reroute&quot;
+    ]
+  },
+  &quot;terminals&quot;: [
+    &quot;deliver&quot;,
+    &quot;reroute&quot;
+  ]
+}</code></pre></div>
+<div class="code-wrap" dir="ltr"><div class="code-bar"><span class="code-lang">sh</span><button class="copy-btn" type="button" onclick="copyCode(this)">Copy</button></div><pre><code class="language-sh">python -m labs.run C10.01</code></pre></div>
+<h2 id="پیادهسازی-و-آزمون">پیاده‌سازی و آزمون</h2>
+<p>دو کنش «تحویل» و «تغییر مسیر» را با پیامد gameplay بنویس. یک dead-end ساختگی پیدا و با return پر کن.</p>
+<p><strong>تحویل</strong> — گراف دو پایان و یک تست dead end.</p>
+<h3 id="شرط-قبولی">شرط قبولی</h3>
+<p>فیلدهای <code dir="ltr">unreachable, dead_ends, endings</code> باید با کلید هم‌خوان باشند. یک ورودی مرزی تازه تعریف کن، نتیجه را پیش‌بینی کن و سپس با اجرا بررسی کن.</p>
+<h3 id="خطا-و-عیبیابی">خطا و عیب‌یابی</h3>
+<p>انتخاب متن بالا و پایین که هر دو state یکسان می‌سازند ممکن است فقط بیان لحن باشد. آن را نوع انتخاب در سند مشخص کن.</p>
+<h2 id="بازیابی-فعال-و-سنجش">بازیابی فعال و سنجش</h2>
+<ol>
+<li>چرا صحنهٔ lost در نمونه هیچ‌وقت خوانده نمی‌شود؟</li>
+</ol>
+<ol>
+<li>متغیری را که بیشترین اثر روی خروجی دارد عوض کن. مرز تغییر رفتار و دلیل آن را در سه جمله توضیح بده.</li>
+</ol>
+<p>امتیاز از ۱۰: توضیح متغیرها ۲، نتیجهٔ بازتولیدپذیر ۳، آزمون مرزی ۳، تحلیل و ثبت محدودیت ۲. حد عبور ۸ و موفقیت آزمون مرزی.</p>
+<p><a href="../../solutions/C10.01.html">کلید و مسیر کنترل</a> · <a href="../../mastery-rubric.html">Rubric L0–L5</a></p>
+<h2 id="مراجع-و-وضعیت-شواهد">مراجع و وضعیت شواهد</h2>
+<ul>
+<li><code dir="ltr">OG-CAMPAIGN</code> · <code dir="ltr">Source/Main/engine.cpp:6341</code> · Campaign script initialized by native engine. <a href="https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L6341" target="_blank" rel="noopener noreferrer">کد در SHA ثابت</a></li>
+<li><code dir="ltr">OG-MESSAGE</code> · <code dir="ltr">Source/Game/level.cpp:515</code> · Dispatch textual messages to all contexts. <a href="https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Game/level.cpp#L515" target="_blank" rel="noopener noreferrer">کد در SHA ثابت</a></li>
+<li><a href="https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md" target="_blank" rel="noopener noreferrer">INK · Writing with ink</a> — Knots, diverts, choices and variables.</li>
+<li><a href="https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059" target="_blank" rel="noopener noreferrer">SCHELL · The Art of Game Design: A Book of Lenses</a> — Experience, iteration, mechanics and playtesting.</li>
+<li><a href="https://search.worldcat.org/isbn/9780240817170" target="_blank" rel="noopener noreferrer">ISVG · Interactive Storytelling for Video Games</a> — Plot structure and interactive agency.</li>
+<li>مقاله برای این تمرین الزامی نیست. از سند اولیه و مسیر مطالعهٔ فوق استفاده کن.</li>
+<li>زمان‌بندی ویدئو برای این درس کاربرد ندارد.</li>
+</ul>
+<p>گراف پرچم و حالت داستان در Python آزموده شده. adapter کمپین native نیازمند چرخهٔ سیو واقعی است.</p>
+<h2 id="آزمایش-انتقال-و-خواندن-سورس">آزمایش انتقال و خواندن سورس</h2>
+<p>گره بدون خروج در صورتی بن‌بست است که پایان ثبت‌شده نباشد.</p>
+<p>تغییرهای زیر را روی ورودی مثال اعمال کن و پیش از اجرا خروجی را بنویس.</p>
+<div class="code-wrap" dir="ltr"><div class="code-bar"><span class="code-lang">json</span><button class="copy-btn" type="button" onclick="copyCode(this)">Copy</button></div><pre><code class="language-json">{
+  &quot;start&quot;: &quot;a&quot;,
+  &quot;links&quot;: {
+    &quot;a&quot;: [
+      &quot;b&quot;
+    ]
+  },
+  &quot;terminals&quot;: [
+    &quot;b&quot;
+  ]
+}</code></pre></div>
+<p><code dir="ltr">python -m tools.transfer C10.01</code></p>
+<p>در <a href="https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/Source/Main/engine.cpp#L6341" target="_blank" rel="noopener noreferrer">تعریف ثابت</a> عبارت <code dir="ltr">campaign-&gt;Initialize(campaign_path, campaign_id);</code> را پیدا کن. ورودی یا مالک state را در یک خط ثبت کن و مشخص کن کدام نتیجهٔ fixture از آن خط قابل استنتاج است.</p>
+<h2 id="پیوند-به-مبانی-عمومی">پیوند به مبانی عمومی</h2>
+<p><a href="../../universal/U16/U16.01.html">U16.01</a> · <a href="../../universal/U09/U09.01.html">U09.01</a></p></div>
+                  <div class="prev-next"><a class="pn-link" href="../C09/README.html"><small>← صفحه قبلی</small><strong>C09 · جهان و هنر فنی</strong></a><a class="pn-link" href="C10.02.html"><small>صفحه بعدی →</small><strong>Worldbuilding, Factions and Stakes</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li class=""><a href="#مسئله-و-هدف">مسئله و هدف</a></li><li class=""><a href="#مدل-از-اصول-اولیه">مدل از اصول اولیه</a></li><li class=""><a href="#تعریفها-و-قرارداد">تعریف‌ها و قرارداد</a></li><li class="toc-l3"><a href="#محاسبه،-قرارداد-یا-نمودار">محاسبه، قرارداد یا نمودار</a></li><li class=""><a href="#مثال-و-آزمایش">مثال و آزمایش</a></li><li class=""><a href="#پیادهسازی-و-آزمون">پیاده‌سازی و آزمون</a></li><li class="toc-l3"><a href="#شرط-قبولی">شرط قبولی</a></li><li class="toc-l3"><a href="#خطا-و-عیبیابی">خطا و عیب‌یابی</a></li><li class=""><a href="#بازیابی-فعال-و-سنجش">بازیابی فعال و سنجش</a></li><li class=""><a href="#مراجع-و-وضعیت-شواهد">مراجع و وضعیت شواهد</a></li><li class=""><a href="#آزمایش-انتقال-و-خواندن-سورس">آزمایش انتقال و خواندن سورس</a></li><li class=""><a href="#پیوند-به-مبانی-عمومی">پیوند به مبانی عمومی</a></li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>

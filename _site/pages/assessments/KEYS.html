@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>کلید پیش‌آزمون و آزمون عملی — Overgrowth Development Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/portal.css" />
+  
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-gem" aria-hidden="true"></span>
+        <span>Overgrowth Development Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="ناوبری اصلی"><a href="../../index.html" class="active">خانه</a><a href="../../section-universal.html" class="">برنامه جامع (U01–U24)</a><a href="../../section-applied.html" class="">مسیر Overgrowth (C01–C12)</a><a href="../../graph.html" class="">گراف دانش</a><a href="../../resources.html" class="">کتابخانه منابع</a><a href="../../status.html" class="">ممیزی و وضعیت</a><a href="../../search.html" class="">جستجو</a></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="تغییر تم روشن/تاریک">تم</button>
+        <a class="icon-btn" href="https://github.com/F1uxionF1uent/overgrowth-development-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+  
+            <main class="container">
+              <div class="doc-layout">
+                <aside class="sidebar">
+                  <h4>آزمایشگاه‌ها و Manim</h4>
+                  <ul><li><a class="current" href="KEYS.html">کلید پیش‌آزمون و آزمون عملی</a></li><li><a class="" href="README.html">سنجش، تمرین و کلیدها</a></li><li><a class="" href="../experiments/README.html">Experiments</a></li><li><a class="" href="../labs/README.html">آزمایش‌های دوره</a></li><li><a class="" href="../labs/animation/README.html">Nila character laboratory</a></li><li><a class="" href="../visualizations/README.html">دیدارهای فنی و نمودارها</a></li></ul>
+                </aside>
+                <article class="article-card">
+                  <div class="breadcrumbs">
+                    <a href="../../index.html">خانه</a> <span>/</span>
+                    <a href="../../section-labs.html">آزمایشگاه‌ها و Manim</a> <span>/</span>
+                    <span dir="ltr">assessments/KEYS.md</span>
+                  </div>
+                  <div class="doc-toolbar">
+                    <label class="progress-toggle">
+                      <input id="lessonDoneCheckbox" type="checkbox" data-page-id="assessments/KEYS.md"
+                        onchange="setPageProgress('assessments/KEYS.md', this.checked)" />
+                      <span>علامت‌گذاری به‌عنوان مطالعه‌شده (ذخیره محلی)</span>
+                    </label>
+                    <a href="https://github.com/F1uxionF1uent/overgrowth-development-lab/blob/32d52bc/assessments/KEYS.md" target="_blank" rel="noopener noreferrer" dir="ltr">Source @ 32d52bc ↗</a>
+                  </div>
+                  <div class="prose"><h1 id="کلید-پیشآزمون-و-آزمون-عملی">کلید پیش‌آزمون و آزمون عملی</h1>
+<ul>
+<li><strong>A1</strong>. مسیر manifest <code dir="ltr">f1ux-arena/floating_arena.xml</code> تحت <code dir="ltr">Data/Levels</code> است. <code dir="ltr">type_file</code> به Object XML می‌رود، سپس <code dir="ltr">Model</code> و mapها. مرجع <code dir="ltr">OG-MOD-LEVEL</code> و <code dir="ltr">OG-OBJECT</code>.</li>
+<li><strong>A2</strong>. dot=۳، cos=۰٫۶، زیر cos(۴۵°)≈۰٫۷۰۷ و بیرون مخروط.</li>
+<li><strong>A3</strong>. tick ۶ اولین recovery است، چون active بازهٔ [۴،۶) دارد.</li>
+<li><strong>A4</strong>. در حالت در حال اجرا outside اولویت می‌گیرد و Lost می‌دهد. Reset لازم است.</li>
+<li><strong>A5</strong>. harness همان bytecode قابل کامپایل با میزبان mock را dispatch می‌کند. در Windows، خود موتور ورودی، رندر، مدل و dataهای وابسته را فراهم می‌کند.</li>
+</ul>
+<h2 id="نتایج-مرجع-آزمون-عملی">نتایج مرجع آزمون عملی</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>آزمون</th>
+<th>معیار کنترل</th>
+</tr></thead><tbody>
+<tr>
+<td>P1</td>
+<td><code dir="ltr">C01.08</code> باید <code dir="ltr">a,lost,ready,a,b,won</code> بدهد. ReadCharacter index و ReadCharacterID دو قرارداد جدا. یک gate wrong-order تست شود.</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>segment از ۰ تا −۶ با مانع در −۳ و clearance نصف، انتهای camera برابر −۲٫۵. تعداد frame در ۳۰/۶۰ متفاوت است و endpoint smoothing در زمان مساوی ثابت می‌ماند.</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>hit فعال به ID یکتا. guard و step فایل Blender با مجموع وزن ۱. شکل artifact به‌تنهایی native rig را ثابت نمی‌کند.</td>
+</tr>
+<tr>
+<td>P4</td>
+<td>مسیر cost=۶ در vertical slice، پوشیدگی true برای مانع و replace صف به follow-route. نتیجهٔ blocked باید تست مستقل داشته باشد.</td>
+</tr>
+<tr>
+<td>P5</td>
+<td>در هر replay دقیقاً یکی از keepers-ending یا guild-ending باید باشد. transmittance نیمه در فاصلهٔ ۱۰ در fixture مه.</td>
+</tr>
+<tr>
+<td>P6</td>
+<td>اجرای local CI، مقایسهٔ SHA256 ZIP، مرور cue در mute و motion کم. rowهای Windows و p95 را با مشاهده یا مقدار pending ثبت کن.</td>
+</tr>
+</tbody></table></div></div>
+                  <div class="prev-next"><a class="pn-link" href="README.html"><small>صفحه بعدی →</small><strong>سنجش، تمرین و کلیدها</strong></a></div>
+                </article>
+                <aside class="toc-rail">
+                  <h4>فهرست همین صفحه</h4>
+                  <ul><li class=""><a href="#نتایج-مرجع-آزمون-عملی">نتایج مرجع آزمون عملی</a></li></ul>
+                </aside>
+              </div>
+            </main>
+            
+  <footer>
+    <div>Overgrowth Development Lab — Knowledge Portal · تولید خودکار از فایل‌های مرجع مخزن بدون تکرار دستی</div>
+    <div style="margin-top:0.3rem;">پیگیری پیشرفت مطالعه فقط به‌صورت محلی در مرورگر شما (<code>localStorage</code>) ذخیره می‌شود و هیچ سرور یا حساب کاربری خارجی ندارد.</div>
+  </footer>
+  <script src="../../assets/portal.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'neutral' });
+  </script>
+  
+</body>
+</html>
