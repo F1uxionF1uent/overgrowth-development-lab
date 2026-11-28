@@ -39,12 +39,33 @@ export default defineConfig({
             href: 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css',
           },
         },
+        {
+          tag: 'script',
+          content: `
+            document.addEventListener('DOMContentLoaded', () => {
+              document.querySelectorAll('.odl-checklist').forEach((box) => {
+                const key = 'odl_chk_' + box.dataset.lessonKey;
+                let saved = {};
+                try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch {}
+                box.querySelectorAll('input[type="checkbox"]').forEach((cb) => {
+                  const step = cb.dataset.step;
+                  cb.checked = !!saved[step];
+                  cb.addEventListener('change', () => {
+                    saved[step] = cb.checked;
+                    localStorage.setItem(key, JSON.stringify(saved));
+                  });
+                });
+              });
+            });
+          `,
+        },
       ],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/F1uxionF1uent/overgrowth-development-lab' },
       ],
       sidebar: [
-        { label: 'شروع و دید کلی', autogenerate: { directory: 'start' } },
+        { label: 'شروع از صفرِ صفر (مبتدی مطلق)', autogenerate: { directory: 'zero-to-hero' } },
+        { label: 'شروع و دید کلی', collapsed: true, autogenerate: { directory: 'start' } },
         { label: 'برنامه درسی جامع (U01–U24)', collapsed: true, autogenerate: { directory: 'universal' } },
         { label: 'مسیر کاربردی Overgrowth (C01–C12)', collapsed: true, autogenerate: { directory: 'applied' } },
         { label: 'طراحی بازی و جهان‌سازی', collapsed: true, autogenerate: { directory: 'design' } },

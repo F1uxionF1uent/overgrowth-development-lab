@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="چرخه حلقه بازی در موتور Phoenix">
+  <rect width="960" height="360" rx="16" fill="#121e28"/>
+  <text x="480" y="42" text-anchor="middle" fill="#ffffff" font-family="Tahoma, sans-serif" font-size="21" font-weight="bold">در هر ثانیه ۶۰ بار داخل موتور بازی چه اتفاقی می‌افتد؟ (Game Loop)</text>
+  <text x="480" y="68" text-anchor="middle" fill="#9fb8c7" font-family="Tahoma, sans-serif" font-size="13.5">هر بازی از یک حلقه تکرارشونده بسیار سریع ساخته شده است که این ۴ کار را پشت سر هم انجام می‌دهد</text>
+
+  <rect x="40" y="105" width="190" height="145" rx="14" fill="#192a36" stroke="#2fd0d6" stroke-width="2"/>
+  <text x="135" y="142" text-anchor="middle" fill="#4ce2e8" font-family="Tahoma, sans-serif" font-size="17" font-weight="bold">۱. خواندن ورودی</text>
+  <text x="135" y="166" text-anchor="middle" fill="#9fb8c7" font-family="Consolas, monospace" font-size="12">Input</text>
+  <text x="135" y="198" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">بازیکن کدام کلید یا</text>
+  <text x="135" y="218" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">دکمه موس را فشار داد؟</text>
+
+  <path d="M235 177 L268 177" stroke="#2fd0d6" stroke-width="3"/>
+  <polygon points="268,170 282,177 268,184" fill="#2fd0d6"/>
+
+  <rect x="285" y="105" width="190" height="145" rx="14" fill="#192a36" stroke="#8fd67c" stroke-width="2"/>
+  <text x="380" y="142" text-anchor="middle" fill="#8fd67c" font-family="Tahoma, sans-serif" font-size="17" font-weight="bold">۲. منطق و هوش مصنوعی</text>
+  <text x="380" y="166" text-anchor="middle" fill="#9fb8c7" font-family="Consolas, monospace" font-size="12">Update / AngelScript</text>
+  <text x="380" y="198" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">قوانین بازی، امتیاز،</text>
+  <text x="380" y="218" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">دشمنان و گیت‌ها تغییر کنند.</text>
+
+  <path d="M480 177 L513 177" stroke="#8fd67c" stroke-width="3"/>
+  <polygon points="513,170 527,177 513,184" fill="#8fd67c"/>
+
+  <rect x="530" y="105" width="190" height="145" rx="14" fill="#192a36" stroke="#f7c15c" stroke-width="2"/>
+  <text x="625" y="142" text-anchor="middle" fill="#f7c15c" font-family="Tahoma, sans-serif" font-size="17" font-weight="bold">۳. فیزیک و برخورد</text>
+  <text x="625" y="166" text-anchor="middle" fill="#9fb8c7" font-family="Consolas, monospace" font-size="12">Physics &amp; Collision</text>
+  <text x="625" y="198" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">جاذبه، پرش، برخورد با</text>
+  <text x="625" y="218" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">صخره و حرکت شخصیت.</text>
+
+  <path d="M725 177 L754 177" stroke="#f7c15c" stroke-width="3"/>
+  <polygon points="754,170 768,177 754,184" fill="#f7c15c"/>
+
+  <rect x="770" y="105" width="150" height="145" rx="14" fill="#192a36" stroke="#b388ff" stroke-width="2"/>
+  <text x="845" y="142" text-anchor="middle" fill="#d0b3ff" font-family="Tahoma, sans-serif" font-size="17" font-weight="bold">۴. رندر تصویر</text>
+  <text x="845" y="166" text-anchor="middle" fill="#9fb8c7" font-family="Consolas, monospace" font-size="12">Render / Audio</text>
+  <text x="845" y="198" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">رسم تصویر نهایی</text>
+  <text x="845" y="218" text-anchor="middle" fill="#dce8ef" font-family="Tahoma, sans-serif" font-size="12.5">و پخش افکت صدا.</text>
+
+  <!-- Loop back arrow -->
+  <path d="M845 255 L845 302 L135 302 L135 262" stroke="#4ce2e8" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/>
+  <polygon points="128,266 135,252 142,266" fill="#4ce2e8"/>
+  <text x="490" y="328" text-anchor="middle" fill="#9decef" font-family="Tahoma, sans-serif" font-size="13.5">تکرار ۱۶.۶ میلی‌ثانیه یک‌بار (۶۰ بار در هر ثانیه) تا زمانی که بازی باز است!</text>
+</svg>
