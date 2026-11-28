@@ -190,6 +190,9 @@ def lesson(item, info, mod, anchors, refs, boundary):
     if item["engine"]:
         anchor = anchors[item["engine"][0]]
         front += ["", f"در [تعریف ثابت]({quote(anchor['url'],safe=':/#%')}) عبارت `{anchor['symbol_or_literal']}` را پیدا کن. ورودی یا مالک state را در یک خط ثبت کن و مشخص کن کدام نتیجهٔ fixture از آن خط قابل استنتاج است."]
+    from tools.mastery_data import map_data, unit
+    bridge = map_data()[info["id"]]
+    front += ["", "## پیوند به مبانی عمومی", "", " · ".join(f"[{k}](../../universal/{unit(k)}/{k}.md)" for k in bridge)]
     return "\n".join(front)
 
 def solution(item, info, mod, boundary):

@@ -1,0 +1,688 @@
+[
+  {
+    "id": "U-R09-MDA",
+    "title": "MDA: A Formal Approach to Game Design and Game Research",
+    "author": "Robin Hunicke, Marc LeBlanc, Robert Zubek",
+    "year": 2004,
+    "edition": null,
+    "publisher": "AAAI Press",
+    "doi": null,
+    "isbn": null,
+    "url": "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
+    "access_url": "https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf",
+    "purchase_or_library": null,
+    "sections": [
+      "MDA in Detail",
+      "Aesthetics",
+      "Dynamics",
+      "Mechanics"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "تجربهٔ یک بازی مبتنی بر قوانین"
+    ],
+    "difficulty": "L1",
+    "outcomes": [
+      "یک mechanic را به یک الگوی مشاهده‌پذیر و یک فرضیهٔ تجربی ربط بده."
+    ],
+    "license": "Author-hosted free reading; redistribution permission unconfirmed.",
+    "verification": "AAAI workshop metadata and author-hosted five-page text checked; no DOI established.",
+    "checked": "2026-11-28",
+    "type": "paper"
+  },
+  {
+    "id": "U-R09-FUN",
+    "title": "Level 8: Kinds of Fun, Kinds of Players",
+    "author": "Ian Schreiber",
+    "year": 2009,
+    "edition": null,
+    "publisher": "Game Design Concepts",
+    "doi": null,
+    "isbn": null,
+    "url": "https://gamedesignconcepts.wordpress.com/2009/07/23/level-8-kinds-of-fun-kinds-of-players/",
+    "access_url": "https://gamedesignconcepts.wordpress.com/2009/07/23/level-8-kinds-of-fun-kinds-of-players/",
+    "purchase_or_library": null,
+    "sections": [
+      "Level 8: Kinds of Fun, Kinds of Players",
+      "Readings"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "یک نمونهٔ تصمیم در بازی"
+    ],
+    "difficulty": "L1",
+    "outcomes": [
+      "برای یک انتخاب، دو فرضیه دربارهٔ انگیزهٔ بازیکن و یک روش مشاهده بنویس."
+    ],
+    "license": "CC BY 3.0 US for original Game Design Concepts course material.",
+    "verification": "Dated author lesson and course-wide license notice checked.",
+    "checked": "2026-11-28",
+    "type": "course lesson"
+  },
+  {
+    "id": "U-R09-COST",
+    "title": "Level 3: Transitive Mechanics and Cost Curves",
+    "author": "Ian Schreiber",
+    "year": 2010,
+    "edition": null,
+    "publisher": "Game Balance Concepts",
+    "doi": null,
+    "isbn": null,
+    "url": "https://gamebalanceconcepts.wordpress.com/2010/07/21/level-3-transitive-mechanics-and-cost-curves/",
+    "access_url": "https://gamebalanceconcepts.wordpress.com/2010/07/21/level-3-transitive-mechanics-and-cost-curves/",
+    "purchase_or_library": null,
+    "sections": [
+      "Creating a Cost Curve"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "جبر پایه و هزینهٔ فرصت"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "ارزش ارتقا و نقطهٔ سربه‌سر را در یک افق زمانی مشخص تحلیل کن."
+    ],
+    "license": null,
+    "verification": "Author's dated course page and named subsection checked.",
+    "checked": "2026-11-28",
+    "type": "course lesson"
+  },
+  {
+    "id": "U-R09-LOOPS",
+    "title": "Level 5: Mechanics and Dynamics",
+    "author": "Ian Schreiber",
+    "year": 2009,
+    "edition": null,
+    "publisher": "Game Design Concepts",
+    "doi": null,
+    "isbn": null,
+    "url": "https://gamedesignconcepts.wordpress.com/2009/07/13/level-5-mechanics-and-dynamics/",
+    "access_url": "https://gamedesignconcepts.wordpress.com/2009/07/13/level-5-mechanics-and-dynamics/",
+    "purchase_or_library": null,
+    "sections": [
+      "Feedback Loops",
+      "Use of Feedback Loops"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مفهوم انبار و جریان"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "جهت یک دور بازخورد را روی نمودار علّی نشان بده."
+    ],
+    "license": "CC BY 3.0 US for original Game Design Concepts course material.",
+    "verification": "Author's page checked for the two named sections; course license checked.",
+    "checked": "2026-11-28",
+    "type": "course lesson"
+  },
+  {
+    "id": "U-R09-MIT",
+    "title": "Creating Video Games",
+    "author": "Philip B. Tan, Richard Eberhardt, Sara Verrilli, Andrew Grant",
+    "year": 2014,
+    "edition": "Fall 2014 (CMS.611J / 6.073)",
+    "publisher": "MIT OpenCourseWare",
+    "doi": null,
+    "isbn": null,
+    "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/",
+    "access_url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/syllabus/",
+    "purchase_or_library": null,
+    "sections": [
+      "Syllabus — Description",
+      "Syllabus — Project Grading Criteria"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "نمونهٔ کاغذی یا دیجیتال قابل بازی"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "برای تصمیم طراحی یک focus test و یک شاهد برای دفاع یا اصلاح تصمیم فراهم کن."
+    ],
+    "license": "MIT OCW CC BY-NC-SA 4.0, except identified third-party material.",
+    "verification": "MIT syllabus, fall 2014 course attribution and project grading sections checked.",
+    "checked": "2026-11-28",
+    "type": "university course"
+  },
+  {
+    "id": "U-R09-ACCESS",
+    "title": "Game Accessibility Guidelines — Basic",
+    "author": "Game Accessibility Guidelines contributors",
+    "year": null,
+    "edition": "Living web guidelines",
+    "publisher": "Game Accessibility Guidelines",
+    "doi": null,
+    "isbn": null,
+    "url": "https://gameaccessibilityguidelines.com/basic/",
+    "access_url": "https://gameaccessibilityguidelines.com/basic/",
+    "purchase_or_library": null,
+    "sections": [
+      "Motor",
+      "Cognitive",
+      "Vision",
+      "Hearing",
+      "General"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "طرح ورودی و رابط نمونهٔ اولیه"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "برای یک مانع حرکتی و یک مانع دیداری جایگزین و سنجه تعریف کن."
+    ],
+    "license": null,
+    "verification": "Guideline headings and remapping guidance checked on the project's live page.",
+    "checked": "2026-11-28",
+    "type": "guidelines"
+  },
+  {
+    "id": "U-R10-PATTERNS",
+    "title": "Game Programming Patterns",
+    "author": "Robert Nystrom",
+    "year": 2014,
+    "edition": null,
+    "publisher": "Genever Benning",
+    "doi": null,
+    "isbn": "9780990582908",
+    "url": "https://gameprogrammingpatterns.com/",
+    "access_url": "https://gameprogrammingpatterns.com/command.html",
+    "purchase_or_library": "https://www.harvard.com/book/9780990582908",
+    "sections": [
+      "Command — Configuring Input",
+      "Command — Undo and Redo",
+      "State — Finite State Machines to the Rescue"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "برنامه‌نویسی شیءگرا و تابع"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "یک فرمان را از ورودی فیزیکی و یک گذار بازی را از نمایش جدا کن."
+    ],
+    "license": "Free author web edition; rights for reproduction not established.",
+    "verification": "Author-hosted Command and State headings checked by direct HTTP; publication and print ISBN cross-checked against Harvard Book Store.",
+    "checked": "2026-11-28",
+    "type": "book"
+  },
+  {
+    "id": "U-R10-CELESTE",
+    "title": "Celeste & TowerFall Physics",
+    "author": "Maddy Thorson",
+    "year": 2020,
+    "edition": null,
+    "publisher": "Maddy Makes Games",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.maddymakesgames.com/articles/celeste_and_towerfall_physics/index.html",
+    "access_url": "https://www.maddymakesgames.com/articles/celeste_and_towerfall_physics/index.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Actor Basics",
+      "Moving Solids Prep",
+      "The Heavy Lifting"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "بردار حرکت و برخورد با شبکه"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "مرز مالکیت حرکت بین Actor و Solid و حالت سوار بودن بر سکو را توضیح بده."
+    ],
+    "license": "Free author article; no open redistribution grant verified.",
+    "verification": "Author's archived article and dated May 2020 version cross-checked. This date applies to the Celeste-inclusive version.",
+    "checked": "2026-11-28",
+    "type": "creator technical article"
+  },
+  {
+    "id": "U-R10-CAMERA",
+    "title": "Third-person camera with spring arm",
+    "author": "Godot Engine community",
+    "year": null,
+    "edition": "Godot 4.6 documentation",
+    "publisher": "Godot Engine documentation",
+    "doi": null,
+    "isbn": null,
+    "url": "https://docs.godotengine.org/en/4.6/tutorials/3d/spring_arm.html",
+    "access_url": "https://docs.godotengine.org/en/4.6/tutorials/3d/spring_arm.html",
+    "purchase_or_library": null,
+    "sections": [
+      "What is a spring arm?",
+      "Spring arm with a camera",
+      "Setting up the spring arm and camera"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "فضای سه‌بعدی، camera و برخورد"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "انتخاب shape نسبت به ray و فاصلهٔ دوربین را روی یک مورد گوشه بررسی کن."
+    ],
+    "license": "CC BY 3.0 for Godot documentation.",
+    "verification": "Stable reference plus the named 4.6 version checked. This is a versioned implementation comparison.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R10-EFFECT",
+    "title": "Gameplay Effects",
+    "author": "Epic Games",
+    "year": null,
+    "edition": "Unreal Engine 5.8 documentation",
+    "publisher": "Epic Developer Community",
+    "doi": null,
+    "isbn": null,
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine",
+    "access_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-effects-for-the-gameplay-ability-system-in-unreal-engine",
+    "purchase_or_library": null,
+    "sections": [
+      "Gameplay Effect Lifetime",
+      "Gameplay Effect Components",
+      "Gameplay Attributes"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "ماشین حالت و تغییر متغیر بازی"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "هزینه، اثر لحظه‌ای، اثر زمان‌دار و شرط فعال‌سازی را از هم تشخیص بده."
+    ],
+    "license": "Epic documentation; free reading, reuse terms not assessed.",
+    "verification": "Official page displayed Unreal Engine 5.8 during verification; lifetime, components and attributes headings checked.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R11-AREA",
+    "title": "Area2D",
+    "author": "Godot Engine community",
+    "year": null,
+    "edition": "Godot 4.6 class reference",
+    "publisher": "Godot Engine documentation",
+    "doi": null,
+    "isbn": null,
+    "url": "https://docs.godotengine.org/en/4.6/classes/class_area2d.html",
+    "access_url": "https://docs.godotengine.org/en/4.6/classes/class_area2d.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Signals",
+      "Method Descriptions — get_overlapping_areas()",
+      "Method Descriptions — overlaps_area()"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "شکل برخورد و تیک فیزیک"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "تأخیر مشاهدهٔ overlap و اثر ماسک روی رویداد را توضیح بده."
+    ],
+    "license": "CC BY 3.0 for Godot documentation.",
+    "verification": "Versioned official Area2D page checked for overlap methods, physics-step timing and signals.",
+    "checked": "2026-11-28",
+    "type": "API reference"
+  },
+  {
+    "id": "U-R11-GLOSS",
+    "title": "The Fighting Game Glossary",
+    "author": "Infil",
+    "year": 2021,
+    "edition": "Living glossary",
+    "publisher": "Infil",
+    "doi": null,
+    "isbn": null,
+    "url": "https://glossary.infil.net/",
+    "access_url": "https://glossary.infil.net/?t=Buffer",
+    "purchase_or_library": null,
+    "sections": [
+      "Hitbox",
+      "Buffer",
+      "Buffer Window",
+      "Hit Confirm"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "آشنایی با بازی مبارزه‌ای دوبعدی"
+    ],
+    "difficulty": "L1",
+    "outcomes": [
+      "hit confirm و بافر را روی یک خط زمان آواتار علامت بزن."
+    ],
+    "license": "Reference only; scope of diagram and footage rights unconfirmed.",
+    "verification": "Author landing fetched; direct HTTP replay intermittently returned 503. Term-specific indexed entries and the 2021 launch corroborated. Entries are client-rendered; no sourced clip timestamps.",
+    "checked": "2026-11-28",
+    "type": "author glossary"
+  },
+  {
+    "id": "U-R11-KI",
+    "title": "The Complete Killer Instinct Guide — Combos",
+    "author": "Infil",
+    "year": null,
+    "edition": null,
+    "publisher": "Infil",
+    "doi": null,
+    "isbn": null,
+    "url": "https://ki.infil.net/combo3.html",
+    "access_url": "https://ki.infil.net/combo3.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Combining Auto-Doubles and Linkers",
+      "Shadow Linkers"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "بازهٔ فعال، recovery و فشردن ورودی"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "یک cancel و یک link را با دانستن زمان بازگشت کنترل از هم متمایز کن."
+    ],
+    "license": "Free author guide; no redistribution grant verified.",
+    "verification": "Page, author and combo section headings checked; third-party game media stays at its source.",
+    "checked": "2026-11-28",
+    "type": "creator guide"
+  },
+  {
+    "id": "U-R11-GDC",
+    "title": "Embracing Push Forward Combat in 'DOOM'",
+    "author": "Kurt Loudy, Jake Campbell",
+    "year": 2018,
+    "edition": "GDC 2018",
+    "publisher": "Game Developers Conference / GDC Vault",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.gdcvault.com/play/1024940/Embracing-Push-Forward-",
+    "access_url": "https://www.gdcvault.com/play/1024940/Embracing-Push-Forward-",
+    "purchase_or_library": null,
+    "sections": [
+      "Session overview — combat incentives and cross-genre design"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "شناخت حلقهٔ پاداش و وضعیت آواتار"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "انگیزهٔ یک قاعدهٔ پاداش را در طراحی رویارویی یک بازی مقایسه کن."
+    ],
+    "license": "GDC Vault free-content listing; no redistribution grant verified.",
+    "verification": "GDC Vault confirms speakers, 2018, free-content label and session overview. No timestamp claimed.",
+    "checked": "2026-11-28",
+    "type": "conference talk"
+  },
+  {
+    "id": "U-R11-ANIM",
+    "title": "Bringing Hell to Life: AI and Full Body Animation in 'DOOM'",
+    "author": "Jake Campbell",
+    "year": 2017,
+    "edition": "GDC 2017 AI Summit",
+    "publisher": "Game Developers Conference / GDC Vault",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.gdcvault.com/play/1024186/Bringing-Hell-to-Life-AI",
+    "access_url": "https://www.gdcvault.com/play/1024186/Bringing-Hell-to-Life-AI",
+    "purchase_or_library": null,
+    "sections": [
+      "Session overview — full-body animation and combat AI"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "وضعیت عامل و پخش انیمیشن"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "قیدهای زمانِ اقدام AI و وضوح انیمیشن را در یک صحنه ثبت کن."
+    ],
+    "license": "GDC Vault free-content listing; no redistribution grant verified.",
+    "verification": "GDC 2017 AI Summit, speaker, free-content label and overview checked; full timeline not indexed.",
+    "checked": "2026-11-28",
+    "type": "conference talk"
+  },
+  {
+    "id": "U-R12-BEHAVIOR",
+    "title": "Behavior Selection Algorithms: An Overview",
+    "author": "Michael Dawe, Steve Gargolinski, Luke Dicken, Troy Humphreys, Dave Mark",
+    "year": 2013,
+    "edition": "Game AI Pro, volume 1, chapter 4",
+    "publisher": "A K Peters / CRC Press",
+    "doi": null,
+    "isbn": "9781466565968",
+    "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter04_Behavior_Selection_Algorithms.pdf",
+    "access_url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter04_Behavior_Selection_Algorithms.pdf",
+    "purchase_or_library": "https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968",
+    "sections": [
+      "4.2 Finite-State Machines",
+      "4.4 Behavior Trees",
+      "4.5 Utility Systems",
+      "4.6 Goal-Oriented Action Planners",
+      "4.7 Hierarchical Task Networks"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "گراف گسسته و شرط گذار"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "پنج نمایش تصمیم‌گیری را برای یک وظیفهٔ یکسان مقایسه کن."
+    ],
+    "license": "Copyright CRC Press; GameAIPro.com explicitly allows reading there and prohibits redistribution.",
+    "verification": "Authorized chapter and PDF table of contents verified; editor records Sep 2013 release, publisher lists 2014 copyright for first edition. ISBN identifies containing volume.",
+    "checked": "2026-11-28",
+    "type": "book chapter"
+  },
+  {
+    "id": "U-R12-ASTAR",
+    "title": "Implementation of A*",
+    "author": "Amit Patel",
+    "year": null,
+    "edition": null,
+    "publisher": "Red Blob Games",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.redblobgames.com/pathfinding/a-star/implementation.html",
+    "access_url": "https://www.redblobgames.com/pathfinding/a-star/implementation.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Python Implementation",
+      "Breadth First Search",
+      "Dijkstra’s Algorithm",
+      "A* Search"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "صف اولویت و گراف با وزن نامنفی"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "از روی صف frontier تفاوت هزینه‌یکنواخت و جست‌وجوی هدایت‌شده را نشان بده."
+    ],
+    "license": "Author permits treating provided sample code as Apache-2.0; article text has separate rights.",
+    "verification": "Author tutorial and implementation contents checked. Last-modified date is not assigned as first publication year.",
+    "checked": "2026-11-28",
+    "type": "author tutorial"
+  },
+  {
+    "id": "U-R12-STEER",
+    "title": "Steering Behaviors For Autonomous Characters",
+    "author": "Craig W. Reynolds",
+    "year": 1999,
+    "edition": null,
+    "publisher": "Game Developers Conference",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.red3d.com/cwr/steer/gdc99/",
+    "access_url": "https://www.red3d.com/cwr/steer/gdc99/",
+    "purchase_or_library": null,
+    "sections": [
+      "Abstract",
+      "Introduction",
+      "Related Work"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "موقعیت، سرعت و بردار ثانیه‌ای"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "حرکت محلی، هدف‌گذاری و locomotion را روی سه لایهٔ یک عامل رسم کن."
+    ],
+    "license": "Free author-hosted paper; redistribution permission unconfirmed.",
+    "verification": "Author-hosted manuscript and GDC 1999 version checked. No presumed media rights.",
+    "checked": "2026-11-28",
+    "type": "conference paper"
+  },
+  {
+    "id": "U-R12-PCG",
+    "title": "Procedural Content Generation in Games: A Textbook and an Overview of Current Research",
+    "author": "Noor Shaker, Julian Togelius, Mark J. Nelson",
+    "year": 2016,
+    "edition": "1",
+    "publisher": "Springer International Publishing",
+    "doi": "10.1007/978-3-319-42716-4",
+    "isbn": "9783319427164",
+    "url": "https://link.springer.com/book/10.1007/978-3-319-42716-4",
+    "access_url": "https://www.pcgbook.com/",
+    "purchase_or_library": "https://link.springer.com/book/10.1007/978-3-319-42716-4",
+    "sections": [
+      "3 — Constructive generation methods for dungeons and levels",
+      "11 — Mixed-initiative content creation",
+      "12 — Evaluating content generators"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "گراف دسترسی، نمونه‌گیری و قیدها"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "اعتبار محتوای مولد، دشواری و انتخاب انسانی را با سه سنجهٔ جدا گزارش کن."
+    ],
+    "license": "Free reading at author project; no blanket redistribution license verified.",
+    "verification": "Publisher edition/DOI/eISBN, author table of contents and open chapter 12 checked.",
+    "checked": "2026-11-28",
+    "type": "book"
+  },
+  {
+    "id": "U-R12-ML",
+    "title": "Designing a Learning Environment",
+    "author": "Unity Technologies / ML-Agents contributors",
+    "year": null,
+    "edition": "Online toolkit documentation",
+    "publisher": "Unity ML-Agents Toolkit",
+    "doi": null,
+    "isbn": null,
+    "url": "https://unity-technologies.github.io/ml-agents/Learning-Environment-Design/",
+    "access_url": "https://unity-technologies.github.io/ml-agents/Learning-Environment-Design/",
+    "purchase_or_library": null,
+    "sections": [
+      "The Simulation and Training Process",
+      "Environment Parameters",
+      "Agent",
+      "Recording Statistics"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مفهوم مشاهده، کنش، برچسب و اعتبارسنجی"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "محیط تولید داده، پارامترهای شرایط آزمایش و معیار خروجی را مستقل تعریف کن."
+    ],
+    "license": "ML-Agents repo Apache-2.0. Third-party materials retain their own terms.",
+    "verification": "Project's documentation section headings and open-source toolkit license checked; model training is not necessary for this lesson.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R09-SDT",
+    "title": "The Motivational Pull of Video Games: A Self-Determination Theory Approach",
+    "author": "Richard M. Ryan, C. Scott Rigby, Andrew Przybylski",
+    "year": 2006,
+    "edition": null,
+    "publisher": "Springer / Motivation and Emotion",
+    "doi": "10.1007/s11031-006-9051-8",
+    "isbn": null,
+    "url": "https://doi.org/10.1007/s11031-006-9051-8",
+    "access_url": "https://selfdeterminationtheory.org/SDT/documents/2006_RyanRigbyPrzybylski_MandE.pdf",
+    "purchase_or_library": "https://link.springer.com/article/10.1007/s11031-006-9051-8",
+    "sections": [
+      "Abstract",
+      "Studies 1–3 — perceived competence and autonomy",
+      "Study 4 — multiplayer survey and relatedness"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "تمایز مشاهده از گزارش شخصی"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "اختیار، شایستگی و ارتباط اجتماعی را به پرسش‌های مستقل قابل مشاهده تبدیل کن."
+    ],
+    "license": "Free reading at the Self-Determination Theory organization; no redistribution grant established.",
+    "verification": "DOI, year, author attribution and four-study scope checked against the legal author-network copy.",
+    "checked": "2026-11-28",
+    "type": "journal paper"
+  },
+  {
+    "id": "U-R12-MARIO",
+    "title": "MarioGPT: Open-Ended Text2Level Generation through Large Language Models",
+    "author": "Shyam Sudhakaran, Miguel González-Duque, Matthias Freiberger, Claire Glanois, Elias Najarro, Sebastian Risi",
+    "year": 2023,
+    "edition": null,
+    "publisher": "Advances in Neural Information Processing Systems 36",
+    "doi": "10.52202/075280-2361",
+    "isbn": null,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a9bbeb2858dfbdbd4c19814e5d80ec60-Abstract-Conference.html",
+    "access_url": "https://arxiv.org/abs/2302.05981",
+    "purchase_or_library": null,
+    "sections": [
+      "Abstract — text-conditioned generation and behavioral diversity"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "ویژگی، مولد شرطی و ارزیابی مستقل از مدل"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "مسیر تولید متن به مرحله را از ابزار سنجش اعتبار و تنوع جدا کن."
+    ],
+    "license": "Free reading on official proceedings; this resource record grants no media or game asset rights.",
+    "verification": "Proceedings author list, DOI, volume, year and abstract checked; independent author preprint available.",
+    "checked": "2026-11-28",
+    "type": "conference paper"
+  },
+  {
+    "id": "U-R12-BENCHMARK",
+    "title": "The Procedural Content Generation Benchmark: An Open-source Testbed for Generative Challenges in Games",
+    "author": "Ahmed Khalifa, Roberto Gallotta, Matthew Barthet, Antonios Liapis, Julian Togelius, Georgios N. Yannakakis",
+    "year": 2025,
+    "edition": null,
+    "publisher": "Association for Computing Machinery / FDG 2025",
+    "doi": "10.1145/3723498.3723794",
+    "isbn": null,
+    "url": "https://doi.org/10.1145/3723498.3723794",
+    "access_url": "https://arxiv.org/abs/2503.21474",
+    "purchase_or_library": "https://dl.acm.org/doi/10.1145/3723498.3723794",
+    "sections": [
+      "3 — PCG Benchmark",
+      "4.1 — Problems",
+      "4.3 — Representation and Fitness Functions"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "جست‌وجوی رویه‌ای و آزمایش روی مجموعهٔ نگه‌داشته‌شده"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "کیفیت، تنوع و میزان تحقق درخواست طراح را برای یک خانواده از نقشه‌ها جدا گزارش کن."
+    ],
+    "license": "Public author preprint; redistribution terms not independently confirmed.",
+    "verification": "Author manuscript checked for FDG proceedings DOI, March 2025 preprint date and section names.",
+    "checked": "2026-11-28",
+    "type": "conference paper"
+  }
+]

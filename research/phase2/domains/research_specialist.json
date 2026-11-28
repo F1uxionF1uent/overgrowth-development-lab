@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "U-R21-HYP",
+    "title": "Introduction to Hypothesis",
+    "author": "Hypothesis contributors",
+    "year": null,
+    "edition": null,
+    "publisher": "Hypothesis",
+    "doi": null,
+    "isbn": null,
+    "url": "https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html",
+    "access_url": "https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Defining a simple test",
+      "Testing a sorting algorithm",
+      "Adding floats to our test"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "تابع و ویژگی در Python"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "تفاوت تولید ورودی، داور و شاهد کوچک شکست را در یک مثال توضیح بده."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R21-BENCH",
+    "title": "User Guide",
+    "author": "Google Benchmark contributors",
+    "year": null,
+    "edition": null,
+    "publisher": "Google Benchmark",
+    "doi": null,
+    "isbn": null,
+    "url": "https://google.github.io/benchmark/user_guide.html",
+    "access_url": "https://google.github.io/benchmark/user_guide.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Benchmarking Tips",
+      "Memory Usage",
+      "Profiling"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "trace و زمان‌سنجی"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "پنجرهٔ سنجش و گزارش پروفایل را طوری ثبت کن که تکرار و مقایسه ممکن شود."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R21-PRESENT",
+    "title": "PresentMon",
+    "author": "Intel GameTechDev and PresentMon contributors",
+    "year": null,
+    "edition": null,
+    "publisher": "GameTechDev",
+    "doi": null,
+    "isbn": null,
+    "url": "https://github.com/GameTechDev/PresentMon",
+    "access_url": "https://github.com/GameTechDev/PresentMon",
+    "purchase_or_library": null,
+    "sections": [
+      "README: PresentMon",
+      "Troubleshooting",
+      "Analyzing OpenGL and Vulkan applications"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "صف CPU و GPU در Windows"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "حدود تفسیر دادهٔ present و تفاوت API گرافیکی را در گزارش ثبت کن."
+    ],
+    "license": "MIT (repository main license; component notices apply)",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "repository"
+  },
+  {
+    "id": "U-R21-XAG",
+    "title": "XBOX Accessibility Guidelines V3.2",
+    "author": "Microsoft Xbox Accessibility",
+    "year": 2023,
+    "edition": "3.2",
+    "publisher": "Microsoft Learn",
+    "doi": null,
+    "isbn": null,
+    "url": "https://learn.microsoft.com/en-us/xbox/accessibility/guidelines",
+    "access_url": "https://learn.microsoft.com/en-us/xbox/accessibility/guidelines",
+    "purchase_or_library": null,
+    "sections": [
+      "102 Contrast",
+      "104 Subtitles and captions",
+      "107 Input",
+      "113 UI focus handling"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "وظیفهٔ بازیکن و مسیر ورودی"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "دو وظیفهٔ عبور از منو را به موانع و مشاهدهٔ قابل بازآزمایی تبدیل کن."
+    ],
+    "license": null,
+    "verification": "Microsoft identifies v3.2 publication on 8 June 2023. Selected numbered items verified in the index.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R21-DUMP",
+    "title": "Analyzing a User-Mode Dump File",
+    "author": "Microsoft Windows Driver Kit documentation team",
+    "year": null,
+    "edition": null,
+    "publisher": "Microsoft Learn",
+    "doi": null,
+    "isbn": null,
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/analyzing-a-user-mode-dump-file",
+    "access_url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/analyzing-a-user-mode-dump-file",
+    "purchase_or_library": null,
+    "sections": [
+      "Installing Symbol Files",
+      "Analyzing a Full User Dump File",
+      "Analyzing Minidump Files"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "شناسهٔ ساخت و stack"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "مشاهدهٔ کرش را با نمادهای صحیح ساخت و حدود minidump تفسیر کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-SPDX",
+    "title": "Handling License Info",
+    "author": "SPDX project",
+    "year": null,
+    "edition": null,
+    "publisher": "The Linux Foundation",
+    "doi": null,
+    "isbn": null,
+    "url": "https://spdx.dev/learn/handling-license-info/",
+    "access_url": "https://spdx.dev/learn/handling-license-info/",
+    "purchase_or_library": null,
+    "sections": [
+      "SPDX License List",
+      "SPDX License IDs",
+      "SPDX License Expressions"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "فایل و نسخهٔ کد"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "رابطهٔ AND، OR و WITH را در رکورد افزودنی نرم‌افزار تفسیر کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-CC",
+    "title": "The CC Licenses",
+    "author": "Creative Commons",
+    "year": null,
+    "edition": null,
+    "publisher": "Creative Commons",
+    "doi": null,
+    "isbn": null,
+    "url": "https://creativecommons.org/cc-licenses/",
+    "access_url": "https://creativecommons.org/cc-licenses/",
+    "purchase_or_library": null,
+    "sections": [
+      "The CC Licenses",
+      "CC BY",
+      "CC BY-SA",
+      "CC BY-NC"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "منشأ فایل هنری"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "شروط استفاده از اثر را به فهرست کنترل مخصوص خروجی وصل کن."
+    ],
+    "license": null,
+    "verification": "Organization's license overview inspected; individual grants depend on the actual work and deed.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-RELEASE",
+    "title": "Release Process",
+    "author": "Valve",
+    "year": null,
+    "edition": null,
+    "publisher": "Valve Steamworks",
+    "doi": null,
+    "isbn": null,
+    "url": "https://partner.steamgames.com/doc/store/releasing",
+    "access_url": "https://partner.steamgames.com/doc/store/releasing",
+    "purchase_or_library": null,
+    "sections": [
+      "Complete Release Checklists",
+      "Store Presence",
+      "Game Build",
+      "Release Yourself When Ready"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "بسته و صفحهٔ فروش"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "بازبینی فروشگاه را از آماده‌بودن ساخت و اقدام انتشار جدا کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-LOCAL",
+    "title": "Localization and Languages",
+    "author": "Valve",
+    "year": null,
+    "edition": null,
+    "publisher": "Valve Steamworks",
+    "doi": null,
+    "isbn": null,
+    "url": "https://partner.steamgames.com/doc/store/localization",
+    "access_url": "https://partner.steamgames.com/doc/store/localization",
+    "purchase_or_library": null,
+    "sections": [
+      "Localized Application Names",
+      "Best Practices",
+      "Supported Languages",
+      "Working With Translation Vendors"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "منابع متنی و منطقهٔ هدف"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "پوشش واقعی زبان، هزینهٔ دارایی زبان و شیوهٔ عرضه را مستند کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-WISH",
+    "title": "Wishlists",
+    "author": "Valve",
+    "year": null,
+    "edition": null,
+    "publisher": "Valve Steamworks",
+    "doi": null,
+    "isbn": null,
+    "url": "https://partner.steamgames.com/doc/marketing/wishlist",
+    "access_url": "https://partner.steamgames.com/doc/marketing/wishlist",
+    "purchase_or_library": null,
+    "sections": [
+      "Wishlist Notifications",
+      "Demo Release",
+      "Your Wishlist Data",
+      "Best Practices"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مخرج نرخ تبدیل و بازهٔ زمانی"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "دادهٔ علاقه‌مندی را با خرید و نتیجهٔ آزمایش بازار تفکیک کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-PLAYTEST",
+    "title": "Steam Playtest",
+    "author": "Valve",
+    "year": null,
+    "edition": null,
+    "publisher": "Valve Steamworks",
+    "doi": null,
+    "isbn": null,
+    "url": "https://partner.steamgames.com/doc/features/playtest",
+    "access_url": "https://partner.steamgames.com/doc/features/playtest",
+    "purchase_or_library": null,
+    "sections": [
+      "Signup Type",
+      "Common Configurations",
+      "Friend Invites"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "طرح مطالعهٔ داوطلبانه"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "دعوت آزمون و دامنهٔ دسترسی را با هدف و ظرفیت نمونه هماهنگ کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R22-ICO",
+    "title": "Principle (c): Data minimisation",
+    "author": "Information Commissioner's Office",
+    "year": null,
+    "edition": null,
+    "publisher": "Information Commissioner's Office (UK)",
+    "doi": null,
+    "isbn": null,
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+    "access_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+    "purchase_or_library": null,
+    "sections": [
+      "What is the data minimisation principle?",
+      "How do we decide what is adequate, relevant and limited?"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "هدف ثبت داده"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "برای هر فیلد ضروری بودن آن را نسبت به پرسش تعیین‌شده توضیح بده."
+    ],
+    "license": null,
+    "verification": "UK regulator page and named sections inspected; the page flags review after the Data (Use and Access) Act. Jurisdiction and version matter.",
+    "checked": "2026-11-28",
+    "type": "regulator guidance"
+  },
+  {
+    "id": "U-R22-FTC",
+    "title": "Bringing Dark Patterns to Light",
+    "author": "Federal Trade Commission staff",
+    "year": 2022,
+    "edition": null,
+    "publisher": "Federal Trade Commission",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.ftc.gov/reports/bringing-dark-patterns-light",
+    "access_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+    "purchase_or_library": null,
+    "sections": [
+      "Staff report: Introduction",
+      "Appendix A: additional examples of dark patterns"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "آزمون وظیفهٔ خرید یا لغو"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "مسیر پرداخت ساختگی را برای موانع انتخاب آگاهانه بازبینی کن."
+    ],
+    "license": null,
+    "verification": "FTC September 2022 landing page and linked staff report opened; US regulator examples are scoped to their context.",
+    "checked": "2026-11-28",
+    "type": "regulator report"
+  },
+  {
+    "id": "U-R22-UTAH",
+    "title": "MEAE: Game Engineering Track Coursework",
+    "author": "Utah Games",
+    "year": null,
+    "edition": null,
+    "publisher": "University of Utah",
+    "doi": null,
+    "isbn": null,
+    "url": "https://games.utah.edu/prospective-students/master-of-entertainment-arts-and-engineering/meae-game-engineering-track-coursework/",
+    "access_url": "https://games.utah.edu/prospective-students/master-of-entertainment-arts-and-engineering/meae-game-engineering-track-coursework/",
+    "purchase_or_library": null,
+    "sections": [
+      "Sample Engineering Track Curriculum",
+      "GAMES 6110 – Game Studio",
+      "GAMES 6120 – Advanced Game Studio I"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "تقسیم کار تیمی و prototype"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "دامنهٔ پروژهٔ مستقل را با چرخهٔ pitch، prototype و بازخورد تیمی محک بزن."
+    ],
+    "license": null,
+    "verification": "Utah Games program page and studio course descriptions checked; used only for breadth benchmarking.",
+    "checked": "2026-11-28",
+    "type": "university curriculum"
+  },
+  {
+    "id": "U-R23-UE",
+    "title": "Gameplay Framework",
+    "author": "Epic Games",
+    "year": null,
+    "edition": "Unreal Engine 5.7",
+    "publisher": "Epic Games Developer Community",
+    "doi": null,
+    "isbn": null,
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine?application_version=5.7",
+    "access_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine?application_version=5.7",
+    "purchase_or_library": null,
+    "sections": [
+      "Overview",
+      "Gameplay Framework Classes",
+      "Directory"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مالکیت state و طول‌عمر"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "دامنهٔ GameMode و GameInstance را تمیز بده و جای مالکیت وضعیت را تعیین کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-UE-DOC",
+    "title": "Unreal Engine 5.7 Documentation",
+    "author": "Epic Games",
+    "year": null,
+    "edition": "5.7",
+    "publisher": "Epic Games Developer Community",
+    "doi": null,
+    "isbn": null,
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-7-documentation?application_version=5.7",
+    "access_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-7-documentation?application_version=5.7",
+    "purchase_or_library": null,
+    "sections": [
+      "Designing Visuals, Rendering, and Graphics",
+      "Gameplay Tutorials",
+      "Mobile Development"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "اجزای موتور بازی"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "حوزهٔ سامانهٔ تصویر و بسته‌بندی را پیش از انتخاب API شناسایی کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-UE-PHYS",
+    "title": "Physics",
+    "author": "Epic Games",
+    "year": null,
+    "edition": "Unreal Engine 5.7",
+    "publisher": "Epic Games Developer Community",
+    "doi": null,
+    "isbn": null,
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine?application_version=5.7",
+    "access_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine?application_version=5.7",
+    "purchase_or_library": null,
+    "sections": [
+      "Networked Physics",
+      "Chaos Visual Debugger",
+      "Rigid Body Dynamics",
+      "Rigid Body Animation Nodes and Physical Animation"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "جسم صلب و انیمیشن اسکلت"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "ابزار مشاهدهٔ فیزیک و مرز شبیه‌سازی شبکه‌ای را در طرح میزبان پیدا کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-UE-COOK",
+    "title": "Packaging Your Project",
+    "author": "Epic Games",
+    "year": null,
+    "edition": null,
+    "publisher": "Epic Games Developer Community",
+    "doi": null,
+    "isbn": null,
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project?lang=en-US",
+    "access_url": "https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project?lang=en-US",
+    "purchase_or_library": null,
+    "sections": [
+      "Build Operations",
+      "Cooking Content"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "محصول مشتق و build مقصد"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "تفاوت cook محتوای مقصد و مرحلهٔ build/انتشار را بیان کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-UE-LICENSE",
+    "title": "Unreal Engine End User License Agreement",
+    "author": "Epic Games",
+    "year": null,
+    "edition": null,
+    "publisher": "Epic Games",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.unrealengine.com/eula/unreal",
+    "access_url": "https://www.unrealengine.com/eula/unreal",
+    "purchase_or_library": null,
+    "sections": [
+      "1. What Technology Epic Is Licensing to You",
+      "3. What you Pay Epic for Using the Licensed Technology",
+      "4. How You Can Distribute Products You’ve Made with the Licensed Technology"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مرز موتور و محصول"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "دامنهٔ استفاده و توزیع را برای سناریوی مشخص در سند فعلی بیاب."
+    ],
+    "license": "Epic Unreal Engine EULA (engine); separate content terms may apply",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "license text"
+  },
+  {
+    "id": "U-R23-UNITY",
+    "title": "Unity 6.3 User Manual",
+    "author": "Unity Technologies",
+    "year": null,
+    "edition": "6000.3",
+    "publisher": "Unity",
+    "doi": null,
+    "isbn": null,
+    "url": "https://docs.unity.com/en-us/engine/6000.3/manual",
+    "access_url": "https://docs.unity.com/en-us/engine/6000.3/manual",
+    "purchase_or_library": null,
+    "sections": [
+      "Gameplay programming",
+      "Physics",
+      "Animation",
+      "Rendering"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "صحنه و component"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "محور مقایسهٔ runtime، فیزیک و pipeline را در شاخهٔ تعیین‌شده ردگیری کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-UNITY-NET",
+    "title": "NetworkObject",
+    "author": "Unity Technologies",
+    "year": null,
+    "edition": null,
+    "publisher": "Unity Multiplayer",
+    "doi": null,
+    "isbn": null,
+    "url": "https://mp-docs.dl.it.unity3d.com/netcode/current/basics/networkobject/index.html",
+    "access_url": "https://mp-docs.dl.it.unity3d.com/netcode/current/basics/networkobject/index.html",
+    "purchase_or_library": null,
+    "sections": [
+      "NetworkObject",
+      "Ownership"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مفهوم شناسهٔ شبکه و مالکیت"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "دامنهٔ NetworkObject را از جزء عادی GameObject تفکیک کن."
+    ],
+    "license": null,
+    "verification": "Unity package documentation opened. This package reference is separate from the Unity engine version.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-UNITY-LICENSE",
+    "title": "Unity Editor Software Terms",
+    "author": "Unity Technologies",
+    "year": null,
+    "edition": null,
+    "publisher": "Unity",
+    "doi": null,
+    "isbn": null,
+    "url": "https://unity.com/legal/editor-terms-of-service/software",
+    "access_url": "https://unity.com/legal/editor-terms-of-service/software",
+    "purchase_or_library": null,
+    "sections": [
+      "Unity Editor Software Terms"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "هدف عرضه و شرایط قرارداد"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "نسخه و شمول قرارداد editor را برای استفادهٔ معین ثبت کن."
+    ],
+    "license": "Unity Editor Software Terms; product/service terms may also apply",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "license text"
+  },
+  {
+    "id": "U-R23-GODOT",
+    "title": "List of features",
+    "author": "Godot Engine contributors",
+    "year": null,
+    "edition": "4.7",
+    "publisher": "Godot Engine",
+    "doi": null,
+    "isbn": null,
+    "url": "https://docs.godotengine.org/en/4.7/about/list_of_features.html",
+    "access_url": "https://docs.godotengine.org/en/4.7/about/list_of_features.html",
+    "purchase_or_library": null,
+    "sections": [
+      "Editor",
+      "Navigation",
+      "Networking",
+      "Internationalization"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "گره، صحنه و منابع"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "سطح سیستم‌های editor، شبکه و منابع را با شاخهٔ مستندات مقایسه کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-GODOT-LICENSE",
+    "title": "License",
+    "author": "Godot Engine contributors",
+    "year": null,
+    "edition": null,
+    "publisher": "Godot Foundation",
+    "doi": null,
+    "isbn": null,
+    "url": "https://godotengine.org/license/",
+    "access_url": "https://godotengine.org/license/",
+    "purchase_or_library": null,
+    "sections": [
+      "The engine",
+      "Your game",
+      "License text",
+      "Third-party components"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "انتساب و اجزای ثالث"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "حق کد موتور، محصول بازی و اعلان اجزای ثالث را جدا بررسی کن."
+    ],
+    "license": "MIT (Godot engine); see listed third-party components",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "license text"
+  },
+  {
+    "id": "U-R23-BEVY",
+    "title": "Bevy Engine",
+    "author": "Bevy contributors",
+    "year": null,
+    "edition": null,
+    "publisher": "Bevy Foundation",
+    "doi": null,
+    "isbn": null,
+    "url": "https://bevy.org/",
+    "access_url": "https://bevy.org/",
+    "purchase_or_library": null,
+    "sections": [
+      "Data Driven",
+      "3D Renderer",
+      "Render Graph",
+      "Animation",
+      "Hot Reloading",
+      "Free and Open Source"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "مدل ECS و دارایی"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "نیازهای صحنه را به system، asset و render graph در معماری ECS وصل کن."
+    ],
+    "license": "MIT OR Apache-2.0 (engine code as described by Bevy)",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-BEVY-REPO",
+    "title": "Bevy",
+    "author": "Bevy contributors",
+    "year": null,
+    "edition": null,
+    "publisher": "Bevy project",
+    "doi": null,
+    "isbn": null,
+    "url": "https://github.com/bevyengine/bevy",
+    "access_url": "https://github.com/bevyengine/bevy",
+    "purchase_or_library": null,
+    "sections": [
+      "Getting Started",
+      "Bevy Cargo Features",
+      "License"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "ویژگی قابل تنظیم و plugin"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "نسخه و featureهای یک آزمایش مقایسه‌ای با Bevy را مشخص کن."
+    ],
+    "license": "MIT OR Apache-2.0 (exceptions in component notices)",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "repository"
+  },
+  {
+    "id": "U-R23-DOTA",
+    "title": "Dota 2 Reborn — Custom Games",
+    "author": "Valve",
+    "year": null,
+    "edition": null,
+    "publisher": "Valve",
+    "doi": null,
+    "isbn": null,
+    "url": "https://www.dota2.com/reborn/part2?l=english",
+    "access_url": "https://www.dota2.com/reborn/part2?l=english",
+    "purchase_or_library": null,
+    "sections": [
+      "Create and Browse Lobbies",
+      "Particle Editor",
+      "Panorama UI",
+      "Powerful Scripting with Lua"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "افزونه در یک بازی میزبان"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "دامنهٔ Lua، رابط و lobby را فقط به custom game مستند Dota 2 نسبت بده."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-ALYX",
+    "title": "The Half-Life: Alyx Workshop is now open",
+    "author": "Valve",
+    "year": 2020,
+    "edition": null,
+    "publisher": "Valve Steam",
+    "doi": null,
+    "isbn": null,
+    "url": "https://steamcommunity.com/games/546560/announcements/detail/3758762298552654078",
+    "access_url": "https://store.steampowered.com/news/posts/?enddate=1589576227&feed=steam_community_announcements",
+    "purchase_or_library": null,
+    "sections": [
+      "Workshop and Editor Tools Beta Release"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "زنجیرهٔ مدل و سطح"
+    ],
+    "difficulty": "L2",
+    "outcomes": [
+      "نقش Hammer، ModelDoc و AnimGraph را در ابزارهای همین بازی از هم جدا کن."
+    ],
+    "license": null,
+    "verification": "News post dated May 15, 2020 read in Valve's alternate official feed. The canonical deep link returned a script-only shell to the reader.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R23-STEAM-TERMS",
+    "title": "Steam Subscriber Agreement",
+    "author": "Valve",
+    "year": null,
+    "edition": null,
+    "publisher": "Valve Steam",
+    "doi": null,
+    "isbn": null,
+    "url": "https://store.steampowered.com/subscriber_agreement/",
+    "access_url": "https://store.steampowered.com/subscriber_agreement/",
+    "purchase_or_library": null,
+    "sections": [
+      "6. User Generated Content",
+      "Workshop Contributions"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "توزیع محتوای ساختهٔ کاربر"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "شروط انتشار Workshop را با حق انتشار بازی مستقل تفکیک کن."
+    ],
+    "license": "Steam Subscriber Agreement; game-specific terms can apply",
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "license text"
+  },
+  {
+    "id": "U-R23-PHOENIX",
+    "title": "Overgrowth",
+    "author": "Wolfire Games",
+    "year": null,
+    "edition": "245fe4828631c84c0023d29d1525f5716ccb6106",
+    "publisher": "Wolfire Games",
+    "doi": null,
+    "isbn": null,
+    "url": "https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/README.md",
+    "access_url": "https://github.com/WolfireGames/overgrowth/blob/245fe4828631c84c0023d29d1525f5716ccb6106/README.md",
+    "purchase_or_library": "https://wolfire.com/",
+    "sections": [
+      "Compiling",
+      "License",
+      "Source/Game/level.cpp:112",
+      "Source/Main/scenegraph.cpp:917",
+      "Source/Asset/Asset/animation.cpp:1460",
+      "Source/Online/online.h:190"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "خواندن C++ و قرارداد script"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "یک ادعای API یا asset را به SHA و سطر برسان و دامنهٔ تجاری داده را روشن کن."
+    ],
+    "license": "Apache-2.0 except as noted; commercial game data excluded",
+    "verification": "Pinned sparse local checkout and named source lines/README inspected. Scope and source license are independently checkable at this immutable revision.",
+    "checked": "2026-11-28",
+    "type": "repository"
+  },
+  {
+    "id": "U-R24-NERF",
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "author": "Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, Ren Ng",
+    "year": 2020,
+    "edition": null,
+    "publisher": "Springer (ECCV 2020)",
+    "doi": "10.1007/978-3-030-58452-8_24",
+    "isbn": null,
+    "url": "https://doi.org/10.1007/978-3-030-58452-8_24",
+    "access_url": "https://www.matthewtancik.com/nerf",
+    "purchase_or_library": "https://link.springer.com/chapter/10.1007/978-3-030-58452-8_24",
+    "sections": [
+      "Project: Abstract & Method",
+      "View-Dependent Appearance",
+      "Geometry Visualization"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "تابش، sampling و projection"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "وزن‌دهی دید و شواهد بازسازی دوربین نادیده را تحلیل کن."
+    ],
+    "license": null,
+    "verification": "Springer DOI record and author-hosted project sections checked.",
+    "checked": "2026-11-28",
+    "type": "paper"
+  },
+  {
+    "id": "U-R24-GAUSS",
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "author": "Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler, George Drettakis",
+    "year": 2023,
+    "edition": "Vol. 42, no. 4",
+    "publisher": "ACM Transactions on Graphics",
+    "doi": "10.1145/3592433",
+    "isbn": null,
+    "url": "https://www-sop.inria.fr/reves/Basilic/2023/KKLD23/",
+    "access_url": "https://www-sop.inria.fr/reves/Basilic/2023/KKLD23/",
+    "purchase_or_library": "https://doi.org/10.1145/3592433",
+    "sections": [
+      "Publication summary",
+      "Images and movies",
+      "BibTex references"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "نمونه‌برداری، view synthesis و rasterization"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "کیفیت دید نادیده و هزینهٔ نمایش صریح Gaussian را در یک پروتکل تفکیک کن."
+    ],
+    "license": null,
+    "verification": "Author laboratory record confirmed authors, journal, date and content; ACM/SIGGRAPH record confirmed DOI.",
+    "checked": "2026-11-28",
+    "type": "paper"
+  },
+  {
+    "id": "U-R24-PCG",
+    "title": "Search-Based Procedural Content Generation: A Taxonomy and Survey",
+    "author": "Julian Togelius, Georgios N. Yannakakis, Kenneth O. Stanley, Cameron Browne",
+    "year": 2011,
+    "edition": "Vol. 3, no. 3",
+    "publisher": "IEEE Transactions on Computational Intelligence and AI in Games",
+    "doi": "10.1109/TCIAIG.2011.2148116",
+    "isbn": null,
+    "url": "https://doi.org/10.1109/TCIAIG.2011.2148116",
+    "access_url": "https://www.um.edu.mt/library/oar/bitstream/123456789/22953/1/Search-Based_Procedural_Content_Generation%20%281%29.pdf",
+    "purchase_or_library": "https://doi.org/10.1109/TCIAIG.2011.2148116",
+    "sections": [
+      "Published article: Abstract (UCF index)",
+      "Related institutional version: §2.3 Random Seeds versus Parameter Vectors",
+      "Related institutional version: §3.1 Content Representation and Search Space"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "گراف جست‌وجو و ارزیابی کاندید"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "نمایش، فضای جست‌وجو و ارزش طراحی را در تولید رویه‌ای تفکیک کن."
+    ],
+    "license": null,
+    "verification": "UCF faculty record confirms IEEE bibliography/DOI. Open institutional PDF is explicitly a related conference formulation with its own numbering.",
+    "checked": "2026-11-28",
+    "type": "paper"
+  },
+  {
+    "id": "U-R24-RL",
+    "title": "Reinforcement Learning: An Introduction",
+    "author": "Richard S. Sutton, Andrew G. Barto",
+    "year": 2018,
+    "edition": "2nd edition",
+    "publisher": "The MIT Press",
+    "doi": null,
+    "isbn": "9780262039246",
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "access_url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+    "purchase_or_library": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "sections": [
+      "Second edition contents: Chapter 2 Multi-armed Bandits",
+      "§2.1 A k-armed Bandit Problem"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "امید ریاضی، متغیر تصادفی و policy"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "بازهٔ کاربرد bandit را از تصمیم‌گیری ترتیبی با حالت تفکیک کن."
+    ],
+    "license": "MIT Press lists CC BY-NC-ND for its open-access edition; check edition-specific terms.",
+    "verification": "MIT Press print ISBN, edition, year and open-access notice checked; publisher preview identifies the chapter and §2.1.",
+    "checked": "2026-11-28",
+    "type": "book"
+  },
+  {
+    "id": "U-R24-AGENTS",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "author": "Joon Sung Park, Joseph C. O’Brien, Carrie Jun Cai, Meredith Ringel Morris, Percy Liang, Michael S. Bernstein",
+    "year": 2023,
+    "edition": null,
+    "publisher": "ACM UIST",
+    "doi": "10.1145/3586183.3606763",
+    "isbn": null,
+    "url": "https://doi.org/10.1145/3586183.3606763",
+    "access_url": "https://arxiv.org/abs/2304.03442",
+    "purchase_or_library": "https://doi.org/10.1145/3586183.3606763",
+    "sections": [
+      "Abstract",
+      "Architecture ablation described in the abstract"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "ارزیابی عامل و حذف مؤلفه"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "اثر حافظه، برنامه‌ریزی و reflection را به یک آزمون حذف جزء ترجمه کن."
+    ],
+    "license": null,
+    "verification": "ACM DOI record, named authors, abstract and authors' open arXiv record checked.",
+    "checked": "2026-11-28",
+    "type": "paper"
+  },
+  {
+    "id": "U-R24-GENUI",
+    "title": "Generative UI: LLMs are Effective UI Generators",
+    "author": "Yaniv Leviathan, Dani Valevski, Matan Kalman, Danny Lumen, Eyal Segalis, Eyal Molad, Shlomi Pasternak, Vishnu Natchu, Valerie Nygaard, Srinivasan Venkatachary, James Manyika, Yossi Matias",
+    "year": 2026,
+    "edition": null,
+    "publisher": "arXiv (Google Research authors)",
+    "doi": "10.48550/arXiv.2604.09577",
+    "isbn": null,
+    "url": "https://arxiv.org/abs/2604.09577",
+    "access_url": "https://generativeui.github.io/",
+    "purchase_or_library": null,
+    "sections": [
+      "Preprint: Abstract",
+      "Authors' site: High Level Method Overview",
+      "Authors' site: Results"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "سنجش وظیفه و نمایش تعاملی"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "ترجیح گزارش‌شدهٔ کاربران را از تأخیر ساخت و دسترس‌پذیری مستقل نگه دار."
+    ],
+    "license": null,
+    "verification": "arXiv record dates the preprint to 2026; authors' project BibTeX says 2025. The year field denotes the arXiv version. No quality percentages borrowed across revisions.",
+    "checked": "2026-11-28",
+    "type": "preprint"
+  },
+  {
+    "id": "U-R24-A2UI",
+    "title": "Catalogs",
+    "author": "A2UI project",
+    "year": null,
+    "edition": null,
+    "publisher": "A2UI",
+    "doi": null,
+    "isbn": null,
+    "url": "https://a2ui.org/concepts/catalogs/",
+    "access_url": "https://a2ui.org/concepts/catalogs/",
+    "purchase_or_library": null,
+    "sections": [
+      "Catalogs",
+      "Components"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "درخت دادهٔ رابط و انواع"
+    ],
+    "difficulty": "L3",
+    "outcomes": [
+      "فهرست اجزای مجاز renderer و دادهٔ تولیدی را از هم جدا کن."
+    ],
+    "license": null,
+    "verification": "Publisher or project page opened; title, attribution and named sections inspected.",
+    "checked": "2026-11-28",
+    "type": "documentation"
+  },
+  {
+    "id": "U-R24-STANFORD",
+    "title": "Computer Graphics: Animation and Simulation",
+    "author": "Stanford University Computer Science",
+    "year": null,
+    "edition": null,
+    "publisher": "Stanford University Bulletin",
+    "doi": null,
+    "isbn": null,
+    "url": "https://bulletin.stanford.edu/courses/cs-348c",
+    "access_url": "https://bulletin.stanford.edu/courses/cs-348c",
+    "purchase_or_library": null,
+    "sections": [
+      "Course Description",
+      "Prerequisite: linear algebra"
+    ],
+    "timestamps": [],
+    "prerequisites": [
+      "جبر خطی و شبیه‌سازی"
+    ],
+    "difficulty": "L4",
+    "outcomes": [
+      "محدودهٔ پژوهش حرکت، ادراک و بازخورد چندحسی را با شرح درس دانشگاهی مقایسه کن."
+    ],
+    "license": null,
+    "verification": "Stanford CS 348C catalog entry and stated prerequisites inspected; a breadth reference, independent of accreditation.",
+    "checked": "2026-11-28",
+    "type": "university curriculum"
+  }
+]

@@ -41,7 +41,10 @@
   "phase_ii": {
     "milestones": [
       "A • independent baseline reproduced on a detached checkout",
-      "B • applied audience, generator, numeric pole and source access repair"
+      "B • applied audience, generator, numeric pole and source access repair",
+      "C • primary benchmark and corpus records, 8 competencies, 7 route specifications",
+      "D • 72 authored Persian lessons, 101 applied bridges, 190 lesson pairs",
+      "E • 72 independent models executed; typed graph projection built"
     ],
     "evidence": "audit/baseline/snapshot.json"
   }

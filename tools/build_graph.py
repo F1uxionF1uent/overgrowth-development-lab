@@ -197,6 +197,10 @@ def main():
     engine(g)
     materials(g)
     requirements(g)
+    import sys
+    if str(ROOT) not in sys.path:sys.path.insert(0,str(ROOT))
+    from tools.mastery_graph import add
+    add(g)
     nodes,edges=g.save()
     defs = load("curriculum/concepts.json")
     (KNOW/"glossary.md").write_text("# واژه‌نامه\n\n"+"\n".join(

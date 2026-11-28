@@ -1,0 +1,191 @@
+applied,universal,canonical_term,applied_project
+C01.01,U19.03,Visual scripting,جدول لایهٔ تغییر و یک تصمیم قابل ابطال
+C01.01,U23.01,Actor lifecycle,جدول لایهٔ تغییر و یک تصمیم قابل ابطال
+C01.02,U02.03,Dependency graph,ماتریس سه مسیر و SHA محیط
+C01.02,U22.01,Chain of title,ماتریس سه مسیر و SHA محیط
+C01.03,U19.02,Asset importer,گراف وابستگی با ۶ گره و طبقهٔ هر نیاز
+C01.03,U07.03,Serialization,گراف وابستگی با ۶ گره و طبقهٔ هر نیاز
+C01.04,U07.03,Serialization,جدول manifest با دو مثال conflict
+C01.04,U19.03,Visual scripting,جدول manifest با دو مثال conflict
+C01.05,U14.01,Greybox,کروکی با مکان دقیق beacon، مسیر و آزمون انسداد
+C01.05,U10.02,Camera pivot,کروکی با مکان دقیق beacon، مسیر و آزمون انسداد
+C01.06,U04.02,Alphabet,trace گذار و یک تست ترتیب اشتباه
+C01.06,U19.03,Visual scripting,trace گذار و یک تست ترتیب اشتباه
+C01.07,U02.03,Dependency graph,commit کوچک و گزارش before/after
+C01.07,U21.01,Test oracle,commit کوچک و گزارش before/after
+C01.08,U14.01,Greybox,بستهٔ v0.1 و ماتریس جداگانهٔ fixture، static و Windows
+C01.08,U04.03,State space,بستهٔ v0.1 و ماتریس جداگانهٔ fixture، static و Windows
+C02.01,U07.01,Game loop,نقشهٔ معماری با anchor برای پنج گره
+C02.01,U23.01,Actor lifecycle,نقشهٔ معماری با anchor برای پنج گره
+C02.02,U02.03,Dependency graph,دو پیوند pinned و یک نتیجهٔ رد شده
+C02.02,U23.03,Hard constraint,دو پیوند pinned و یک نتیجهٔ رد شده
+C02.03,U07.01,Game loop,timeline frame و نمودار دو clock
+C02.03,U03.02,Derivative,timeline frame و نمودار دو clock
+C02.04,U07.02,Entity component system,جدول عمر دو نوع handle و یک تست stale
+C02.04,U23.01,Actor lifecycle,جدول عمر دو نوع handle و یک تست stale
+C02.05,U02.01,Wire format,جدول دو API و مسیر تولید doc
+C02.05,U19.03,Visual scripting,جدول دو API و مسیر تولید doc
+C02.06,U10.01,Action mapping,جدول input ownership و trace move diagonal
+C02.06,U10.02,Camera pivot,جدول input ownership و trace move diagonal
+C02.07,U06.01,Kinematics,trace تماس و دو نقطهٔ ثبت event
+C02.07,U13.03,Motion capture,trace تماس و دو نقطهٔ ثبت event
+C02.08,U07.03,Serialization,جدول texture و فرض‌های حافظه
+C02.08,U08.03,View frustum culling,جدول texture و فرض‌های حافظه
+C02.09,U21.02,Frame budget,پروتکل p95 و نمونهٔ محاسبه
+C02.09,U02.03,Dependency graph,پروتکل p95 و نمونهٔ محاسبه
+C02.10,U19.01,Game editor,ماتریس شواهد و snapshot دوره‌ای Workbench
+C02.10,U21.02,Frame budget,ماتریس شواهد و snapshot دوره‌ای Workbench
+C03.01,U03.01,Coordinate frame,کروکی محور و سه آزمون دید
+C03.01,U05.01,Coordinate frame,کروکی محور و سه آزمون دید
+C03.02,U05.01,Coordinate frame,زنجیرهٔ دو transform و تست ترتیب
+C03.02,U03.01,Coordinate frame,زنجیرهٔ دو transform و تست ترتیب
+C03.03,U05.01,Coordinate frame,محاسبهٔ دستی و تست محور صفر
+C03.03,U03.01,Coordinate frame,محاسبهٔ دستی و تست محور صفر
+C03.04,U05.01,Coordinate frame,نمودار orientation و دو تست مرزی
+C03.04,U13.02,Rig,نمودار orientation و دو تست مرزی
+C03.05,U05.02,Linear interpolation,دو قطعه، جدول arc-length و شکل پیوستگی
+C03.06,U03.02,Derivative,trace trajectory با واحد و finite difference
+C03.06,U05.03,Stochastic process,trace trajectory با واحد و finite difference
+C03.07,U07.01,Game loop,جدول خطا در سه timestep
+C03.07,U03.02,Derivative,جدول خطا در سه timestep
+C03.08,U06.02,Broad phase,دو fixture hit و miss و نمودار slab
+C03.09,U06.01,Kinematics,جدول پایستگی و کیسِ نزدیک‌شدن/جدایی
+C03.10,U06.03,Constraint residual,آزمایشگاه reproducible برای trajectory، collision و constraint
+C03.10,U13.02,Rig,آزمایشگاه reproducible برای trajectory، collision و constraint
+C04.01,U10.01,Action mapping,جدول binding و trace edges
+C04.01,U02.01,Wire format,جدول binding و trace edges
+C04.02,U05.01,Coordinate frame,شکل basis و ورودی‌های مقایسه‌ای
+C04.02,U10.01,Action mapping,شکل basis و ورودی‌های مقایسه‌ای
+C04.03,U05.01,Coordinate frame,جدول سه profile و دو آزمون لنز
+C04.03,U10.02,Camera pivot,جدول سه profile و دو آزمون لنز
+C04.04,U10.02,Camera pivot,fixture camera contact و بهبود smoothing
+C04.04,U06.02,Broad phase,fixture camera contact و بهبود smoothing
+C04.05,U10.02,Camera pivot,جدول گسست lock و دو تست occlusion
+C04.05,U12.02,Perception,جدول گسست lock و دو تست occlusion
+C04.06,U03.02,Derivative,trace های نرخ فریم مختلف و قرارداد snap
+C04.06,U10.02,Camera pivot,trace های نرخ فریم مختلف و قرارداد snap
+C04.07,U10.01,Action mapping,state sheet و regression تعویض focus
+C04.07,U17.01,Information architecture,state sheet و regression تعویض focus
+C04.08,U10.02,Camera pivot,registry و replay سه mode
+C04.08,U17.01,Information architecture,registry و replay سه mode
+C05.01,U09.01,Mechanic,دو move card و منحنی تغییر اولویت
+C05.01,U11.03,Telegraph,دو move card و منحنی تغییر اولویت
+C05.02,U11.01,Startup frames,frame chart و تست مرزی
+C05.02,U04.02,Alphabet,frame chart و تست مرزی
+C05.03,U11.01,Startup frames,دو تست overlap و حملهٔ گذرا
+C05.03,U06.02,Broad phase,دو تست overlap و حملهٔ گذرا
+C05.04,U11.02,Cancel window,جدول زمان و policy دو رویداد هم‌زمان
+C05.04,U04.02,Alphabet,جدول زمان و policy دو رویداد هم‌زمان
+C05.05,U11.02,Cancel window,ماتریس چهار دفاع با مرز دقیق
+C05.06,U11.02,Cancel window,move graph سه گره‌ای و replay مرزی
+C05.06,U04.02,Alphabet,move graph سه گره‌ای و replay مرزی
+C05.07,U10.03,Gameplay ability,spec دو action و trace منابع
+C05.07,U09.02,Stock,spec دو action و trace منابع
+C05.08,U06.01,Kinematics,پروتکل event و دو نوع feedback
+C05.08,U17.02,Responsiveness,پروتکل event و دو نوع feedback
+C05.09,U11.03,Telegraph,replay نوبت‌دهی و تست آزادسازی
+C05.09,U12.02,Perception,replay نوبت‌دهی و تست آزادسازی
+C05.10,U11.01,Startup frames,بستهٔ move و trace هشت حالت
+C05.10,U21.01,Test oracle,بستهٔ move و trace هشت حالت
+C06.01,U13.01,Silhouette,شش thumbnail و صفحهٔ مقایسه
+C06.01,U15.01,Art direction,شش thumbnail و صفحهٔ مقایسه
+C06.02,U13.01,Silhouette,مقطع joint و سه capture pose
+C06.02,U13.02,Rig,مقطع joint و سه capture pose
+C06.03,U13.01,Silhouette,UV chart و جدول packing
+C06.03,U15.01,Art direction,UV chart و جدول packing
+C06.04,U13.02,Rig,test محورها و snapshot bind pose
+C06.04,U05.01,Coordinate frame,test محورها و snapshot bind pose
+C06.05,U13.02,Rig,dump وزن و تست خطای صفر/منفی
+C06.06,U13.03,Motion capture,clip و trace marker از wrap
+C06.06,U11.01,Startup frames,clip و trace marker از wrap
+C06.07,U13.03,Motion capture,mask table و مقایسهٔ دو clip
+C06.07,U13.02,Rig,mask table و مقایسهٔ دو clip
+C06.08,U06.03,Constraint residual,سه fixture IK و قرارداد حد مفصل
+C06.08,U13.02,Rig,سه fixture IK و قرارداد حد مفصل
+C06.09,U13.03,Motion capture,مدل/rig/clip، گزارش حد مفصل و چک‌لیست native
+C06.09,U19.02,Asset importer,مدل/rig/clip، گزارش حد مفصل و چک‌لیست native
+C07.01,U04.02,Alphabet,ماشین حالت نگهبان و دو trace منفی
+C07.01,U12.01,World state,ماشین حالت نگهبان و دو trace منفی
+C07.02,U12.01,World state,درخت سه‌حالته و trace abort
+C07.03,U12.02,Perception,تابع utility و log سهم features
+C07.04,U12.02,Perception,جدول arrival و دو آزمون زمان
+C07.05,U01.01,Abstraction,grid و replay با راه و بی‌راه
+C07.05,U12.01,World state,grid و replay با راه و بی‌راه
+C07.06,U12.02,Perception,سه کیس ray/FOV و log رد
+C07.06,U03.01,Coordinate frame,سه کیس ray/FOV و log رد
+C07.07,U12.02,Perception,نمودار شواهد و trace صدای تنها
+C07.07,U04.03,State space,نمودار شواهد و trace صدای تنها
+C07.08,U12.01,World state,سه replay با دلیل و نمونهٔ هماهنگی
+C07.08,U12.03,Procedural content generation,سه replay با دلیل و نمونهٔ هماهنگی
+C08.01,U05.01,Coordinate frame,چهار تست انتخاب و رابط ساده
+C08.01,U10.01,Action mapping,چهار تست انتخاب و رابط ساده
+C08.02,U02.01,Wire format,trace صف و تست completion دیررس
+C08.02,U18.01,Client-server model,trace صف و تست completion دیررس
+C08.03,U05.01,Coordinate frame,طرح formation و یک تست uniqueness
+C08.03,U12.02,Perception,طرح formation و یک تست uniqueness
+C08.04,U01.01,Abstraction,نقشهٔ عبور و جدول زمان‌بندی گروه
+C08.04,U14.01,Greybox,نقشهٔ عبور و جدول زمان‌بندی گروه
+C08.05,U09.02,Stock,نمودار منابع و test خرید ناموفق
+C08.06,U12.02,Perception,mock رابط و log تخصیص
+C08.06,U17.01,Information architecture,mock رابط و log تخصیص
+C08.07,U10.01,Action mapping,replay سه واحد و snapshot mode
+C08.07,U11.03,Telegraph,replay سه واحد و snapshot mode
+C09.01,U14.01,Greybox,graybox و croquis مسیرهای اصلی
+C09.01,U11.03,Telegraph,graybox و croquis مسیرهای اصلی
+C09.02,U14.02,Landmark,سه thumbnail و جدول رنگ/شکل
+C09.02,U15.01,Art direction,سه thumbnail و جدول رنگ/شکل
+C09.03,U14.03,Height field,مدل اصیل یگانه و سه تست transform
+C09.03,U06.02,Broad phase,مدل اصیل یگانه و سه تست transform
+C09.04,U08.02,Ray tracing,آزمایش نور با ۳ زاویه و shader note
+C09.04,U15.01,Art direction,آزمایش نور با ۳ زاویه و shader note
+C09.05,U15.02,Participating medium,رنگ سه فاصله و چک seam
+C09.05,U08.02,Ray tracing,رنگ سه فاصله و چک seam
+C09.06,U15.02,Participating medium,برگهٔ VFX و بودجهٔ memory
+C09.06,U21.02,Frame budget,برگهٔ VFX و بودجهٔ memory
+C09.07,U08.03,View frustum culling,سه تست culling و نمودار bounds
+C09.07,U06.02,Broad phase,سه تست culling و نمودار bounds
+C09.08,U08.03,View frustum culling,سه mesh/سطح و trace hysteresis
+C09.09,U08.03,View frustum culling,برگهٔ بودجه و آزمون پایدارترین دوربین
+C09.09,U15.03,Procedural geometry,برگهٔ بودجه و آزمون پایدارترین دوربین
+C09.10,U14.03,Height field,بستهٔ world و ماتریس شواهد
+C09.10,U15.03,Procedural geometry,بستهٔ world و ماتریس شواهد
+C10.01,U16.01,Agency,گراف دو پایان و یک تست dead end
+C10.01,U09.01,Mechanic,گراف دو پایان و یک تست dead end
+C10.02,U16.03,Storylet,جدول جناح/منبع/انتخاب و دو نامه
+C10.02,U14.02,Landmark,جدول جناح/منبع/انتخاب و دو نامه
+C10.03,U16.01,Agency,دیالوگ، گراف و مسیر رفع leave
+C10.04,U16.02,Quest,سه snapshot، replay و قرارداد idempotency
+C10.04,U04.03,State space,سه snapshot، replay و قرارداد idempotency
+C10.05,U14.02,Landmark,staging map و حدس مشاهده‌شده
+C10.05,U16.03,Storylet,staging map و حدس مشاهده‌شده
+C10.06,U16.02,Quest,state progression و دو آزمون save
+C10.06,U16.03,Storylet,state progression و دو آزمون save
+C10.07,U16.03,Storylet,گراف مأموریت، دو playthrough و پاسخ test
+C10.07,U21.01,Test oracle,گراف مأموریت، دو playthrough و پاسخ test
+C11.01,U17.02,Responsiveness,دو trace بازخورد و تعریف latency
+C11.01,U10.01,Action mapping,دو trace بازخورد و تعریف latency
+C11.02,U17.02,Responsiveness,جدول تنظیمات motion و replay cue
+C11.02,U11.01,Startup frames,جدول تنظیمات motion و replay cue
+C11.03,U17.01,Information architecture,ماتریس cue رنگ/شکل/متن و دو تم
+C11.03,U09.03,Within-subject design,ماتریس cue رنگ/شکل/متن و دو تم
+C11.04,U17.01,Information architecture,دو navigation flow و تست return focus
+C11.04,U10.01,Action mapping,دو navigation flow و تست return focus
+C11.05,U17.03,Spatial audio,جدول cue و نمونهٔ صوت/متن
+C11.06,U09.03,Within-subject design,پروتکل جلسه، raw fixture و برآورد
+C11.06,U21.03,Build identity,پروتکل جلسه، raw fixture و برآورد
+C11.07,U17.01,Information architecture,بستهٔ UX، دو تنظیم دسترسی و capture
+C11.07,U17.03,Spatial audio,بستهٔ UX، دو تنظیم دسترسی و capture
+C12.01,U20.01,Work package,برآورد و دو سناریوی مسیر بحرانی
+C12.01,U20.03,Vertical slice,برآورد و دو سناریوی مسیر بحرانی
+C12.02,U20.03,Vertical slice,سه کارت backlog و risk matrix
+C12.02,U20.02,Agile,سه کارت backlog و risk matrix
+C12.03,U02.03,Dependency graph,manifest hash و گزارش unpack
+C12.03,U19.02,Asset importer,manifest hash و گزارش unpack
+C12.04,U21.01,Test oracle,report CI و مورد cycle کنترل‌شده
+C12.04,U02.03,Dependency graph,report CI و مورد cycle کنترل‌شده
+C12.05,U21.02,Frame budget,پروتکل اندازه‌گیری و baseline جدول
+C12.05,U08.03,View frustum culling,پروتکل اندازه‌گیری و baseline جدول
+C12.06,U22.01,Chain of title,دفتر asset provenance و QA matrix
+C12.06,U21.03,Build identity,دفتر asset provenance و QA matrix
+C12.07,U20.03,Vertical slice,بستهٔ خصوصی و پروندهٔ validation سرتاسری
+C12.07,U21.03,Build identity,بستهٔ خصوصی و پروندهٔ validation سرتاسری
