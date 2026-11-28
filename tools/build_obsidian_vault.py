@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Build an Obsidian Vault directly on top of the Overgrowth Development Lab repository.
+Configure repository as a unified, Persian RTL Obsidian Vault.
 - Creates .obsidian/ configuration, color-coded Graph View, and Persian RTL reading CSS snippet.
-- Generates HOME.md and domain Maps of Content (MOCs) using Obsidian [[wikilinks]].
+- Generates HOME.md and domain Maps of Content (MOCs) including Unified Course and Atomic Concepts.
 """
 from __future__ import annotations
 import argparse, json, os, re
@@ -12,7 +12,6 @@ from pathlib import Path
 SKIP_DIRS = {".git", ".github", ".obsidian", "node_modules", "__pycache__", "dist", "_site", "site", "upstream", "portal-astro", "wikijs"}
 
 OBSIDIAN_RTL_CSS = """
-/* Persian Human-Reading RTL Snippet for Obsidian */
 .markdown-preview-view,
 .markdown-source-view.mod-cm6 .cm-scroller {
   font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
@@ -77,9 +76,9 @@ def main() -> int:
         "hideUnresolved": False,
         "showOrphans": True,
         "colorGroups": [
-            {"query": "path:curriculum/universal", "color": {"a": 1, "rgb": 1154468}},
-            {"query": "path:curriculum/modules", "color": {"a": 1, "rgb": 14257183}},
-            {"query": "path:knowledge", "color": {"a": 1, "rgb": 4748093}},
+            {"query": "path:course", "color": {"a": 1, "rgb": 1154468}},
+            {"query": "path:knowledge/concepts", "color": {"a": 1, "rgb": 14257183}},
+            {"query": "path:curriculum", "color": {"a": 1, "rgb": 4748093}},
             {"query": "path:design", "color": {"a": 1, "rgb": 9857489}},
             {"query": "path:engineering", "color": {"a": 1, "rgb": 2918288}},
             {"query": "path:audit", "color": {"a": 1, "rgb": 12597547}}
@@ -100,47 +99,47 @@ def main() -> int:
                 continue
             title = extract_h1(p)
             wiki_target = rel[:-3]
-            if rel.startswith("curriculum/universal/"):
+            if rel.startswith("course/"):
+                groups["course"].append((wiki_target, title))
+            elif rel.startswith("knowledge/concepts/"):
+                groups["concepts"].append((wiki_target, title))
+            elif rel.startswith("curriculum/universal/"):
                 groups["universal"].append((wiki_target, title))
             elif rel.startswith("curriculum/modules/"):
                 groups["applied"].append((wiki_target, title))
-            elif rel.startswith("design/"):
-                groups["design"].append((wiki_target, title))
-            elif rel.startswith("engineering/"):
-                groups["engineering"].append((wiki_target, title))
-            elif rel.startswith("research/") or rel.startswith("knowledge/"):
-                groups["research"].append((wiki_target, title))
-            elif rel.startswith("audit/") or rel.startswith("reports/"):
-                groups["audit"].append((wiki_target, title))
+            elif rel.startswith("design/") or rel.startswith("engineering/"):
+                groups["design_eng"].append((wiki_target, title))
+            elif rel.startswith("research/") or rel.startswith("knowledge/") or rel.startswith("audit/") or rel.startswith("reports/"):
+                groups["research_audit"].append((wiki_target, title))
 
     home_lines = [
         "---",
         "title: خانه ویلت آزمایشگاه Overgrowth",
-        "tags: [moc, home, overgrowth, game-dev]",
+        "tags: [moc, home, unified-course]",
         "---",
         "",
         "# خانه ویلت دانش — Overgrowth Development Lab",
         "",
-        "این پوشه به‌عنوان یک **Obsidian Vault** آماده مطالعه و همگام با پورتال Astro Starlight پیکربندی شده است.",
+        "## نقطه شروع اصلی (دوره یکپارچه از صفرِ صفر)",
+        "- [[SYLLABUS|نقشه کامل دوره یکپارچه (فصل ۰ تا ۱۲)]]",
+        f"- [[MOC-Unified-Course|فهرست تمام درس‌های دوره یکپارچه]] ({len(groups['course'])} سند)",
+        f"- [[MOC-Concepts|بانک کارت‌های مفهوم اتمی (واژه‌نامه زنده)]] ({len(groups['concepts'])} کارت)",
         "",
-        "## نقشه‌های محتوا (Maps of Content)",
-        f"- [[MOC-Universal|برنامه درسی جامع بازی‌سازی U01–U24]] ({len(groups['universal'])} سند)",
-        f"- [[MOC-Overgrowth|مسیر کاربردی Overgrowth C01–C12]] ({len(groups['applied'])} سند)",
-        f"- [[MOC-Design-Engine|طراحی بازی و مهندسی موتور Phoenix]] ({len(groups['design']) + len(groups['engineering'])} سند)",
-        f"- [[MOC-Research-Audit|پژوهش، گراف دانش و ممیزی]] ({len(groups['research']) + len(groups['audit'])} سند)",
-        "",
-        "## شروع سریع",
-        "- [[START-HERE|نقطه شروع آزمایشگاه]]",
-        "- [[ROADMAP|نقشه راه پروژه]]",
-        "- [[README|معرفی مخزن]]",
+        "## آرشیو و مستندات فنی پروژه",
+        f"- [[MOC-Design-Engine|طراحی بازی و مهندسی موتور Phoenix]] ({len(groups['design_eng'])} سند)",
+        f"- [[MOC-Research-Audit|پژوهش، گراف دانش و ممیزی]] ({len(groups['research_audit'])} سند)",
+        f"- [[MOC-Universal|مسیر جامع مرجع قبلی (U01–U24)]] ({len(groups['universal'])} سند)",
+        f"- [[MOC-Overgrowth|مسیر کاربردی مرجع قبلی (C01–C12)]] ({len(groups['applied'])} سند)",
     ]
     (root / "HOME.md").write_text("\n".join(home_lines) + "\n", encoding="utf-8")
 
     mocs = {
-        "MOC-Universal.md": ("برنامه درسی جامع بازی‌سازی (U01–U24)", groups["universal"]),
-        "MOC-Overgrowth.md": ("مسیر کاربردی Overgrowth (C01–C12)", groups["applied"]),
-        "MOC-Design-Engine.md": ("طراحی بازی و مهندسی موتور Phoenix", groups["design"] + groups["engineering"]),
-        "MOC-Research-Audit.md": ("پژوهش، گراف دانش و ممیزی", groups["research"] + groups["audit"]),
+        "MOC-Unified-Course.md": ("دوره یکپارچه (از صفرِ صفر تا انتشار)", groups["course"]),
+        "MOC-Concepts.md": ("کارت‌های مفهوم اتمی (واژه‌نامه زنده)", groups["concepts"]),
+        "MOC-Universal.md": ("مسیر جامع مرجع قبلی (U01–U24)", groups["universal"]),
+        "MOC-Overgrowth.md": ("مسیر کاربردی مرجع قبلی (C01–C12)", groups["applied"]),
+        "MOC-Design-Engine.md": ("طراحی بازی و مهندسی موتور Phoenix", groups["design_eng"]),
+        "MOC-Research-Audit.md": ("پژوهش، گراف دانش و ممیزی", groups["research_audit"]),
     }
     for fname, (heading, items) in mocs.items():
         lines = ["---", f"title: {heading}", "tags: [moc]", "---", "", f"# {heading}", "", "بازگشت به [[HOME|خانه ویلت]]", ""]
@@ -151,7 +150,8 @@ def main() -> int:
     print(json.dumps({
         "vault_configured": True,
         "mocs_created": ["HOME.md"] + list(mocs.keys()),
-        "indexed_notes": sum(len(v) for v in groups.values())
+        "course_notes": len(groups["course"]),
+        "concept_cards": len(groups["concepts"])
     }, ensure_ascii=False, indent=2))
     return 0
 

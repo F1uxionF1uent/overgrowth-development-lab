@@ -1,19 +1,17 @@
 ---
 title: خانه ویلت آزمایشگاه Overgrowth
-tags: [moc, home, overgrowth, game-dev]
+tags: [moc, home, unified-course]
 ---
 
 # خانه ویلت دانش — Overgrowth Development Lab
 
-این پوشه به‌عنوان یک **Obsidian Vault** آماده مطالعه و همگام با پورتال Astro Starlight پیکربندی شده است.
+## نقطه شروع اصلی (دوره یکپارچه از صفرِ صفر)
+- [[SYLLABUS|نقشه کامل دوره یکپارچه (فصل ۰ تا ۱۲)]]
+- [[MOC-Unified-Course|فهرست تمام درس‌های دوره یکپارچه]] (7 سند)
+- [[MOC-Concepts|بانک کارت‌های مفهوم اتمی (واژه‌نامه زنده)]] (6 کارت)
 
-## نقشه‌های محتوا (Maps of Content)
-- [[MOC-Universal|برنامه درسی جامع بازی‌سازی U01–U24]] (169 سند)
-- [[MOC-Overgrowth|مسیر کاربردی Overgrowth C01–C12]] (113 سند)
+## آرشیو و مستندات فنی پروژه
 - [[MOC-Design-Engine|طراحی بازی و مهندسی موتور Phoenix]] (14 سند)
 - [[MOC-Research-Audit|پژوهش، گراف دانش و ممیزی]] (53 سند)
-
-## شروع سریع
-- [[START-HERE|نقطه شروع آزمایشگاه]]
-- [[ROADMAP|نقشه راه پروژه]]
-- [[README|معرفی مخزن]]
+- [[MOC-Universal|مسیر جامع مرجع قبلی (U01–U24)]] (169 سند)
+- [[MOC-Overgrowth|مسیر کاربردی مرجع قبلی (C01–C12)]] (113 سند)

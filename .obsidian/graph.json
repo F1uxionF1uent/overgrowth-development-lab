@@ -5,21 +5,21 @@
   "showOrphans": true,
   "colorGroups": [
     {
-      "query": "path:curriculum/universal",
+      "query": "path:course",
       "color": {
         "a": 1,
         "rgb": 1154468
       }
     },
     {
-      "query": "path:curriculum/modules",
+      "query": "path:knowledge/concepts",
       "color": {
         "a": 1,
         "rgb": 14257183
       }
     },
     {
-      "query": "path:knowledge",
+      "query": "path:curriculum",
       "color": {
         "a": 1,
         "rgb": 4748093
