@@ -40,9 +40,9 @@ export default defineConfig({
           },
         },
       ],
-      social: {
-        github: 'https://github.com/F1uxionF1uent/overgrowth-development-lab',
-      },
+      social: [
+        { icon: 'github', label: 'GitHub', href: 'https://github.com/F1uxionF1uent/overgrowth-development-lab' },
+      ],
       sidebar: [
         { label: 'شروع و دید کلی', autogenerate: { directory: 'start' } },
         { label: 'برنامه درسی جامع (U01–U24)', collapsed: true, autogenerate: { directory: 'universal' } },
