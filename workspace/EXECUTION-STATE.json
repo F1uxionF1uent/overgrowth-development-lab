@@ -37,5 +37,11 @@
     "status": "passed",
     "validated_code_commit": "3cbc37242c2d352ce55b78241e611dcbb01dacf9",
     "run": "https://github.com/F1uxionF1uent/overgrowth-development-lab/actions/runs/46080553588"
+  },
+  "phase_ii": {
+    "milestones": [
+      "A • independent baseline reproduced on a detached checkout"
+    ],
+    "evidence": "audit/baseline/snapshot.json"
   }
 }
